@@ -3,6 +3,7 @@ using ExamOnlineDB.Models;
 using ExamOnlineDB.ViewModels;
 using Microsoft.AspNetCore.Mvc;
 using Microsoft.EntityFrameworkCore;
+using System.Text;
 using X.PagedList;
 using X.PagedList.EF;
 
@@ -22,26 +23,22 @@ public class QuestionsController : Controller
         if (!IsTeacher())
             return RedirectToAction("Login", "Account", new { area = "" });
 
-        // 1. Tạo truy vấn cơ bản (chỉ lấy câu hỏi chưa xóa)
         var query = _db.Questions
             .Include(q => q.Topic)
             .Include(q => q.Options)
             .Where(q => q.IsActive)
             .AsQueryable();
 
-        // 2. Áp dụng Tìm kiếm nếu có
         if (!string.IsNullOrWhiteSpace(searchString))
         {
             query = query.Where(q => q.Content.Contains(searchString));
         }
 
-        // 3. Tính toán các thống kê (dựa trên toàn bộ dữ liệu tìm kiếm được)
         var totalCount = await query.CountAsync();
         var easyCount = await query.CountAsync(q => q.DifficultyLevel == 1);
         var mediumCount = await query.CountAsync(q => q.DifficultyLevel == 2);
         var hardCount = await query.CountAsync(q => q.DifficultyLevel == 3);
 
-        // 4. Phân trang (mặc định 10 câu/trang)
         int pageSize = 10;
         int pageNumber = page ?? 1;
 
@@ -49,17 +46,15 @@ public class QuestionsController : Controller
             .OrderByDescending(q => q.QuestionId)
             .ToPagedListAsync(pageNumber, pageSize);
 
-        // 5. Đổ dữ liệu vào ViewModel
         var vm = new QuestionListViewModel
         {
-            Questions = pagedList.ToList(), // Chỉ hiển thị câu hỏi của trang hiện tại
+            Questions = pagedList.ToList(),
             TotalCount = totalCount,
             EasyCount = easyCount,
             MediumCount = mediumCount,
             HardCount = hardCount
         };
 
-        // Truyền dữ liệu phân trang và từ khóa qua ViewBag để View sử dụng
         ViewBag.SearchString = searchString;
         ViewBag.PagedList = pagedList;
 
@@ -71,7 +66,10 @@ public class QuestionsController : Controller
     {
         if (!IsTeacher())
             return RedirectToAction("Login", "Account", new { area = "" });
-        ViewBag.Topics = await _db.Topics.ToListAsync();
+
+        ViewBag.Subjects = await _db.Subjects.Where(s => s.IsActive).ToListAsync();
+        ViewBag.Topics = new List<Topic>();
+
         return View();
     }
 
@@ -93,7 +91,7 @@ public class QuestionsController : Controller
         if (string.IsNullOrWhiteSpace(question.Content) || optionContent.Count < 2)
         {
             ModelState.AddModelError("", "Cần nhập nội dung câu hỏi và ít nhất 2 đáp án.");
-            ViewBag.Topics = await _db.Topics.ToListAsync();
+            ViewBag.Subjects = await _db.Subjects.Where(s => s.IsActive).ToListAsync();
             return View(question);
         }
 
@@ -134,7 +132,9 @@ public class QuestionsController : Controller
 
         if (q == null || !q.IsActive) return NotFound();
 
-        ViewBag.Topics = await _db.Topics.ToListAsync();
+        ViewBag.Subjects = await _db.Subjects.Where(s => s.IsActive).ToListAsync();
+        ViewBag.Topics = await _db.Topics.Where(t => t.IsActive).ToListAsync();
+
         return View(q);
     }
 
@@ -164,7 +164,7 @@ public class QuestionsController : Controller
             || string.IsNullOrWhiteSpace(optionContent?[correctIndex]))
         {
             ModelState.AddModelError("", "Cần nội dung câu hỏi, ít nhất 2 đáp án và một đáp án đúng hợp lệ.");
-            ViewBag.Topics = await _db.Topics.ToListAsync();
+            ViewBag.Subjects = await _db.Subjects.Where(s => s.IsActive).ToListAsync();
             return View(q);
         }
 
@@ -173,24 +173,51 @@ public class QuestionsController : Controller
         q.TopicId = question.TopicId;
         q.UpdatedAt = DateTime.Now;
 
-        _db.QuestionOptions.RemoveRange(q.Options);
+        // KHÔNG XÓA ĐÁP ÁN CŨ - CHỈ CẬP NHẬT NỘI DUNG
+        var oldOptions = q.Options.OrderBy(o => o.OptionId).ToList();
+        var newOptions = filteredOptions;
 
-        var filteredCorrectIndex = 0;
-        if (optionContent != null)
+        for (int i = 0; i < newOptions.Count; i++)
         {
-            var indexedOptions = optionContent
-                .Select((content, originalIndex) => new { content, originalIndex })
-                .Where(x => !string.IsNullOrWhiteSpace(x.content))
-                .ToList();
-            filteredCorrectIndex = indexedOptions.FindIndex(x => x.originalIndex == correctIndex);
-            for (int i = 0; i < indexedOptions.Count; i++)
+            bool isCorrect = false;
+            if (optionContent != null)
             {
+                var indexedOptions = optionContent
+                    .Select((content, originalIndex) => new { content, originalIndex })
+                    .Where(x => !string.IsNullOrWhiteSpace(x.content))
+                    .ToList();
+                isCorrect = (indexedOptions[i].originalIndex == correctIndex);
+            }
+
+            if (i < oldOptions.Count)
+            {
+                // Cập nhật nội dung đáp án cũ
+                oldOptions[i].Content = newOptions[i];
+                oldOptions[i].IsCorrect = isCorrect;
+            }
+            else
+            {
+                // Nếu số lượng đáp án mới nhiều hơn cũ -> Thêm mới
                 _db.QuestionOptions.Add(new QuestionOption
                 {
                     QuestionId = q.QuestionId,
-                    Content = indexedOptions[i].content.Trim(),
-                    IsCorrect = (i == filteredCorrectIndex)
+                    Content = newOptions[i],
+                    IsCorrect = isCorrect
                 });
+            }
+        }
+
+        // Nếu số đáp án cũ nhiều hơn mới -> Ẩn bớt (Không xóa cứng)
+        if (oldOptions.Count > newOptions.Count)
+        {
+            for (int i = newOptions.Count; i < oldOptions.Count; i++)
+            {
+                // Kiểm tra xem đáp án cũ có đang được dùng trong bài thi không
+                bool isUsed = await _db.UserExamOptions.AnyAsync(u => u.OriginalOptionId == oldOptions[i].OptionId);
+                if (!isUsed)
+                {
+                    _db.QuestionOptions.Remove(oldOptions[i]);
+                }
             }
         }
 
@@ -198,11 +225,23 @@ public class QuestionsController : Controller
         return RedirectToAction(nameof(Index));
     }
 
+    // API: Lấy danh sách chủ đề theo môn học (Dùng cho AJAX)
+    [HttpGet]
+    public async Task<IActionResult> GetTopicsBySubject(int subjectId)
+    {
+        var topics = await _db.Topics
+            .Where(t => t.SubjectId == subjectId && t.IsActive)
+            .Select(t => new { t.TopicId, t.TopicName })
+            .ToListAsync();
+
+        return Json(topics);
+    }
+
     // GET: /Teacher/Questions/Import
     public async Task<IActionResult> Import()
     {
         if (!IsTeacher()) return RedirectToAction("Login", "Account", new { area = "" });
-        ViewBag.Topics = await _db.Topics.ToListAsync();
+        ViewBag.Subjects = await _db.Subjects.Where(s => s.IsActive).ToListAsync();
         return View(new ImportQuestionViewModel());
     }
 
@@ -212,18 +251,18 @@ public class QuestionsController : Controller
     public async Task<IActionResult> Import(ImportQuestionViewModel model)
     {
         if (!IsTeacher()) return RedirectToAction("Login", "Account", new { area = "" });
-        ViewBag.Topics = await _db.Topics.ToListAsync();
+        ViewBag.Subjects = await _db.Subjects.Where(s => s.IsActive).ToListAsync();
 
         if (model.FileUpload == null || model.FileUpload.Length == 0)
         {
             ModelState.AddModelError("FileUpload", "Vui lòng chọn file CSV.");
-            return View(model);
+            return View("~/Areas/Teacher/Views/Questions/Import.cshtml", model);
         }
 
         if (model.TopicId <= 0)
         {
             ModelState.AddModelError("TopicId", "Vui lòng chọn chủ đề.");
-            return View(model);
+            return View("~/Areas/Teacher/Views/Questions/Import.cshtml", model);
         }
 
         var creatorId = HttpContext.Session.GetInt32("UserId");
@@ -236,10 +275,8 @@ public class QuestionsController : Controller
             bool isFirstLine = true;
             int successCount = 0;
 
-            // Đọc từng dòng trong file CSV
             while ((line = await reader.ReadLineAsync()) != null)
             {
-                // Bỏ qua dòng tiêu đề (Header) đầu tiên
                 if (isFirstLine)
                 {
                     isFirstLine = false;
@@ -248,17 +285,14 @@ public class QuestionsController : Controller
 
                 if (string.IsNullOrWhiteSpace(line)) continue;
 
-                // Tách các cột bằng dấu phẩy (Giả định file CSV không chứa dấu phẩy trong nội dung)
-                var parts = line.Split(',');
-
-                // Cấu trúc file CSV yêu cầu: Nội dung câu hỏi, Mức độ (1,2,3), Đáp án A, Đáp án B, Đáp án C, Đáp án D, Đáp án đúng (A/B/C/D)
-                if (parts.Length < 7) continue;
+                var parts = ParseCsvLine(line);
+                if (parts.Count < 7) continue;
 
                 var question = new Question
                 {
                     TopicId = model.TopicId,
-                    Content = parts[0].Trim(),
-                    DifficultyLevel = byte.TryParse(parts[1].Trim(), out var diff) ? diff : (byte)1,
+                    Content = CleanString(parts[0]),
+                    DifficultyLevel = byte.TryParse(CleanString(parts[1]), out var diff) ? diff : (byte)1,
                     CreatedBy = creatorId.Value,
                     CreatedAt = DateTime.Now,
                     IsActive = true
@@ -267,22 +301,19 @@ public class QuestionsController : Controller
                 _db.Questions.Add(question);
                 await _db.SaveChangesAsync();
 
-                // Thêm đáp án
-                var options = new List<QuestionOption>();
-                string correctAnswerChar = parts[6].Trim().ToUpper(); // A, B, C hoặc D
+                string correctAnswerChar = CleanString(parts[6]).ToUpper();
 
-                for (int i = 2; i <= 5; i++) // Cột 2,3,4,5 là đáp án A,B,C,D
+                for (int i = 2; i <= 5; i++)
                 {
                     if (string.IsNullOrWhiteSpace(parts[i])) continue;
 
-                    // Xác định đáp án đúng dựa trên chữ cái
                     char charIndex = (char)('A' + (i - 2));
                     bool isCorrect = (correctAnswerChar == charIndex.ToString());
 
                     _db.QuestionOptions.Add(new QuestionOption
                     {
                         QuestionId = question.QuestionId,
-                        Content = parts[i].Trim(),
+                        Content = CleanString(parts[i]),
                         IsCorrect = isCorrect
                     });
                 }
@@ -296,8 +327,53 @@ public class QuestionsController : Controller
         catch (Exception ex)
         {
             ModelState.AddModelError("", "Lỗi khi đọc file: " + ex.Message);
-            return View(model);
+            return View("~/Areas/Teacher/Views/Questions/Import.cshtml", model);
         }
+    }
+
+    // Hàm phụ: Làm sạch chuỗi
+    private string CleanString(string input)
+    {
+        if (string.IsNullOrWhiteSpace(input)) return string.Empty;
+        return input.Trim().Trim('"');
+    }
+
+    // Hàm phụ: Phân tích dòng CSV chuẩn
+    private List<string> ParseCsvLine(string line)
+    {
+        var result = new List<string>();
+        bool inQuotes = false;
+        StringBuilder currentPart = new StringBuilder();
+
+        for (int i = 0; i < line.Length; i++)
+        {
+            char c = line[i];
+
+            if (c == '\"')
+            {
+                if (inQuotes && i + 1 < line.Length && line[i + 1] == '\"')
+                {
+                    currentPart.Append('\"');
+                    i++;
+                }
+                else
+                {
+                    inQuotes = !inQuotes;
+                }
+            }
+            else if (c == ',' && !inQuotes)
+            {
+                result.Add(currentPart.ToString());
+                currentPart.Clear();
+            }
+            else
+            {
+                currentPart.Append(c);
+            }
+        }
+        result.Add(currentPart.ToString());
+
+        return result;
     }
 
     // POST: /Teacher/Questions/Delete/5

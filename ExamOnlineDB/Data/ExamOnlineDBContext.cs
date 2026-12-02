@@ -40,7 +40,7 @@ public class ExamOnlineDBContext : DbContext
         mb.Entity<UserExamQuestion>().ToTable("UserExamQuestions");
         mb.Entity<UserExamOption>().ToTable("UserExamOptions");
 
-        // 2. CHỈ ĐỊNH KHÓA CHÍNH (Bắt buộc phải có để sửa lỗi)
+        // 2. CHỈ ĐỊNH KHÓA CHÍNH
         mb.Entity<Role>().HasKey(e => e.RoleId);
         mb.Entity<User>().HasKey(e => e.UserId);
         mb.Entity<Subject>().HasKey(e => e.SubjectId);
@@ -62,12 +62,19 @@ public class ExamOnlineDBContext : DbContext
 
         // 4. Cấu hình các mối quan hệ (Foreign Key)
 
-        // SỬA LỖI CREATORUSERID: Ánh xạ đúng cột CreatedBy trong SQL
+        // MỚI: Cấu hình Giảng viên phụ trách môn học
+        mb.Entity<Subject>()
+          .HasOne(s => s.Teacher)
+          .WithMany()
+          .HasForeignKey(s => s.TeacherId)
+          .OnDelete(DeleteBehavior.SetNull); // Nếu xóa giáo viên, môn học vẫn còn nhưng TeacherId = NULL
+
+        // Ánh xạ đúng cột CreatedBy trong SQL cho Question
         mb.Entity<Question>()
           .HasOne(q => q.Creator)
           .WithMany()
           .HasForeignKey(q => q.CreatedBy);
-          
+
         // FK vòng: SelectedUserExamOptionId -> UserExamOptions (không cascade)
         mb.Entity<UserExamQuestion>()
           .HasOne<UserExamOption>()

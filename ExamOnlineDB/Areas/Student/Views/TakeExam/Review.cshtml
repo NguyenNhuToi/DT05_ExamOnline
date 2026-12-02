@@ -22,6 +22,8 @@
         var selectedOptionId = q.SelectedUserExamOptionId;
         var selectedOption = q.Options.FirstOrDefault(o => o.UserExamOptionId == selectedOptionId);
         bool isCorrect = selectedOption != null && selectedOption.IsCorrectSnapshot;
+        // Tìm đáp án đúng
+        var correctOption = q.Options.FirstOrDefault(o => o.IsCorrectSnapshot);
 
         <div class="card mb-3 border-@(isCorrect ? "success" : (selectedOptionId == null ? "secondary" : "danger"))">
             <div class="card-header d-flex justify-content-between bg-light">
@@ -42,18 +44,21 @@
             <div class="card-body">
                 @foreach (var o in q.Options.OrderBy(o => o.DisplayOrder))
                 {
+                    // Xác định class CSS cho từng đáp án
                     string optionClass = "";
                     string icon = "";
 
                     if (o.IsCorrectSnapshot)
                     {
+                        // Đáp án đúng: Luôn bôi xanh và có icon ✅
                         optionClass = "text-success fw-bold";
-                        icon = "✅";
+                        icon = "✅ (Đáp án đúng)";
                     }
                     else if (o.UserExamOptionId == selectedOptionId && !o.IsCorrectSnapshot)
                     {
+                        // Đáp án sinh viên chọn sai: Bôi đỏ, gạch ngang và có icon ❌
                         optionClass = "text-danger text-decoration-line-through";
-                        icon = "❌";
+                        icon = "❌ (Bạn đã chọn)";
                     }
 
                     <div class="form-check mb-2 @optionClass">

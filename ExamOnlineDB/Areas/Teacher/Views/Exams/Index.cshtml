@@ -14,10 +14,14 @@
     {
         <div class="alert alert-success">@TempData["Success"]</div>
     }
+    @if (TempData["Error"] != null)
+    {
+        <div class="alert alert-danger">@TempData["Error"]</div>
+    }
 
     <div class="card shadow-sm">
         <div class="card-body p-0">
-            <table class="table table-hover table-striped mb-0">
+            <table class="table table-hover table-striped mb-0 align-middle">
                 <thead class="table-light">
                     <tr>
                         <th>Mã Kỳ Thi</th>
@@ -52,10 +56,20 @@
                             </td>
                             <td class="text-center">
                                 <a class="btn btn-sm btn-info text-white" asp-action="Details" asp-route-id="@e.ExamId">Chi tiết</a>
+                                
                                 <form asp-action="ToggleStatus" asp-route-id="@e.ExamId" method="post" class="d-inline">
                                     @Html.AntiForgeryToken()
                                     <button type="submit" class="btn btn-sm btn-outline-warning">
                                         @(e.Status == 1 ? "Đóng" : "Mở")
+                                    </button>
+                                </form>
+
+                                <!-- NÚT XÓA MỚI THÊM -->
+                                <form asp-action="Delete" asp-route-id="@e.ExamId" method="post" class="d-inline">
+                                    @Html.AntiForgeryToken()
+                                    <button type="submit" class="btn btn-sm btn-outline-danger"
+                                            onclick="return confirm('Bạn có chắc chắn muốn xóa kỳ thi này? Hành động này không thể hoàn tác.')">
+                                        Xóa
                                     </button>
                                 </form>
                             </td>

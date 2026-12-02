@@ -1,21 +1,44 @@
-﻿@model ExamPreviewViewModel
+﻿@model ExamOnlineDB.ViewModels.ExamPreviewViewModel
 @{
     ViewData["Title"] = "Xem trước đề thi";
     Layout = "~/Views/Shared/_Layout.cshtml";
 }
-<h2>@Model.ExamTitle</h2>
-<p>Thời lượng: <b>@Model.DurationMinutes phút</b></p>
-<ol>
-@foreach (var q in Model.Questions)
-{
-    <li class="mb-3">
-        <strong>@q.Content</strong>
-        <ul class="list-unstyled ms-3">
-        @foreach (var o in q.Options)
-        {
-            <li>@(o.IsCorrect ? "✅" : "◻") @o.Content</li>
-        }
-        </ul>
-    </li>
-}
-</ol>
+
+<div class="container mt-4">
+    <div class="d-flex justify-content-between align-items-center mb-4">
+        <h2>Xem trước đề thi: @Model.ExamTitle</h2>
+        <a asp-area="Teacher" asp-controller="Exams" asp-action="Index" class="btn btn-secondary">Quay lại</a>
+    </div>
+    
+    <div class="alert alert-info">
+        <strong>Thời lượng: @Model.DurationMinutes phút</strong>
+    </div>
+
+    <div class="card shadow-sm">
+        <div class="card-body">
+            @if (Model.Questions == null || !Model.Questions.Any())
+            {
+                <p class="text-muted">Chưa có câu hỏi nào để xem trước.</p>
+            }
+            else
+            {
+                <ol class="list-group list-group-numbered">
+                    @foreach (var q in Model.Questions)
+                    {
+                        <li class="list-group-item mb-3">
+                            <div class="fw-bold mb-2">@q.Content</div>
+                            <ul class="list-unstyled ms-4">
+                                @foreach (var o in q.Options)
+                                {
+                                    <li class="mb-1 @(o.IsCorrect ? "text-success fw-bold" : "")">
+                                        @(o.IsCorrect ? "✅" : "◻") @o.Content
+                                    </li>
+                                }
+                            </ul>
+                        </li>
+                    }
+                </ol>
+            }
+        </div>
+    </div>
+</div>

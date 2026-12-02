@@ -1,28 +1,118 @@
-﻿@model MatrixConfigViewModel
+﻿@model ExamOnlineDB.ViewModels.MatrixConfigViewModel
 @{
     ViewData["Title"] = "Thiết lập ma trận đề";
     Layout = "~/Views/Shared/_Layout.cshtml";
 }
-<h2>Ma trận đề — @Model.SubjectName</h2>
-<p>
-    Tổng số câu: <b>@Model.TotalQuestions</b> —
-    Trạng thái: <span class="badge @(Model.IsEnough ? "bg-success" : "bg-danger")">
-    @(Model.IsEnough ? "Đủ câu" : "Thiếu câu")
-</span>
-</p>
-<table class="table table-bordered">
-    <thead><tr><th>Chủ đề</th><th>Mức độ</th><th>Yêu cầu</th><th>Khả dụng</th><th>Trạng thái</th></tr></thead>
-    <tbody>
-        @foreach (var r in Model.Rows)
-        {
-            <tr>
-                <td>@r.TopicName</td>
-                <td>@(r.DifficultyLevel == 1 ? "Dễ" : r.DifficultyLevel == 2 ? "TB" : "Khó")</td>
-                <td>@r.RequiredCount</td>
-                <td>@r.AvailableCount</td>
-                <td>@(r.RequiredCount <= r.AvailableCount ? "OK" : "Thiếu")</td>
-            </tr>
-        }
-    </tbody>
-</table>
-<a class="btn btn-success" asp-area="Teacher" asp-controller="Preview" asp-action="Index">Sinh đề & Xem trước</a>
+
+<div class="container mt-4">
+    <h2>Thiết lập Ma trận đề — @Model.SubjectName</h2>
+    
+    @if (TempData["Success"] != null)
+    {
+        <div class="alert alert-success">@TempData["Success"]</div>
+    }
+    @if (TempData["Error"] != null)
+    {
+        <div class="alert alert-danger">@TempData["Error"]</div>
+    }
+
+    <!-- CHỌN MÔN HỌC -->
+    <div class="card shadow-sm mb-3 mt-3">
+        <div class="card-body bg-light">
+            <div class="row align-items-center">
+                <div class="col-md-3 fw-bold">Chọn Môn học:</div>
+                <div class="col-md-9">
+                    <!-- ĐÃ XÓA onchange -->
+                    <select id="subjectSelector" class="form-select">
+                        @if (ViewBag.Subjects != null)
+                        {
+                            foreach (var sub in (List<ExamOnlineDB.Models.Subject>)ViewBag.Subjects)
+                            {
+                                if (sub.SubjectId == Model.SubjectId)
+                                {
+                                    <option value="@sub.SubjectId" selected>@sub.SubjectName (@sub.SubjectCode)</option>
+                                }
+                                else
+                                {
+                                    <option value="@sub.SubjectId">@sub.SubjectName (@sub.SubjectCode)</option>
+                                }
+                            }
+                        }
+                    </select>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <form asp-action="Save" method="post" class="mt-3">
+        @Html.AntiForgeryToken()
+        <input type="hidden" name="SubjectId" value="@Model.SubjectId" />
+
+        <div class="row mb-3">
+            <div class="col-md-6">
+                <label class="form-label">Tên Ma trận <span class="text-danger">*</span></label>
+                <input type="text" name="MatrixName" class="form-control" required placeholder="VD: Ma trận giữa kỳ môn @Model.SubjectName" />
+            </div>
+        </div>
+
+        <table class="table table-bordered table-hover align-middle">
+            <thead class="table-light">
+                <tr>
+                    <th>Chủ đề</th>
+                    <th>Mức độ</th>
+                    <th class="text-center" style="width: 150px;">Số câu cần lấy</th>
+                    <th class="text-center" style="width: 150px;">Điểm/câu</th>
+                    <th class="text-center">Khả dụng</th>
+                </tr>
+            </thead>
+            <tbody>
+                @for (int i = 0; i < Model.Rows.Count; i++)
+                {
+                    <tr>
+                        <td>@Model.Rows[i].TopicName</td>
+                        <td>
+                            @if (Model.Rows[i].DifficultyLevel == 1)
+                            {
+                                <span class="badge bg-success">Dễ</span>
+                            }
+                            else if (Model.Rows[i].DifficultyLevel == 2)
+                            {
+                                <span class="badge bg-warning text-dark">TB</span>
+                            }
+                            else
+                            {
+                                <span class="badge bg-danger">Khó</span>
+                            }
+                        </td>
+                        <td>
+                            <input type="hidden" name="Rows[@i].TopicId" value="@Model.Rows[i].TopicId" />
+                            <input type="hidden" name="Rows[@i].DifficultyLevel" value="@Model.Rows[i].DifficultyLevel" />
+                            
+                            <input type="number" name="Rows[@i].QuestionCount"
+                                   value="0"
+                                   class="form-control text-center question-count"
+                                   min="0" max="@Model.Rows[i].AvailableCount" />
+                        </td>
+                        <td>
+                            <input type="number" name="Rows[@i].ScorePerQuestion"
+                                   value="1.0" step="0.1" min="0.1" max="10.0"
+                                   class="form-control text-center score-input" />
+                        </td>
+                        <td class="text-center">
+                            <span class="badge bg-secondary">@Model.Rows[i].AvailableCount</span>
+                        </td>
+                    </tr>
+                }
+            </tbody>
+        </table>
+
+        <div class="d-flex justify-content-between align-items-center mt-3 mb-5">
+            <h4>Tổng số câu đã chọn: <span id="totalQuestions" class="text-primary fw-bold">0</span></h4>
+            <button type="submit" class="btn btn-success btn-lg">Lưu Ma trận</button>
+        </div>
+    </form>
+</div>
+
+@section Scripts {
+    <script src="~/js/matrix.js"></script>
+}

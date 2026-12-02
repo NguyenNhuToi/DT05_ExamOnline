@@ -206,15 +206,46 @@ public class ExamsController : Controller
         foreach (var sid in requestedIds)
         {
             _db.ExamParticipants.Add(new ExamParticipant
-                {
-                    ExamId = examId,
-                    StudentId = sid,
-                    IsEligible = true
+            {
+                ExamId = examId,
+                StudentId = sid,
+                IsEligible = true
             });
         }
 
         await _db.SaveChangesAsync();
         TempData["Success"] = $"Đã phân công {requestedIds.Count} sinh viên.";
         return RedirectToAction(nameof(Details), new { id = examId });
+    }
+
+    // POST: /Teacher/Exams/Delete/5
+    [HttpPost]
+    [ValidateAntiForgeryToken]
+    public async Task<IActionResult> Delete(int id)
+    {
+        if (!IsTeacher())
+            return RedirectToAction("Login", "Account", new { area = "" });
+
+        var exam = await _db.Exams
+            .Include(e => e.Participants)
+            .FirstOrDefaultAsync(e => e.ExamId == id);
+
+        if (exam == null) return NotFound();
+
+        // Kiểm tra xem đã có sinh viên làm bài chưa (tránh lỗi ràng buộc dữ liệu)
+        bool hasAttempts = await _db.UserExams.AnyAsync(u => u.ExamId == id);
+        if (hasAttempts)
+        {
+            TempData["Error"] = "Không thể xóa kỳ thi này vì đã có sinh viên tham gia làm bài!";
+            return RedirectToAction(nameof(Index));
+        }
+
+        // Nếu chưa có ai làm, tiến hành xóa
+        _db.ExamParticipants.RemoveRange(exam.Participants);
+        _db.Exams.Remove(exam);
+        await _db.SaveChangesAsync();
+
+        TempData["Success"] = "Đã xóa kỳ thi thành công!";
+        return RedirectToAction(nameof(Index));
     }
 }

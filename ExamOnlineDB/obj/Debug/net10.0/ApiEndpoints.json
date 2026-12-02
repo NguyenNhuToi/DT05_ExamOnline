@@ -1,1 +1,22 @@
-[]
+[
+  {
+    "ContainingType": "ExamOnlineDB.Controllers.Api.ReportsApiController",
+    "Method": "GetExamStats",
+    "RelativePath": "api/ReportsApi/exam-stats",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "ExamOnlineDB.Controllers.Api.ReportsApiController",
+    "Method": "GetTopQuestions",
+    "RelativePath": "api/ReportsApi/top-questions",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  }
+]

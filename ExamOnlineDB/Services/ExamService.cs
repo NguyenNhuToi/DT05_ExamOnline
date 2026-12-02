@@ -70,15 +70,27 @@ public class ExamService : IExamService
         var usedIds = new HashSet<int>();
         int order = 1;
 
+        // Tạo đối tượng Random để xáo trộn
+        var random = new Random();
+
         foreach (var d in details)
         {
             var qs = await _db.Questions
-                .Where(q => q.TopicId == d.TopicId
+                .Include(q => q.Topic)
+                .Where(q => q.Topic.SubjectId == exam.SubjectId
+                         && q.TopicId == d.TopicId
                          && q.DifficultyLevel == d.DifficultyLevel
                          && q.IsActive
                          && !usedIds.Contains(q.QuestionId))
                 .Take(d.QuestionCount)
                 .ToListAsync();
+
+            // --- XÁO TRỘN CÂU HỎI ---
+            // Nếu Kỳ thi bật tính năng ShuffleQuestions (xáo trộn câu hỏi)
+            if (exam.ShuffleQuestions)
+            {
+                qs = qs.OrderBy(x => random.Next()).ToList();
+            }
 
             foreach (var q in qs)
             {
@@ -96,6 +108,13 @@ public class ExamService : IExamService
                 var opts = await _db.QuestionOptions
                     .Where(o => o.QuestionId == q.QuestionId)
                     .ToListAsync();
+
+                // --- XÁO TRỘN ĐÁP ÁN ---
+                // Nếu Kỳ thi bật tính năng ShuffleOptions (xáo trộn đáp án)
+                if (exam.ShuffleOptions)
+                {
+                    opts = opts.OrderBy(x => random.Next()).ToList();
+                }
 
                 int labelIdx = 0;
                 foreach (var o in opts)
@@ -126,7 +145,6 @@ public class ExamService : IExamService
             .Include(q => q.UserExam).ThenInclude(u => u!.Exam)
             .FirstOrDefaultAsync(q => q.UserExamQuestionId == userExamQuestionId);
 
-        // Chỉ lưu nếu bài thi đang ở trạng thái "Đang làm" và thuộc sinh viên đang đăng nhập
         var now = DateTime.Now;
         if (ueq?.UserExam == null
             || ueq.UserExam.Status != 1
@@ -137,7 +155,6 @@ public class ExamService : IExamService
             || now > ueq.UserExam.StartedAt.AddMinutes(ueq.UserExam.Exam.DurationMinutes))
             return false;
 
-        // Kiểm tra đáp án có thuộc câu hỏi này không
         if (!ueq.Options.Any(o => o.UserExamOptionId == selectedOptionId))
             return false;
 

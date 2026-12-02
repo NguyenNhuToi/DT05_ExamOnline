@@ -1,0 +1,54 @@
+﻿@model List<ExamOnlineDB.Models.Subject>
+@{
+    ViewData["Title"] = "Quản lý Chủ đề";
+    Layout = "~/Views/Shared/_Layout.cshtml";
+}
+
+<div class="container mt-4">
+    <h2>Quản lý Chủ đề Môn học</h2>
+    @if (TempData["Success"] != null)
+    {
+        <div class="alert alert-success">@TempData["Success"]</div>
+    }
+
+    @if (Model == null || !Model.Any())
+    {
+        <div class="alert alert-warning">Bạn chưa được phân công phụ trách môn học nào.</div>
+    }
+    else
+    {
+        @foreach (var subject in Model)
+        {
+            <div class="card shadow-sm mb-4">
+                <div class="card-header bg-primary text-white">
+                    <strong>Môn: @subject.SubjectName (@subject.SubjectCode)</strong>
+                </div>
+                <div class="card-body">
+                    <ul class="list-group mb-3">
+                        @if (subject.Topics == null || !subject.Topics.Any(t => t.IsActive))
+                        {
+                            <li class="list-group-item text-muted">Chưa có chủ đề nào.</li>
+                        }
+                        else
+                        {
+                            @foreach (var topic in subject.Topics.Where(t => t.IsActive))
+                            {
+                                <li class="list-group-item d-flex justify-content-between align-items-center">
+                                    @topic.TopicName
+                                </li>
+                            }
+                        }
+                    </ul>
+                    
+                    <!-- Form thêm chủ đề nhanh -->
+                    <form asp-action="CreateTopic" method="post" class="d-flex">
+                        @Html.AntiForgeryToken()
+                        <input type="hidden" name="subjectId" value="@subject.SubjectId" />
+                        <input type="text" name="topicName" class="form-control me-2" placeholder="Nhập tên chủ đề mới..." required />
+                        <button type="submit" class="btn btn-success">Thêm</button>
+                    </form>
+                </div>
+            </div>
+        }
+    }
+</div>

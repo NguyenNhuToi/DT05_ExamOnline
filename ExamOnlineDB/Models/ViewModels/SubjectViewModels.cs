@@ -22,6 +22,9 @@ public class SubjectCreateEditViewModel
     public string? Description { get; set; }
 
     public bool IsActive { get; set; } = true;
+
+    // THÊM DÒNG NÀY ĐỂ SỬA LỖI
+    public int? TeacherId { get; set; }
 }
 
 // --- CHỦ ĐỀ ---

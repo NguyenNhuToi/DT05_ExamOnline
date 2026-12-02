@@ -22,7 +22,6 @@
                         {
                             <li class="nav-item"><a class="nav-link" asp-area="Admin" asp-controller="Dashboard" asp-action="Index">Quản trị</a></li>
                             <li class="nav-item"><a class="nav-link" asp-area="Admin" asp-controller="Users" asp-action="Index">Tài khoản</a></li>
-                            <!-- MENU MỚI: QUẢN LÝ MÔN HỌC -->
                             <li class="nav-item"><a class="nav-link" asp-area="Admin" asp-controller="Subjects" asp-action="Index">Môn học</a></li>
                         }
 
@@ -30,6 +29,7 @@
                         @if (User.IsInRole("Teacher") || Context.Session.GetString("RoleName") == "Teacher")
                         {
                             <li class="nav-item"><a class="nav-link" asp-area="Teacher" asp-controller="Questions" asp-action="Index">Câu hỏi</a></li>
+                            <li class="nav-item"><a class="nav-link" asp-area="Teacher" asp-controller="Topics" asp-action="Index">Chủ đề của tôi</a></li>
                             <li class="nav-item"><a class="nav-link" asp-area="Teacher" asp-controller="Matrix" asp-action="Index">Ma trận</a></li>
                             <li class="nav-item"><a class="nav-link" asp-area="Teacher" asp-controller="Exams" asp-action="Index">Quản lý Kỳ thi</a></li>
                             <li class="nav-item"><a class="nav-link" asp-area="Teacher" asp-controller="Preview" asp-action="Index">Xem trước đề</a></li>
@@ -52,7 +52,7 @@
                                     Xin chào, @Context.Session.GetString("FullName")
                                 </span>
                             </li>
-                            <!-- MENU MỚI: HỒ SƠ CÁ NHÂN -->
+                            <!-- MENU HỒ SƠ & ĐỔI MẬT KHẨU -->
                             <li class="nav-item">
                                 <a class="nav-link" asp-area="" asp-controller="Profile" asp-action="Index">Hồ sơ</a>
                             </li>

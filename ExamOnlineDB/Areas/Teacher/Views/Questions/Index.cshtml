@@ -10,27 +10,32 @@
     <div class="d-flex justify-content-between align-items-center mb-3">
         <h2>Ngân hàng câu hỏi</h2>
         <div>
-            <a class="btn btn-success" asp-action="Create">+ Thêm câu hỏi</a>
-            <a class="btn btn-info text-white" asp-action="Import">📥 Import từ File</a> <!-- Nút mới thêm -->
+            <a class="btn btn-success" asp-action="Create">
+                <i class="bi bi-plus-circle"></i> + Thêm câu hỏi
+            </a>
+            <a class="btn btn-info text-white" asp-action="Import">
+                📥 Import từ File
+            </a>
         </div>
     </div>
 
-    <div class="row mt-3 bg-light p-3 rounded mb-3 shadow-sm align-items-center">
-        <div class="col-md-4">
-            <span>Tổng: <b>@Model.TotalCount</b></span>
-        </div>
-        <div class="col-md-2">
-            <span>Dễ: <b>@Model.EasyCount</b></span>
-        </div>
-        <div class="col-md-2">
-            <span>TB: <b>@Model.MediumCount</b></span>
-        </div>
-        <div class="col-md-2">
-            <span>Khó: <b>@Model.HardCount</b></span>
-        </div>
-        
-        <!-- Thanh tìm kiếm -->
-        <div class="col-md-12 mt-2">
+    <!-- Thẻ thống kê & Tìm kiếm -->
+    <div class="card shadow-sm mb-3">
+        <div class="card-body p-3">
+            <div class="row align-items-center mb-3">
+                <div class="col-md-3">
+                    <span class="text-secondary">Tổng số câu:</span> <span class="fw-bold fs-5 text-primary">@Model.TotalCount</span>
+                </div>
+                <div class="col-md-3">
+                    <span class="badge bg-success">Dễ: @Model.EasyCount</span>
+                </div>
+                <div class="col-md-3">
+                    <span class="badge bg-warning text-dark">TB: @Model.MediumCount</span>
+                </div>
+                <div class="col-md-3">
+                    <span class="badge bg-danger">Khó: @Model.HardCount</span>
+                </div>
+            </div>
             <form asp-action="Index" method="get" class="d-flex">
                 <input type="text" name="searchString" value="@ViewBag.SearchString" class="form-control me-2" placeholder="Tìm kiếm theo nội dung câu hỏi..." />
                 <button type="submit" class="btn btn-primary">Tìm kiếm</button>
@@ -38,26 +43,33 @@
         </div>
     </div>
 
+    <!-- Bảng danh sách -->
     <div class="card shadow-sm">
         <div class="card-body p-0">
-            <table class="table table-hover table-striped mb-0">
+            <table class="table table-hover table-striped mb-0 align-middle">
                 <thead class="table-light">
                     <tr>
-                        <th>#</th>
-                        <th>Nội dung</th>
+                        <th class="text-center" style="width: 50px;">STT</th>
+                        <th>Nội dung câu hỏi</th>
                         <th>Chủ đề</th>
                         <th class="text-center">Mức độ</th>
                         <th class="text-center">Đáp án</th>
-                        <th class="text-center">Thao tác</th>
+                        <th class="text-center" style="width: 120px;">Thao tác</th>
                     </tr>
                 </thead>
                 <tbody>
+                    @{
+                        // Tính số thứ tự (STT) dựa vào trang hiện tại
+                        int pageNumber = ViewBag.PagedList.PageNumber;
+                        int pageSize = ViewBag.PagedList.PageSize;
+                        int stt = (pageNumber - 1) * pageSize + 1;
+                    }
                     @foreach (var q in Model.Questions)
                     {
                         <tr>
-                            <td>@q.QuestionId</td>
+                            <td class="text-center">@stt</td>
                             <td>@q.Content</td>
-                            <td>@q.Topic?.TopicName</td>
+                            <td><span class="text-muted small">@q.Topic?.TopicName</span></td>
                             <td class="text-center">
                                 @if (q.DifficultyLevel == 1)
                                 {
@@ -65,29 +77,40 @@
                                 }
                                 else if (q.DifficultyLevel == 2)
                                 {
+
                                     <span class="badge bg-warning text-dark">TB</span>
                                 }
                                 else
                                 {
+
                                     <span class="badge bg-danger">Khó</span>
                                 }
                             </td>
-                            <td class="text-center">@q.Options.Count</td>
                             <td class="text-center">
-                                <a class="btn btn-sm btn-outline-primary" asp-action="Edit" asp-route-id="@q.QuestionId">Sửa</a>
-                                <form asp-action="Delete" asp-route-id="@q.QuestionId" method="post" class="d-inline">
-                                    @Html.AntiForgeryToken()
-                                    <button type="submit" class="btn btn-sm btn-outline-danger" onclick="return confirm('Xóa mềm câu hỏi?')">Xóa</button>
-                                </form>
+                                <span class="badge bg-secondary">@q.Options.Count</span>
+                            </td>
+                            <td class="text-center">
+                                <div class="btn-group btn-group-sm">
+                                    <a class="btn btn-outline-primary" asp-action="Edit" asp-route-id="@q.QuestionId" title="Sửa">
+                                        ✏️ Sửa
+                                    </a>
+                                    <form asp-action="Delete" asp-route-id="@q.QuestionId" method="post" class="d-inline">
+                                        @Html.AntiForgeryToken()
+                                        <button type="submit" class="btn btn-outline-danger" onclick="return confirm('Xóa mềm câu hỏi?')" title="Xóa">
+                                            🗑️ Xóa
+                                        </button>
+                                    </form>
+                                </div>
                             </td>
                         </tr>
+                        stt++;
                     }
                 </tbody>
             </table>
         </div>
     </div>
 
-    <!-- Thanh Phân trang -->
+    <!-- Phân trang -->
     <div class="d-flex justify-content-center mt-4">
         @Html.PagedListPager((IPagedList)ViewBag.PagedList, page => Url.Action("Index", new { page = page, searchString = ViewBag.SearchString }), new PagedListRenderOptions
         {

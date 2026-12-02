@@ -3,6 +3,7 @@ using ExamOnlineDB.Models;
 using ExamOnlineDB.ViewModels;
 using Microsoft.AspNetCore.Mvc;
 using Microsoft.EntityFrameworkCore;
+using Microsoft.AspNetCore.Mvc.Rendering; // Thêm dòng này để dùng SelectList
 
 namespace ExamOnlineDB.Areas.Admin.Controllers;
 
@@ -12,22 +13,42 @@ public class SubjectsController : Controller
     private readonly ExamOnlineDBContext _db;
     public SubjectsController(ExamOnlineDBContext db) => _db = db;
 
-    // Kiểm tra quyền Admin
     private bool IsAdmin() => HttpContext.Session.GetString("RoleName") == "Admin";
+
+    // Hàm hỗ trợ lấy danh sách Giảng viên (hiển thị Mã - Tên)
+    private async Task PopulateTeachersDropDown(object? selectedTeacherId = null)
+    {
+        var teachers = await _db.Users
+            .Where(u => u.Role.RoleName == "Teacher" && u.IsActive)
+            .Select(u => new
+            {
+                u.UserId,
+                DisplayName = u.UserCode + " - " + u.FullName
+            })
+            .ToListAsync();
+
+        ViewBag.Teachers = new SelectList(teachers, "UserId", "DisplayName", selectedTeacherId);
+    }
 
     // ================== MÔN HỌC ==================
     public async Task<IActionResult> Index()
     {
         if (!IsAdmin()) return RedirectToAction("Login", "Account", new { area = "" });
 
-        var subjects = await _db.Subjects.OrderBy(s => s.SubjectCode).ToListAsync();
+        // Lấy kèm thông tin Giảng viên để hiển thị ra bảng
+        var subjects = await _db.Subjects
+            .Include(s => s.Teacher)
+            .OrderBy(s => s.SubjectCode)
+            .ToListAsync();
+
         return View(new SubjectListViewModel { Subjects = subjects });
     }
 
     [HttpGet]
-    public IActionResult Create()
+    public async Task<IActionResult> Create()
     {
         if (!IsAdmin()) return RedirectToAction("Login", "Account", new { area = "" });
+        await PopulateTeachersDropDown();
         return View(new SubjectCreateEditViewModel());
     }
 
@@ -44,12 +65,14 @@ public class SubjectsController : Controller
                 SubjectCode = model.SubjectCode,
                 SubjectName = model.SubjectName,
                 Description = model.Description,
+                TeacherId = model.TeacherId, // Gán Giảng viên
                 IsActive = model.IsActive
             });
             await _db.SaveChangesAsync();
             TempData["Success"] = "Thêm môn học thành công!";
             return RedirectToAction(nameof(Index));
         }
+        await PopulateTeachersDropDown(model.TeacherId);
         return View(model);
     }
 
@@ -61,12 +84,15 @@ public class SubjectsController : Controller
         var subject = await _db.Subjects.FindAsync(id);
         if (subject == null) return NotFound();
 
+        await PopulateTeachersDropDown(subject.TeacherId);
+
         return View(new SubjectCreateEditViewModel
         {
             SubjectId = subject.SubjectId,
             SubjectCode = subject.SubjectCode,
             SubjectName = subject.SubjectName,
             Description = subject.Description,
+            TeacherId = subject.TeacherId, // Lấy Giảng viên hiện tại
             IsActive = subject.IsActive
         });
     }
@@ -85,15 +111,18 @@ public class SubjectsController : Controller
             subject.SubjectCode = model.SubjectCode;
             subject.SubjectName = model.SubjectName;
             subject.Description = model.Description;
+            subject.TeacherId = model.TeacherId; // Cập nhật Giảng viên
             subject.IsActive = model.IsActive;
+
             await _db.SaveChangesAsync();
             TempData["Success"] = "Cập nhật môn học thành công!";
             return RedirectToAction(nameof(Index));
         }
+        await PopulateTeachersDropDown(model.TeacherId);
         return View(model);
     }
 
-    // Xóa mềm (đổi trạng thái)
+    // Xóa mềm
     [HttpPost]
     [ValidateAntiForgeryToken]
     public async Task<IActionResult> Delete(int id)
@@ -110,7 +139,7 @@ public class SubjectsController : Controller
         return RedirectToAction(nameof(Index));
     }
 
-    // ================== CHỦ ĐỀ (Nằm trong Môn học) ==================
+    // ================== CHỦ ĐỀ ==================
     public async Task<IActionResult> Topics(int subjectId)
     {
         if (!IsAdmin()) return RedirectToAction("Login", "Account", new { area = "" });
