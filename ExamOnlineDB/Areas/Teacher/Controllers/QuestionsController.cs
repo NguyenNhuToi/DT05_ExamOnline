@@ -64,12 +64,9 @@ public class QuestionsController : Controller
     // GET: /Teacher/Questions/Create
     public async Task<IActionResult> Create()
     {
-        if (!IsTeacher())
-            return RedirectToAction("Login", "Account", new { area = "" });
-
+        if (!IsTeacher()) return RedirectToAction("Login", "Account", new { area = "" });
         ViewBag.Subjects = await _db.Subjects.Where(s => s.IsActive).ToListAsync();
         ViewBag.Topics = new List<Topic>();
-
         return View();
     }
 
@@ -124,17 +121,12 @@ public class QuestionsController : Controller
     // GET: /Teacher/Questions/Edit/5
     public async Task<IActionResult> Edit(int id)
     {
-        if (!IsTeacher())
-            return RedirectToAction("Login", "Account", new { area = "" });
-        var q = await _db.Questions
-            .Include(x => x.Options)
-            .FirstOrDefaultAsync(x => x.QuestionId == id);
-
+        if (!IsTeacher()) return RedirectToAction("Login", "Account", new { area = "" });
+        var q = await _db.Questions.Include(x => x.Options).FirstOrDefaultAsync(x => x.QuestionId == id);
         if (q == null || !q.IsActive) return NotFound();
 
         ViewBag.Subjects = await _db.Subjects.Where(s => s.IsActive).ToListAsync();
         ViewBag.Topics = await _db.Topics.Where(t => t.IsActive).ToListAsync();
-
         return View(q);
     }
 
@@ -143,12 +135,8 @@ public class QuestionsController : Controller
     [ValidateAntiForgeryToken]
     public async Task<IActionResult> Edit(int id, [Bind("Content,DifficultyLevel,TopicId")] Question question, List<string> optionContent, int correctIndex)
     {
-        if (!IsTeacher())
-            return RedirectToAction("Login", "Account", new { area = "" });
-        var q = await _db.Questions
-            .Include(x => x.Options)
-            .FirstOrDefaultAsync(x => x.QuestionId == id);
-
+        if (!IsTeacher()) return RedirectToAction("Login", "Account", new { area = "" });
+        var q = await _db.Questions.Include(x => x.Options).FirstOrDefaultAsync(x => x.QuestionId == id);
         if (q == null || !q.IsActive) return NotFound();
 
         var filteredOptions = (optionContent ?? new List<string>())
@@ -173,7 +161,7 @@ public class QuestionsController : Controller
         q.TopicId = question.TopicId;
         q.UpdatedAt = DateTime.Now;
 
-        // KHÔNG XÓA ĐÁP ÁN CŨ - CHỈ CẬP NHẬT NỘI DUNG
+        // Xử lý cập nhật đáp án (Không dùng RemoveRange để tránh lỗi khóa ngoại)
         var oldOptions = q.Options.OrderBy(o => o.OptionId).ToList();
         var newOptions = filteredOptions;
 
@@ -191,13 +179,11 @@ public class QuestionsController : Controller
 
             if (i < oldOptions.Count)
             {
-                // Cập nhật nội dung đáp án cũ
                 oldOptions[i].Content = newOptions[i];
                 oldOptions[i].IsCorrect = isCorrect;
             }
             else
             {
-                // Nếu số lượng đáp án mới nhiều hơn cũ -> Thêm mới
                 _db.QuestionOptions.Add(new QuestionOption
                 {
                     QuestionId = q.QuestionId,
@@ -207,12 +193,10 @@ public class QuestionsController : Controller
             }
         }
 
-        // Nếu số đáp án cũ nhiều hơn mới -> Ẩn bớt (Không xóa cứng)
         if (oldOptions.Count > newOptions.Count)
         {
             for (int i = newOptions.Count; i < oldOptions.Count; i++)
             {
-                // Kiểm tra xem đáp án cũ có đang được dùng trong bài thi không
                 bool isUsed = await _db.UserExamOptions.AnyAsync(u => u.OriginalOptionId == oldOptions[i].OptionId);
                 if (!isUsed)
                 {
@@ -285,14 +269,33 @@ public class QuestionsController : Controller
 
                 if (string.IsNullOrWhiteSpace(line)) continue;
 
+                // Sử dụng hàm ParseCsvLine để tách chuỗi đúng cách (bỏ qua dấu phẩy trong ngoặc kép)
                 var parts = ParseCsvLine(line);
                 if (parts.Count < 7) continue;
+
+                // LÀM SẠCH DỮ LIỆU TRƯỚC KHI LƯU
+                var content = CleanString(parts[0]);
+                var difficultyStr = CleanString(parts[1]);
+                var answerA = CleanString(parts[2]);
+                var answerB = CleanString(parts[3]);
+                var answerC = CleanString(parts[4]);
+                var answerD = CleanString(parts[5]);
+                var correctChar = CleanString(parts[6]).ToUpper();
+
+                if (string.IsNullOrWhiteSpace(content) || string.IsNullOrWhiteSpace(correctChar)) continue;
+
+                // Xác định mức độ (mặc định là 1 nếu không đọc được)
+                byte difficulty = 1;
+                if (byte.TryParse(difficultyStr, out var d) && d >= 1 && d <= 3)
+                {
+                    difficulty = d;
+                }
 
                 var question = new Question
                 {
                     TopicId = model.TopicId,
-                    Content = CleanString(parts[0]),
-                    DifficultyLevel = byte.TryParse(CleanString(parts[1]), out var diff) ? diff : (byte)1,
+                    Content = content,
+                    DifficultyLevel = difficulty,
                     CreatedBy = creatorId.Value,
                     CreatedAt = DateTime.Now,
                     IsActive = true
@@ -301,22 +304,25 @@ public class QuestionsController : Controller
                 _db.Questions.Add(question);
                 await _db.SaveChangesAsync();
 
-                string correctAnswerChar = CleanString(parts[6]).ToUpper();
-
-                for (int i = 2; i <= 5; i++)
+                // Thêm đáp án
+                var options = new List<(string Content, char Label)>
                 {
-                    if (string.IsNullOrWhiteSpace(parts[i])) continue;
+                    (answerA, 'A'), (answerB, 'B'), (answerC, 'C'), (answerD, 'D')
+                };
 
-                    char charIndex = (char)('A' + (i - 2));
-                    bool isCorrect = (correctAnswerChar == charIndex.ToString());
+                foreach (var opt in options)
+                {
+                    if (string.IsNullOrWhiteSpace(opt.Content)) continue;
+                    bool isCorrect = (correctChar == opt.Label.ToString());
 
                     _db.QuestionOptions.Add(new QuestionOption
                     {
                         QuestionId = question.QuestionId,
-                        Content = CleanString(parts[i]),
+                        Content = opt.Content,
                         IsCorrect = isCorrect
                     });
                 }
+
                 await _db.SaveChangesAsync();
                 successCount++;
             }
@@ -331,14 +337,14 @@ public class QuestionsController : Controller
         }
     }
 
-    // Hàm phụ: Làm sạch chuỗi
+    // Hàm phụ: Làm sạch chuỗi (Xóa khoảng trắng và dấu ngoặc kép ở 2 đầu)
     private string CleanString(string input)
     {
         if (string.IsNullOrWhiteSpace(input)) return string.Empty;
         return input.Trim().Trim('"');
     }
 
-    // Hàm phụ: Phân tích dòng CSV chuẩn
+    // Hàm phụ: Phân tích dòng CSV chuẩn (Hỗ trợ dấu phẩy nằm trong ngoặc kép)
     private List<string> ParseCsvLine(string line)
     {
         var result = new List<string>();
@@ -351,6 +357,7 @@ public class QuestionsController : Controller
 
             if (c == '\"')
             {
+                // Nếu gặp 2 dấu ngoặc kép liên tiếp (""), nó đại diện cho 1 dấu ngoặc kép thực sự
                 if (inQuotes && i + 1 < line.Length && line[i + 1] == '\"')
                 {
                     currentPart.Append('\"');
@@ -381,8 +388,7 @@ public class QuestionsController : Controller
     [ValidateAntiForgeryToken]
     public async Task<IActionResult> Delete(int id)
     {
-        if (!IsTeacher())
-            return RedirectToAction("Login", "Account", new { area = "" });
+        if (!IsTeacher()) return RedirectToAction("Login", "Account", new { area = "" });
         var q = await _db.Questions.FindAsync(id);
         if (q != null)
         {

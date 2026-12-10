@@ -1,148 +1,200 @@
-html {
-  font-size: 14px;
-}
-
-@media (min-width: 768px) {
-  html {
-    font-size: 16px;
-  }
-}
-
-.btn:focus, .btn:active:focus, .btn-link.nav-link:focus, .form-control:focus, .form-check-input:focus {
-  box-shadow: 0 0 0 0.1rem white, 0 0 0 0.25rem #258cfb;
-}
-
-html {
-  position: relative;
-  min-height: 100%;
-}
+/* =========================================================
+   1. GLOBAL & TYPOGRAPHY
+   ========================================================= */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
 
 body {
-  margin-bottom: 60px;
+    font-family: 'Inter', sans-serif;
+    background-color: #f0f2f5;
+    /* HÌNH NỀN TỔNG THỂ (Nếu muốn): Thay đường dẫn ảnh của bạn vào đây */
+    /* background-image: url('/images/bg-pattern.png'); */
+    color: #333;
+    padding-bottom: 80px;
 }
 
-.form-floating > .form-control-plaintext::placeholder, .form-floating > .form-control::placeholder {
-  color: var(--bs-secondary-color);
-  text-align: end;
-}
-
-.form-floating > .form-control-plaintext:focus::placeholder, .form-floating > .form-control:focus::placeholder {
-  text-align: start;
-}
-
-html {
-    font-size: 14px;
-}
-
-@media (min-width: 768px) {
-    html {
-        font-size: 16px;
-    }
-}
-
-body {
-    padding-bottom: 60px;
-}
-
-.card-header {
-    font-weight: 600;
-}
-
-.answer-radio:checked + label {
-    font-weight: bold;
-    color: #0d6efd;
+h1, h2, h3, h4, h5, h6 {
+    font-weight: 700;
+    color: #1a202c;
+    letter-spacing: -0.5px;
 }
 
 /* =========================================================
-   GIAO DIỆN TRANG LÀM BÀI THI (TAKE EXAM)
+   2. NAVBAR (Thanh điều hướng)
    ========================================================= */
+.navbar {
+    background: rgba(13, 110, 253, 0.95) !important; /* Hiệu ứng kính mờ */
+    backdrop-filter: blur(10px);
+    box-shadow: 0 4px 30px rgba(0, 0, 0, 0.1);
+    padding: 1rem 0;
+}
 
-/* Hiệu ứng hover cho thẻ câu hỏi */
+.navbar-brand {
+    font-weight: 800;
+    font-size: 1.5rem;
+    display: flex;
+    align-items: center;
+}
+
+    /* CHỖ THÊM LOGO: Nếu bạn có file logo.png trong thư mục images */
+    .navbar-brand::before {
+        content: "";
+        display: inline-block;
+        width: 32px;
+        height: 32px;
+        margin-right: 10px;
+        background-image: url('/images/Logo.png'); /* Đổi tên ảnh logo của bạn ở đây */
+        background-size: contain;
+        background-repeat: no-repeat;
+    }
+
+/* =========================================================
+   3. CARDS & GLASSMORPHISM
+   ========================================================= */
 .card {
-    border: 1px solid #e0e0e0;
-    border-radius: 8px;
-    box-shadow: 0 2px 4px rgba(0,0,0,0.05);
-    transition: all 0.2s ease-in-out;
+    background: rgba(255, 255, 255, 0.9);
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    border-radius: 16px;
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.05);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    overflow: hidden;
 }
 
     .card:hover {
-        box-shadow: 0 5px 15px rgba(0,0,0,0.1);
-        border-color: #b3d7ff;
+        transform: translateY(-5px);
+        box-shadow: 0 12px 40px rgba(0, 0, 0, 0.1);
     }
 
-/* Phần Header của câu hỏi */
 .card-header {
-    background-color: #f8f9fa;
-    border-bottom: 1px solid #e0e0e0;
+    background: linear-gradient(to right, #f8f9fa, #ffffff);
+    border-bottom: 1px solid #edf2f7;
+    padding: 1.25rem 1.5rem;
     font-weight: 600;
-    padding: 12px 20px;
-    border-top-left-radius: 8px;
-    border-top-right-radius: 8px;
 }
 
-/* Các phương án trả lời */
-.form-check {
-    padding: 10px 15px 10px 40px;
-    border-radius: 6px;
-    transition: background-color 0.2s;
-    cursor: pointer;
-    margin-bottom: 5px;
+/* =========================================================
+   4. TABLES (Bảng biểu)
+   ========================================================= */
+.table {
+    border-collapse: separate;
+    border-spacing: 0;
 }
 
-    .form-check:hover {
-        background-color: #f1f8ff;
+    .table thead th {
+        background-color: #f8fafc;
+        color: #64748b;
+        font-weight: 600;
+        text-transform: uppercase;
+        font-size: 0.75rem;
+        letter-spacing: 1px;
+        border-bottom: 1px solid #e2e8f0;
+        padding: 1rem;
     }
 
-/* Khi chọn đáp án, làm nổi bật dòng đó */
-.form-check-input:checked + .form-check-label {
+    .table tbody td {
+        padding: 1rem;
+        vertical-align: middle;
+        border-bottom: 1px solid #edf2f7;
+        color: #334155;
+    }
+
+.table-hover tbody tr:hover {
+    background-color: #f1f5f9;
+}
+
+/* =========================================================
+   5. BUTTONS (Nút bấm)
+   ========================================================= */
+.btn {
+    border-radius: 10px;
     font-weight: 600;
-    color: #0d6efd;
+    padding: 0.6rem 1.2rem;
+    transition: all 0.2s ease;
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
 }
 
-/* Tùy chỉnh nút Radio to và dễ bấm hơn */
-.form-check-input {
-    width: 1.2em;
-    height: 1.2em;
-    margin-top: 0.15em;
-    margin-left: -1.8em;
-    cursor: pointer;
-}
-
-/* Nhãn trạng thái câu hỏi */
-.badge {
-    font-size: 0.85em;
-    padding: 0.5em 0.8em;
-    border-radius: 20px;
-}
-
-/* Đồng hồ đếm ngược */
-.alert-warning {
-    background-color: #fff3cd;
-    border-color: #ffecb5;
-    color: #856404;
-    font-size: 1.1rem;
-    border-radius: 8px;
-}
-
-#countdown {
-    font-weight: 700;
-    font-size: 1.3rem;
-    font-family: monospace;
-    color: #dc3545;
-    letter-spacing: 1px;
-}
-
-/* Nút nộp bài */
-#btnSubmit {
-    padding: 12px 40px;
-    font-size: 1.2rem;
-    font-weight: bold;
-    border-radius: 30px;
-    box-shadow: 0 4px 6px rgba(25, 135, 84, 0.3);
-    transition: all 0.3s ease;
-}
-
-    #btnSubmit:hover {
+    .btn:hover {
         transform: translateY(-2px);
-        box-shadow: 0 6px 12px rgba(25, 135, 84, 0.4);
+        box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
     }
+
+.btn-primary {
+    background: linear-gradient(135deg, #3b82f6, #2563eb);
+    border: none;
+}
+
+.btn-success {
+    background: linear-gradient(135deg, #10b981, #059669);
+    border: none;
+}
+
+/* =========================================================
+   6. EMPTY STATE (Trạng thái trống - Có hình ảnh minh họa)
+   ========================================================= */
+.empty-state {
+    text-align: center;
+    padding: 3rem 1rem;
+    background-color: #fff;
+    border-radius: 16px;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.05);
+}
+
+    .empty-state img {
+        /* CHỖ THÊM ẢNH TRẠNG THÁI TRỐNG: */
+        max-width: 250px;
+        margin-bottom: 1.5rem;
+        opacity: 0.8;
+    }
+
+    .empty-state h4 {
+        color: #64748b;
+        font-weight: 500;
+        margin-bottom: 0.5rem;
+    }
+
+    .empty-state p {
+        color: #94a3b8;
+        font-size: 0.95rem;
+    }
+
+/* =========================================================
+   7. LOGIN PAGE (Giao diện Đăng nhập)
+   ========================================================= */
+.login-container {
+    min-height: 80vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    /* CHỖ THÊM ẢNH NỀN ĐĂNG NHẬP: */
+    background-image: url('/images/Background.avif');
+    background-size: cover;
+    background-position: center;
+    border-radius: 20px;
+    margin-top: 2rem;
+    box-shadow: inset 0 0 0 2000px rgba(0, 0, 0, 0.4); /* Lớp phủ tối mờ */
+}
+
+.login-card {
+    background: white;
+    backdrop-filter: blur(12px);
+    border: 1px solid rgba(255, 255, 255, 0.5);
+    border-radius: 20px;
+    padding: 2.5rem;
+    width: 100%;
+    max-width: 450px;
+    box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.25);
+}
+
+/* =========================================================
+   8. FOOTER
+   ========================================================= */
+.footer {
+    background: #fff;
+    border-top: 1px solid #edf2f7;
+    color: #64748b;
+    padding: 1.5rem 0;
+    position: fixed;
+    bottom: 0;
+    width: 100%;
+    z-index: 100;
+}

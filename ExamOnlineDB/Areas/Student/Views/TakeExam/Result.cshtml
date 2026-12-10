@@ -38,17 +38,11 @@
             
             <hr />
             <div class="mt-4">
-                <!-- Nút xem chi tiết câu đúng/sai -->
                 <a asp-action="Review" asp-route-userExamId="@Model.UserExamId" class="btn btn-info text-white">
                     🔍 Xem chi tiết bài làm
                 </a>
-                
-                <a asp-area="Student" asp-controller="History" asp-action="Index" class="btn btn-primary">
-                    Lịch sử thi
-                </a>
-                <a asp-area="Student" asp-controller="Exams" asp-action="Index" class="btn btn-secondary">
-                    Về danh sách kỳ thi
-                </a>
+                <a asp-area="Student" asp-controller="History" asp-action="Index" class="btn btn-primary">Lịch sử thi</a>
+                <a asp-area="Student" asp-controller="Exams" asp-action="Index" class="btn btn-secondary">Về danh sách kỳ thi</a>
             </div>
         </div>
     </div>
