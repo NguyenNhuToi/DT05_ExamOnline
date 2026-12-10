@@ -230,7 +230,6 @@ D:\K24CNT1-NET\ExamOnline_G4_K24CNT1\ExamOnlineDB\obj\Debug\net10.0\compressed\r
 D:\K24CNT1-NET\ExamOnline_G4_K24CNT1\ExamOnlineDB\obj\Debug\net10.0\compressed\3cl6zqq0hq-{0}-9766w5cv3e-9766w5cv3e.gz
 D:\K24CNT1-NET\ExamOnline_G4_K24CNT1\ExamOnlineDB\obj\Debug\net10.0\compressed\xsq7ljuq9i-{0}-61n19gt1b8-61n19gt1b8.gz
 D:\K24CNT1-NET\ExamOnline_G4_K24CNT1\ExamOnlineDB\obj\Debug\net10.0\compressed\ehp1tqrhql-{0}-u0md4211vq-u0md4211vq.gz
-D:\K24CNT1-NET\ExamOnline_G4_K24CNT1\ExamOnlineDB\obj\Debug\net10.0\compressed\puq7ei1v9o-{0}-lc0c9kdru6-lc0c9kdru6.gz
 D:\K24CNT1-NET\ExamOnline_G4_K24CNT1\ExamOnlineDB\obj\Debug\net10.0\compressed\7cawrb8l61-{0}-uw1xnsz8zs-uw1xnsz8zs.gz
 D:\K24CNT1-NET\ExamOnline_G4_K24CNT1\ExamOnlineDB\obj\Debug\net10.0\compressed\bfkvtc8zky-{0}-fr7q2aak1r-fr7q2aak1r.gz
 D:\K24CNT1-NET\ExamOnline_G4_K24CNT1\ExamOnlineDB\obj\Debug\net10.0\compressed\eyzw6gtjiv-{0}-bqjiyaj88i-bqjiyaj88i.gz
@@ -308,5 +307,8 @@ D:\K24CNT1-NET\ExamOnline_G4_K24CNT1\ExamOnlineDB\obj\Debug\net10.0\refint\ExamO
 D:\K24CNT1-NET\ExamOnline_G4_K24CNT1\ExamOnlineDB\obj\Debug\net10.0\ExamOnlineDB.pdb
 D:\K24CNT1-NET\ExamOnline_G4_K24CNT1\ExamOnlineDB\obj\Debug\net10.0\ExamOnlineDB.genruntimeconfig.cache
 D:\K24CNT1-NET\ExamOnline_G4_K24CNT1\ExamOnlineDB\obj\Debug\net10.0\ref\ExamOnlineDB.dll
-D:\K24CNT1-NET\ExamOnline_G4_K24CNT1\ExamOnlineDB\obj\Debug\net10.0\compressed\crd8w1o5rb-{0}-45f1og0dwr-45f1og0dwr.gz
 D:\K24CNT1-NET\ExamOnline_G4_K24CNT1\ExamOnlineDB\obj\Debug\net10.0\compressed\zkvkqjw8bg-{0}-a03wmna4v7-a03wmna4v7.gz
+D:\K24CNT1-NET\ExamOnline_G4_K24CNT1\ExamOnlineDB\obj\Debug\net10.0\compressed\puq7ei1v9o-{0}-jk3ngz3x0m-jk3ngz3x0m.gz
+D:\K24CNT1-NET\ExamOnline_G4_K24CNT1\ExamOnlineDB\obj\Debug\net10.0\compressed\rsx3lsvc7u-{0}-23nl8c50nm-23nl8c50nm.gz
+D:\K24CNT1-NET\ExamOnline_G4_K24CNT1\ExamOnlineDB\obj\Debug\net10.0\compressed\crd8w1o5rb-{0}-anfzex6n4a-anfzex6n4a.gz
+D:\K24CNT1-NET\ExamOnline_G4_K24CNT1\ExamOnlineDB\obj\Debug\net10.0\compressed\ln80oxklef-{0}-06atatsoh7-06atatsoh7.gz

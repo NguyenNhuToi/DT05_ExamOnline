@@ -34,9 +34,23 @@ public class ExamsController : Controller
     {
         if (!IsTeacher())
             return RedirectToAction("Login", "Account", new { area = "" });
-        ViewBag.Subjects = new SelectList(await _db.Subjects.ToListAsync(), "SubjectId", "SubjectName");
-        ViewBag.Matrices = new SelectList(await _db.ExamMatrices.ToListAsync(), "MatrixId", "MatrixName");
+
+        ViewBag.Subjects = new SelectList(await _db.Subjects.Where(s => s.IsActive).ToListAsync(), "SubjectId", "SubjectName");
+        // Ban đầu chưa chọn môn nên danh sách ma trận để trống
+        ViewBag.Matrices = new SelectList(new List<ExamMatrix>(), "MatrixId", "MatrixName");
+
         return View(new CreateExamViewModel());
+    }
+
+    // API: Lấy danh sách Ma trận theo Môn học (Dùng cho AJAX)
+    [HttpGet]
+    public async Task<IActionResult> GetMatricesBySubject(int subjectId)
+    {
+        var matrices = await _db.ExamMatrices
+            .Where(m => m.SubjectId == subjectId && m.IsActive)
+            .Select(m => new { m.MatrixId, m.MatrixName })
+            .ToListAsync();
+        return Json(matrices);
     }
 
     // POST: /Teacher/Exams/Create
@@ -55,7 +69,6 @@ public class ExamsController : Controller
             if (creatorId is null)
                 return RedirectToAction("Login", "Account", new { area = "" });
 
-            // Tạo mã kỳ thi tự động
             var examCode = $"EXAM_{DateTime.Now:yyyyMMddHHmmss}";
 
             var exam = new Exam
@@ -79,7 +92,7 @@ public class ExamsController : Controller
             return RedirectToAction(nameof(Index));
         }
 
-        ViewBag.Subjects = new SelectList(await _db.Subjects.ToListAsync(), "SubjectId", "SubjectName");
+        ViewBag.Subjects = new SelectList(await _db.Subjects.Where(s => s.IsActive).ToListAsync(), "SubjectId", "SubjectName");
         ViewBag.Matrices = new SelectList(await _db.ExamMatrices.ToListAsync(), "MatrixId", "MatrixName");
         return View(model);
     }
@@ -94,7 +107,6 @@ public class ExamsController : Controller
         var exam = await _db.Exams.FindAsync(id);
         if (exam == null) return NotFound();
 
-        // Đảo trạng thái: Nháp (0) -> Đang mở (1) -> Đã đóng (2) -> Đang mở (1)
         exam.Status = exam.Status == 1 ? (byte)2 : (byte)1;
         await _db.SaveChangesAsync();
         TempData["Success"] = exam.Status == 1 ? "Đã mở kỳ thi." : "Đã đóng kỳ thi.";
@@ -117,7 +129,6 @@ public class ExamsController : Controller
             .Where(p => p.ExamId == id)
             .ToListAsync();
 
-        // Kết quả thi: những sinh viên đã nộp bài
         var results = await _db.UserExams
             .Include(u => u.Student)
             .Where(u => u.ExamId == id && u.Status == 2)
@@ -140,18 +151,8 @@ public class ExamsController : Controller
         var exam = await _db.Exams.FindAsync(id);
         if (exam == null) return NotFound();
 
-        // Lấy tất cả sinh viên (Role = Student)
-        var students = await _db.Users
-            .Where(u => u.IsActive)
-            .ToListAsync();
-
-        // Lấy danh sách đã được phân công
-        var assignedIds = await _db.ExamParticipants
-            .Where(p => p.ExamId == id)
-            .Select(p => p.StudentId)
-            .ToListAsync();
-
-        // Lọc chỉ lấy User có Role là Student
+        var students = await _db.Users.Where(u => u.IsActive).ToListAsync();
+        var assignedIds = await _db.ExamParticipants.Where(p => p.ExamId == id).Select(p => p.StudentId).ToListAsync();
         var studentRole = await _db.Roles.FirstOrDefaultAsync(r => r.RoleName == "Student");
 
         var selection = students
@@ -181,36 +182,24 @@ public class ExamsController : Controller
         if (!IsTeacher())
             return RedirectToAction("Login", "Account", new { area = "" });
         var examExists = await _db.Exams.AnyAsync(e => e.ExamId == examId);
-        if (!examExists)
-            return NotFound();
+        if (!examExists) return NotFound();
 
         var studentRole = await _db.Roles.FirstOrDefaultAsync(r => r.RoleName == "Student");
-        if (studentRole == null)
-            return BadRequest("Chưa cấu hình role Student.");
+        if (studentRole == null) return BadRequest("Chưa cấu hình role Student.");
 
         var validStudentIds = await _db.Users
             .Where(u => u.IsActive && u.RoleId == studentRole.RoleId)
-            .Select(u => u.UserId)
-            .ToListAsync();
+            .Select(u => u.UserId).ToListAsync();
 
         var requestedIds = (selectedStudentIds ?? new List<int>())
-            .Distinct()
-            .Where(validStudentIds.Contains)
-            .ToList();
+            .Distinct().Where(validStudentIds.Contains).ToList();
 
-        // Xóa các phân công cũ
         var oldAssigns = _db.ExamParticipants.Where(p => p.ExamId == examId);
         _db.ExamParticipants.RemoveRange(oldAssigns);
 
-        // Thêm phân công mới
         foreach (var sid in requestedIds)
         {
-            _db.ExamParticipants.Add(new ExamParticipant
-            {
-                ExamId = examId,
-                StudentId = sid,
-                IsEligible = true
-            });
+            _db.ExamParticipants.Add(new ExamParticipant { ExamId = examId, StudentId = sid, IsEligible = true });
         }
 
         await _db.SaveChangesAsync();
@@ -226,13 +215,9 @@ public class ExamsController : Controller
         if (!IsTeacher())
             return RedirectToAction("Login", "Account", new { area = "" });
 
-        var exam = await _db.Exams
-            .Include(e => e.Participants)
-            .FirstOrDefaultAsync(e => e.ExamId == id);
-
+        var exam = await _db.Exams.Include(e => e.Participants).FirstOrDefaultAsync(e => e.ExamId == id);
         if (exam == null) return NotFound();
 
-        // Kiểm tra xem đã có sinh viên làm bài chưa (tránh lỗi ràng buộc dữ liệu)
         bool hasAttempts = await _db.UserExams.AnyAsync(u => u.ExamId == id);
         if (hasAttempts)
         {
@@ -240,11 +225,9 @@ public class ExamsController : Controller
             return RedirectToAction(nameof(Index));
         }
 
-        // Nếu chưa có ai làm, tiến hành xóa
         _db.ExamParticipants.RemoveRange(exam.Participants);
         _db.Exams.Remove(exam);
         await _db.SaveChangesAsync();
-
         TempData["Success"] = "Đã xóa kỳ thi thành công!";
         return RedirectToAction(nameof(Index));
     }

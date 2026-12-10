@@ -18,7 +18,7 @@
             </div>
             <div class="col-md-6 mb-3">
                 <label asp-for="SubjectId" class="form-label">Môn học</label>
-                <select asp-for="SubjectId" asp-items="ViewBag.Subjects" class="form-select">
+                <select asp-for="SubjectId" id="subjectSelect" asp-items="ViewBag.Subjects" class="form-select">
                     <option value="">-- Chọn Môn học --</option>
                 </select>
                 <span asp-validation-for="SubjectId" class="text-danger"></span>
@@ -28,8 +28,8 @@
         <div class="row">
             <div class="col-md-6 mb-3">
                 <label asp-for="MatrixId" class="form-label">Ma trận đề thi</label>
-                <select asp-for="MatrixId" asp-items="ViewBag.Matrices" class="form-select">
-                    <option value="">-- Chọn Ma trận --</option>
+                <select asp-for="MatrixId" id="matrixSelect" class="form-select" required disabled>
+                    <option value="">-- Vui lòng chọn Môn học trước --</option>
                 </select>
                 <span asp-validation-for="MatrixId" class="text-danger"></span>
             </div>
@@ -64,3 +64,7 @@
         <a asp-action="Index" class="btn btn-secondary">Hủy</a>
     </form>
 </div>
+@section Scripts {
+    <script src="~/js/exam-create.js"></script>
+}
+}

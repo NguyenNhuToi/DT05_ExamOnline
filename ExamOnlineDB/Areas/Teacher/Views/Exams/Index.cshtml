@@ -33,6 +33,12 @@
                     </tr>
                 </thead>
                 <tbody>
+                    @if (!Model.Exams.Any())
+                    {
+                        <tr>
+                            <td colspan="6" class="text-center text-muted py-4">Chưa có kỳ thi nào được tạo.</td>
+                        </tr>
+                    }
                     @foreach (var e in Model.Exams)
                     {
                         <tr>
@@ -55,6 +61,11 @@
                                 }
                             </td>
                             <td class="text-center">
+                                <!-- NÚT XEM TRƯỚC MỚI THÊM -->
+                                <a class="btn btn-sm btn-primary" asp-area="Teacher" asp-controller="Preview" asp-action="Index" asp-route-examId="@e.ExamId">
+                                    Xem trước
+                                </a>
+
                                 <a class="btn btn-sm btn-info text-white" asp-action="Details" asp-route-id="@e.ExamId">Chi tiết</a>
                                 
                                 <form asp-action="ToggleStatus" asp-route-id="@e.ExamId" method="post" class="d-inline">
@@ -64,7 +75,6 @@
                                     </button>
                                 </form>
 
-                                <!-- NÚT XÓA MỚI THÊM -->
                                 <form asp-action="Delete" asp-route-id="@e.ExamId" method="post" class="d-inline">
                                     @Html.AntiForgeryToken()
                                     <button type="submit" class="btn btn-sm btn-outline-danger"

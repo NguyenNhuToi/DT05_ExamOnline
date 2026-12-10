@@ -10,7 +10,6 @@
             el.textContent = '00:00';
             alert('Hết giờ làm bài! Hệ thống sẽ tự động nộp bài.');
 
-            // Gọi API nộp bài tự động (Dùng XMLHttpRequest để không bị lỗi TS)
             var xhr = new XMLHttpRequest();
             xhr.open("POST", '/Student/TakeExam/Submit', true);
             xhr.setRequestHeader("Content-Type", "application/x-www-form-urlencoded");
