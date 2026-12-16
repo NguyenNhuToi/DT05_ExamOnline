@@ -9,11 +9,11 @@
       "ExamOnlineDB/1.0.0": {
         "dependencies": {
           "Azure.Identity": "1.21.0",
-          "Microsoft.AspNetCore.Identity.EntityFrameworkCore": "10.0.15",
-          "Microsoft.AspNetCore.Identity.UI": "10.0.15",
-          "Microsoft.Data.SqlClient": "7.1.2",
-          "Microsoft.EntityFrameworkCore.Design": "10.0.15",
-          "Microsoft.EntityFrameworkCore.SqlServer": "10.0.15",
+          "Microsoft.AspNetCore.Identity.EntityFrameworkCore": "10.0.16",
+          "Microsoft.AspNetCore.Identity.UI": "10.0.16",
+          "Microsoft.Data.SqlClient": "8.0.0",
+          "Microsoft.EntityFrameworkCore.Design": "10.0.16",
+          "Microsoft.EntityFrameworkCore.SqlServer": "10.0.16",
           "X.PagedList.EF": "10.6.0",
           "X.PagedList.Mvc.Core": "10.6.0"
         },
@@ -58,23 +58,23 @@
           }
         }
       },
-      "Microsoft.AspNetCore.Identity.EntityFrameworkCore/10.0.15": {
+      "Microsoft.AspNetCore.Identity.EntityFrameworkCore/10.0.16": {
         "dependencies": {
-          "Microsoft.EntityFrameworkCore.Relational": "10.0.15"
+          "Microsoft.EntityFrameworkCore.Relational": "10.0.16"
         },
         "runtime": {
           "lib/net10.0/Microsoft.AspNetCore.Identity.EntityFrameworkCore.dll": {
-            "assemblyVersion": "10.0.15.0",
-            "fileVersion": "10.0.1526.53008",
+            "assemblyVersion": "10.0.16.0",
+            "fileVersion": "10.0.1626.57010",
             "localPath": "Microsoft.AspNetCore.Identity.EntityFrameworkCore.dll"
           }
         }
       },
-      "Microsoft.AspNetCore.Identity.UI/10.0.15": {
+      "Microsoft.AspNetCore.Identity.UI/10.0.16": {
         "runtime": {
           "lib/net10.0/Microsoft.AspNetCore.Identity.UI.dll": {
-            "assemblyVersion": "10.0.15.0",
-            "fileVersion": "10.0.1526.53008",
+            "assemblyVersion": "10.0.16.0",
+            "fileVersion": "10.0.1626.57010",
             "localPath": "Microsoft.AspNetCore.Identity.UI.dll"
           }
         }
@@ -88,11 +88,11 @@
           }
         }
       },
-      "Microsoft.Bcl.Cryptography/9.0.21": {
+      "Microsoft.Bcl.Cryptography/10.0.15": {
         "runtime": {
-          "lib/net9.0/Microsoft.Bcl.Cryptography.dll": {
-            "assemblyVersion": "9.0.0.21",
-            "fileVersion": "9.0.2126.50404",
+          "lib/net10.0/Microsoft.Bcl.Cryptography.dll": {
+            "assemblyVersion": "10.0.0.15",
+            "fileVersion": "10.0.1526.53008",
             "localPath": "Microsoft.Bcl.Cryptography.dll"
           }
         }
@@ -449,216 +449,253 @@
           }
         }
       },
-      "Microsoft.Data.SqlClient/7.1.2": {
+      "Microsoft.Data.SqlClient/8.0.0": {
         "dependencies": {
-          "Microsoft.Bcl.Cryptography": "9.0.21",
-          "Microsoft.Data.SqlClient.Extensions.Abstractions": "7.1.2",
-          "Microsoft.Data.SqlClient.Internal.Logging": "7.1.2",
-          "Microsoft.Data.SqlClient.SNI.runtime": "7.1.2",
-          "Microsoft.IdentityModel.JsonWebTokens": "8.16.0",
-          "Microsoft.IdentityModel.Protocols.OpenIdConnect": "8.16.0",
+          "Microsoft.Bcl.Cryptography": "10.0.15",
+          "Microsoft.Data.SqlClient.Extensions.Abstractions": "8.0.0",
+          "Microsoft.Data.SqlClient.Internal.Logging": "8.0.0",
+          "Microsoft.Data.SqlClient.SNI.runtime": "8.0.0",
           "Microsoft.SqlServer.Server": "1.0.0",
-          "System.Configuration.ConfigurationManager": "9.0.21"
+          "System.Configuration.ConfigurationManager": "10.0.15"
         },
         "runtime": {
-          "lib/net9.0/Microsoft.Data.SqlClient.dll": {
-            "assemblyVersion": "7.0.0.0",
-            "fileVersion": "7.1.2.26316",
+          "lib/net10.0/Microsoft.Data.SqlClient.dll": {
+            "assemblyVersion": "8.0.0.0",
+            "fileVersion": "8.0.0.26330",
             "localPath": "Microsoft.Data.SqlClient.dll"
           }
         },
         "resources": {
-          "lib/net9.0/cs/Microsoft.Data.SqlClient.resources.dll": {
+          "lib/net10.0/cs/Microsoft.Data.SqlClient.resources.dll": {
             "locale": "cs",
             "localPath": "cs/Microsoft.Data.SqlClient.resources.dll"
           },
-          "lib/net9.0/de/Microsoft.Data.SqlClient.resources.dll": {
+          "lib/net10.0/de/Microsoft.Data.SqlClient.resources.dll": {
             "locale": "de",
             "localPath": "de/Microsoft.Data.SqlClient.resources.dll"
           },
-          "lib/net9.0/es/Microsoft.Data.SqlClient.resources.dll": {
+          "lib/net10.0/es/Microsoft.Data.SqlClient.resources.dll": {
             "locale": "es",
             "localPath": "es/Microsoft.Data.SqlClient.resources.dll"
           },
-          "lib/net9.0/fr/Microsoft.Data.SqlClient.resources.dll": {
+          "lib/net10.0/fr/Microsoft.Data.SqlClient.resources.dll": {
             "locale": "fr",
             "localPath": "fr/Microsoft.Data.SqlClient.resources.dll"
           },
-          "lib/net9.0/it/Microsoft.Data.SqlClient.resources.dll": {
+          "lib/net10.0/it/Microsoft.Data.SqlClient.resources.dll": {
             "locale": "it",
             "localPath": "it/Microsoft.Data.SqlClient.resources.dll"
           },
-          "lib/net9.0/ja/Microsoft.Data.SqlClient.resources.dll": {
+          "lib/net10.0/ja/Microsoft.Data.SqlClient.resources.dll": {
             "locale": "ja",
             "localPath": "ja/Microsoft.Data.SqlClient.resources.dll"
           },
-          "lib/net9.0/ko/Microsoft.Data.SqlClient.resources.dll": {
+          "lib/net10.0/ko/Microsoft.Data.SqlClient.resources.dll": {
             "locale": "ko",
             "localPath": "ko/Microsoft.Data.SqlClient.resources.dll"
           },
-          "lib/net9.0/pl/Microsoft.Data.SqlClient.resources.dll": {
+          "lib/net10.0/pl/Microsoft.Data.SqlClient.resources.dll": {
             "locale": "pl",
             "localPath": "pl/Microsoft.Data.SqlClient.resources.dll"
           },
-          "lib/net9.0/pt-BR/Microsoft.Data.SqlClient.resources.dll": {
+          "lib/net10.0/pt-BR/Microsoft.Data.SqlClient.resources.dll": {
             "locale": "pt-BR",
             "localPath": "pt-BR/Microsoft.Data.SqlClient.resources.dll"
           },
-          "lib/net9.0/ru/Microsoft.Data.SqlClient.resources.dll": {
+          "lib/net10.0/ru/Microsoft.Data.SqlClient.resources.dll": {
             "locale": "ru",
             "localPath": "ru/Microsoft.Data.SqlClient.resources.dll"
           },
-          "lib/net9.0/tr/Microsoft.Data.SqlClient.resources.dll": {
+          "lib/net10.0/tr/Microsoft.Data.SqlClient.resources.dll": {
             "locale": "tr",
             "localPath": "tr/Microsoft.Data.SqlClient.resources.dll"
           },
-          "lib/net9.0/zh-Hans/Microsoft.Data.SqlClient.resources.dll": {
+          "lib/net10.0/zh-Hans/Microsoft.Data.SqlClient.resources.dll": {
             "locale": "zh-Hans",
             "localPath": "zh-Hans/Microsoft.Data.SqlClient.resources.dll"
           },
-          "lib/net9.0/zh-Hant/Microsoft.Data.SqlClient.resources.dll": {
+          "lib/net10.0/zh-Hant/Microsoft.Data.SqlClient.resources.dll": {
             "locale": "zh-Hant",
             "localPath": "zh-Hant/Microsoft.Data.SqlClient.resources.dll"
           }
-        },
-        "runtimeTargets": {
-          "runtimes/unix/lib/net9.0/Microsoft.Data.SqlClient.dll": {
-            "rid": "unix",
-            "assetType": "runtime",
-            "assemblyVersion": "7.0.0.0",
-            "fileVersion": "7.1.2.26316",
-            "localPath": "runtimes/unix/lib/net9.0/Microsoft.Data.SqlClient.dll"
-          },
-          "runtimes/win/lib/net9.0/Microsoft.Data.SqlClient.dll": {
-            "rid": "win",
-            "assetType": "runtime",
-            "assemblyVersion": "7.0.0.0",
-            "fileVersion": "7.1.2.26316",
-            "localPath": "runtimes/win/lib/net9.0/Microsoft.Data.SqlClient.dll"
-          }
         }
       },
-      "Microsoft.Data.SqlClient.Extensions.Abstractions/7.1.2": {
+      "Microsoft.Data.SqlClient.Extensions.Abstractions/8.0.0": {
         "dependencies": {
-          "Microsoft.Data.SqlClient.Internal.Logging": "7.1.2"
+          "Microsoft.Data.SqlClient.Internal.Logging": "8.0.0",
+          "System.Configuration.ConfigurationManager": "10.0.15"
         },
         "runtime": {
-          "lib/netstandard2.0/Microsoft.Data.SqlClient.Extensions.Abstractions.dll": {
-            "assemblyVersion": "7.0.0.0",
-            "fileVersion": "7.1.2.26316",
+          "lib/net10.0/Microsoft.Data.SqlClient.Extensions.Abstractions.dll": {
+            "assemblyVersion": "8.0.0.0",
+            "fileVersion": "8.0.0.26330",
             "localPath": "Microsoft.Data.SqlClient.Extensions.Abstractions.dll"
           }
+        },
+        "resources": {
+          "lib/net10.0/cs/Microsoft.Data.SqlClient.Extensions.Abstractions.resources.dll": {
+            "locale": "cs",
+            "localPath": "cs/Microsoft.Data.SqlClient.Extensions.Abstractions.resources.dll"
+          },
+          "lib/net10.0/de/Microsoft.Data.SqlClient.Extensions.Abstractions.resources.dll": {
+            "locale": "de",
+            "localPath": "de/Microsoft.Data.SqlClient.Extensions.Abstractions.resources.dll"
+          },
+          "lib/net10.0/es/Microsoft.Data.SqlClient.Extensions.Abstractions.resources.dll": {
+            "locale": "es",
+            "localPath": "es/Microsoft.Data.SqlClient.Extensions.Abstractions.resources.dll"
+          },
+          "lib/net10.0/fr/Microsoft.Data.SqlClient.Extensions.Abstractions.resources.dll": {
+            "locale": "fr",
+            "localPath": "fr/Microsoft.Data.SqlClient.Extensions.Abstractions.resources.dll"
+          },
+          "lib/net10.0/it/Microsoft.Data.SqlClient.Extensions.Abstractions.resources.dll": {
+            "locale": "it",
+            "localPath": "it/Microsoft.Data.SqlClient.Extensions.Abstractions.resources.dll"
+          },
+          "lib/net10.0/ja/Microsoft.Data.SqlClient.Extensions.Abstractions.resources.dll": {
+            "locale": "ja",
+            "localPath": "ja/Microsoft.Data.SqlClient.Extensions.Abstractions.resources.dll"
+          },
+          "lib/net10.0/ko/Microsoft.Data.SqlClient.Extensions.Abstractions.resources.dll": {
+            "locale": "ko",
+            "localPath": "ko/Microsoft.Data.SqlClient.Extensions.Abstractions.resources.dll"
+          },
+          "lib/net10.0/pl/Microsoft.Data.SqlClient.Extensions.Abstractions.resources.dll": {
+            "locale": "pl",
+            "localPath": "pl/Microsoft.Data.SqlClient.Extensions.Abstractions.resources.dll"
+          },
+          "lib/net10.0/pt-BR/Microsoft.Data.SqlClient.Extensions.Abstractions.resources.dll": {
+            "locale": "pt-BR",
+            "localPath": "pt-BR/Microsoft.Data.SqlClient.Extensions.Abstractions.resources.dll"
+          },
+          "lib/net10.0/ru/Microsoft.Data.SqlClient.Extensions.Abstractions.resources.dll": {
+            "locale": "ru",
+            "localPath": "ru/Microsoft.Data.SqlClient.Extensions.Abstractions.resources.dll"
+          },
+          "lib/net10.0/tr/Microsoft.Data.SqlClient.Extensions.Abstractions.resources.dll": {
+            "locale": "tr",
+            "localPath": "tr/Microsoft.Data.SqlClient.Extensions.Abstractions.resources.dll"
+          },
+          "lib/net10.0/zh-Hans/Microsoft.Data.SqlClient.Extensions.Abstractions.resources.dll": {
+            "locale": "zh-Hans",
+            "localPath": "zh-Hans/Microsoft.Data.SqlClient.Extensions.Abstractions.resources.dll"
+          },
+          "lib/net10.0/zh-Hant/Microsoft.Data.SqlClient.Extensions.Abstractions.resources.dll": {
+            "locale": "zh-Hant",
+            "localPath": "zh-Hant/Microsoft.Data.SqlClient.Extensions.Abstractions.resources.dll"
+          }
         }
       },
-      "Microsoft.Data.SqlClient.Internal.Logging/7.1.2": {
+      "Microsoft.Data.SqlClient.Internal.Logging/8.0.0": {
         "runtime": {
           "lib/netstandard2.0/Microsoft.Data.SqlClient.Internal.Logging.dll": {
-            "assemblyVersion": "7.0.0.0",
-            "fileVersion": "7.1.2.26316",
+            "assemblyVersion": "8.0.0.0",
+            "fileVersion": "8.0.0.26330",
             "localPath": "Microsoft.Data.SqlClient.Internal.Logging.dll"
           }
         }
       },
-      "Microsoft.Data.SqlClient.SNI.runtime/7.1.2": {
+      "Microsoft.Data.SqlClient.SNI.runtime/8.0.0": {
         "runtimeTargets": {
           "runtimes/win-arm64/native/Microsoft.Data.SqlClient.SNI.dll": {
             "rid": "win-arm64",
             "assetType": "native",
-            "fileVersion": "7.1.2.0",
+            "fileVersion": "8.0.0.0",
             "localPath": "runtimes/win-arm64/native/Microsoft.Data.SqlClient.SNI.dll"
           },
           "runtimes/win-x64/native/Microsoft.Data.SqlClient.SNI.dll": {
             "rid": "win-x64",
             "assetType": "native",
-            "fileVersion": "7.1.2.0",
+            "fileVersion": "8.0.0.0",
             "localPath": "runtimes/win-x64/native/Microsoft.Data.SqlClient.SNI.dll"
           },
           "runtimes/win-x86/native/Microsoft.Data.SqlClient.SNI.dll": {
             "rid": "win-x86",
             "assetType": "native",
-            "fileVersion": "7.1.2.0",
+            "fileVersion": "8.0.0.0",
             "localPath": "runtimes/win-x86/native/Microsoft.Data.SqlClient.SNI.dll"
           }
         }
       },
-      "Microsoft.EntityFrameworkCore/10.0.15": {
+      "Microsoft.EntityFrameworkCore/10.0.16": {
         "dependencies": {
-          "Microsoft.EntityFrameworkCore.Abstractions": "10.0.15"
+          "Microsoft.EntityFrameworkCore.Abstractions": "10.0.16"
         },
         "runtime": {
           "lib/net10.0/Microsoft.EntityFrameworkCore.dll": {
-            "assemblyVersion": "10.0.15.0",
-            "fileVersion": "10.0.1526.53008",
+            "assemblyVersion": "10.0.16.0",
+            "fileVersion": "10.0.1626.57010",
             "localPath": "Microsoft.EntityFrameworkCore.dll"
           }
         }
       },
-      "Microsoft.EntityFrameworkCore.Abstractions/10.0.15": {
+      "Microsoft.EntityFrameworkCore.Abstractions/10.0.16": {
         "runtime": {
           "lib/net10.0/Microsoft.EntityFrameworkCore.Abstractions.dll": {
-            "assemblyVersion": "10.0.15.0",
-            "fileVersion": "10.0.1526.53008",
+            "assemblyVersion": "10.0.16.0",
+            "fileVersion": "10.0.1626.57010",
             "localPath": "Microsoft.EntityFrameworkCore.Abstractions.dll"
           }
         }
       },
-      "Microsoft.EntityFrameworkCore.Design/10.0.15": {
+      "Microsoft.EntityFrameworkCore.Design/10.0.16": {
         "dependencies": {
           "Humanizer.Core": "2.14.1",
           "Microsoft.Build.Framework": "18.0.2",
           "Microsoft.CodeAnalysis.CSharp": "5.0.0",
           "Microsoft.CodeAnalysis.CSharp.Workspaces": "5.0.0",
           "Microsoft.CodeAnalysis.Workspaces.MSBuild": "5.0.0",
-          "Microsoft.EntityFrameworkCore.Relational": "10.0.15",
-          "Microsoft.Extensions.DependencyModel": "10.0.15",
+          "Microsoft.EntityFrameworkCore.Relational": "10.0.16",
+          "Microsoft.Extensions.DependencyModel": "10.0.16",
           "Mono.TextTemplating": "3.0.0",
           "Newtonsoft.Json": "13.0.4"
         },
         "runtime": {
           "lib/net10.0/Microsoft.EntityFrameworkCore.Design.dll": {
-            "assemblyVersion": "10.0.15.0",
-            "fileVersion": "10.0.1526.53008",
+            "assemblyVersion": "10.0.16.0",
+            "fileVersion": "10.0.1626.57010",
             "localPath": "Microsoft.EntityFrameworkCore.Design.dll"
           }
         }
       },
-      "Microsoft.EntityFrameworkCore.Relational/10.0.15": {
+      "Microsoft.EntityFrameworkCore.Relational/10.0.16": {
         "dependencies": {
-          "Microsoft.EntityFrameworkCore": "10.0.15"
+          "Microsoft.EntityFrameworkCore": "10.0.16"
         },
         "runtime": {
           "lib/net10.0/Microsoft.EntityFrameworkCore.Relational.dll": {
-            "assemblyVersion": "10.0.15.0",
-            "fileVersion": "10.0.1526.53008",
+            "assemblyVersion": "10.0.16.0",
+            "fileVersion": "10.0.1626.57010",
             "localPath": "Microsoft.EntityFrameworkCore.Relational.dll"
           }
         }
       },
-      "Microsoft.EntityFrameworkCore.SqlServer/10.0.15": {
+      "Microsoft.EntityFrameworkCore.SqlServer/10.0.16": {
         "dependencies": {
-          "Microsoft.Data.SqlClient": "7.1.2",
-          "Microsoft.EntityFrameworkCore.Relational": "10.0.15"
+          "Microsoft.Data.SqlClient": "8.0.0",
+          "Microsoft.EntityFrameworkCore.Relational": "10.0.16"
         },
         "runtime": {
           "lib/net10.0/Microsoft.EntityFrameworkCore.SqlServer.dll": {
-            "assemblyVersion": "10.0.15.0",
-            "fileVersion": "10.0.1526.53008",
+            "assemblyVersion": "10.0.16.0",
+            "fileVersion": "10.0.1626.57010",
             "localPath": "Microsoft.EntityFrameworkCore.SqlServer.dll"
           }
         }
       },
-      "Microsoft.Extensions.DependencyModel/10.0.15": {
+      "Microsoft.Extensions.DependencyModel/10.0.16": {
         "runtime": {
           "lib/net10.0/Microsoft.Extensions.DependencyModel.dll": {
-            "assemblyVersion": "10.0.0.15",
-            "fileVersion": "10.0.1526.53008",
+            "assemblyVersion": "10.0.0.16",
+            "fileVersion": "10.0.1626.57010",
             "localPath": "Microsoft.Extensions.DependencyModel.dll"
           }
         }
       },
       "Microsoft.Identity.Client/4.83.1": {
         "dependencies": {
-          "Microsoft.IdentityModel.Abstractions": "8.16.0"
+          "Microsoft.IdentityModel.Abstractions": "8.14.0"
         },
         "runtime": {
           "lib/net8.0/Microsoft.Identity.Client.dll": {
@@ -671,7 +708,7 @@
       "Microsoft.Identity.Client.Extensions.Msal/4.83.1": {
         "dependencies": {
           "Microsoft.Identity.Client": "4.83.1",
-          "System.Security.Cryptography.ProtectedData": "9.0.21"
+          "System.Security.Cryptography.ProtectedData": "10.0.15"
         },
         "runtime": {
           "lib/net8.0/Microsoft.Identity.Client.Extensions.Msal.dll": {
@@ -681,73 +718,12 @@
           }
         }
       },
-      "Microsoft.IdentityModel.Abstractions/8.16.0": {
+      "Microsoft.IdentityModel.Abstractions/8.14.0": {
         "runtime": {
-          "lib/net10.0/Microsoft.IdentityModel.Abstractions.dll": {
-            "assemblyVersion": "8.16.0.0",
-            "fileVersion": "8.16.0.26043",
+          "lib/net9.0/Microsoft.IdentityModel.Abstractions.dll": {
+            "assemblyVersion": "8.14.0.0",
+            "fileVersion": "8.14.0.60815",
             "localPath": "Microsoft.IdentityModel.Abstractions.dll"
-          }
-        }
-      },
-      "Microsoft.IdentityModel.JsonWebTokens/8.16.0": {
-        "dependencies": {
-          "Microsoft.IdentityModel.Tokens": "8.16.0"
-        },
-        "runtime": {
-          "lib/net10.0/Microsoft.IdentityModel.JsonWebTokens.dll": {
-            "assemblyVersion": "8.16.0.0",
-            "fileVersion": "8.16.0.26043",
-            "localPath": "Microsoft.IdentityModel.JsonWebTokens.dll"
-          }
-        }
-      },
-      "Microsoft.IdentityModel.Logging/8.16.0": {
-        "dependencies": {
-          "Microsoft.IdentityModel.Abstractions": "8.16.0"
-        },
-        "runtime": {
-          "lib/net10.0/Microsoft.IdentityModel.Logging.dll": {
-            "assemblyVersion": "8.16.0.0",
-            "fileVersion": "8.16.0.26043",
-            "localPath": "Microsoft.IdentityModel.Logging.dll"
-          }
-        }
-      },
-      "Microsoft.IdentityModel.Protocols/8.16.0": {
-        "dependencies": {
-          "Microsoft.IdentityModel.Tokens": "8.16.0"
-        },
-        "runtime": {
-          "lib/net10.0/Microsoft.IdentityModel.Protocols.dll": {
-            "assemblyVersion": "8.16.0.0",
-            "fileVersion": "8.16.0.26043",
-            "localPath": "Microsoft.IdentityModel.Protocols.dll"
-          }
-        }
-      },
-      "Microsoft.IdentityModel.Protocols.OpenIdConnect/8.16.0": {
-        "dependencies": {
-          "Microsoft.IdentityModel.Protocols": "8.16.0",
-          "System.IdentityModel.Tokens.Jwt": "8.16.0"
-        },
-        "runtime": {
-          "lib/net10.0/Microsoft.IdentityModel.Protocols.OpenIdConnect.dll": {
-            "assemblyVersion": "8.16.0.0",
-            "fileVersion": "8.16.0.26043",
-            "localPath": "Microsoft.IdentityModel.Protocols.OpenIdConnect.dll"
-          }
-        }
-      },
-      "Microsoft.IdentityModel.Tokens/8.16.0": {
-        "dependencies": {
-          "Microsoft.IdentityModel.Logging": "8.16.0"
-        },
-        "runtime": {
-          "lib/net10.0/Microsoft.IdentityModel.Tokens.dll": {
-            "assemblyVersion": "8.16.0.0",
-            "fileVersion": "8.16.0.26043",
-            "localPath": "Microsoft.IdentityModel.Tokens.dll"
           }
         }
       },
@@ -876,28 +852,15 @@
           }
         }
       },
-      "System.Configuration.ConfigurationManager/9.0.21": {
+      "System.Configuration.ConfigurationManager/10.0.15": {
         "dependencies": {
-          "System.Security.Cryptography.ProtectedData": "9.0.21"
+          "System.Security.Cryptography.ProtectedData": "10.0.15"
         },
         "runtime": {
-          "lib/net9.0/System.Configuration.ConfigurationManager.dll": {
-            "assemblyVersion": "9.0.0.0",
-            "fileVersion": "9.0.2126.50404",
+          "lib/net10.0/System.Configuration.ConfigurationManager.dll": {
+            "assemblyVersion": "10.0.0.0",
+            "fileVersion": "10.0.1526.53008",
             "localPath": "System.Configuration.ConfigurationManager.dll"
-          }
-        }
-      },
-      "System.IdentityModel.Tokens.Jwt/8.16.0": {
-        "dependencies": {
-          "Microsoft.IdentityModel.JsonWebTokens": "8.16.0",
-          "Microsoft.IdentityModel.Tokens": "8.16.0"
-        },
-        "runtime": {
-          "lib/net10.0/System.IdentityModel.Tokens.Jwt.dll": {
-            "assemblyVersion": "8.16.0.0",
-            "fileVersion": "8.16.0.26043",
-            "localPath": "System.IdentityModel.Tokens.Jwt.dll"
           }
         }
       },
@@ -910,11 +873,11 @@
           }
         }
       },
-      "System.Security.Cryptography.ProtectedData/9.0.21": {
+      "System.Security.Cryptography.ProtectedData/10.0.15": {
         "runtime": {
-          "lib/net9.0/System.Security.Cryptography.ProtectedData.dll": {
-            "assemblyVersion": "9.0.0.0",
-            "fileVersion": "9.0.2126.50404",
+          "lib/net10.0/System.Security.Cryptography.ProtectedData.dll": {
+            "assemblyVersion": "10.0.0.0",
+            "fileVersion": "10.0.1526.53008",
             "localPath": "System.Security.Cryptography.ProtectedData.dll"
           }
         }
@@ -930,7 +893,7 @@
       },
       "X.PagedList.EF/10.6.0": {
         "dependencies": {
-          "Microsoft.EntityFrameworkCore": "10.0.15",
+          "Microsoft.EntityFrameworkCore": "10.0.16",
           "X.PagedList": "10.6.0"
         },
         "runtime": {
@@ -982,19 +945,19 @@
       "path": "humanizer.core/2.14.1",
       "hashPath": "humanizer.core.2.14.1.nupkg.sha512"
     },
-    "Microsoft.AspNetCore.Identity.EntityFrameworkCore/10.0.15": {
+    "Microsoft.AspNetCore.Identity.EntityFrameworkCore/10.0.16": {
       "type": "package",
       "serviceable": true,
-      "sha512": "sha512-vazYMsviWu/+efWfWiD95ZHZZ/SUf10MAfWeJ8ADK8oa5SjLO41NE7ii0eVQhHqWBBXh4s0zMQor2F8J25Oh5g==",
-      "path": "microsoft.aspnetcore.identity.entityframeworkcore/10.0.15",
-      "hashPath": "microsoft.aspnetcore.identity.entityframeworkcore.10.0.15.nupkg.sha512"
+      "sha512": "sha512-859VhjdIrQRdvf/cLsPyCdGDKj9M4HjqgjXuHgXPAkmjOLqCldM6ChyOIz+HATU/+Cr1KKS66iLaY4l5tFe4NQ==",
+      "path": "microsoft.aspnetcore.identity.entityframeworkcore/10.0.16",
+      "hashPath": "microsoft.aspnetcore.identity.entityframeworkcore.10.0.16.nupkg.sha512"
     },
-    "Microsoft.AspNetCore.Identity.UI/10.0.15": {
+    "Microsoft.AspNetCore.Identity.UI/10.0.16": {
       "type": "package",
       "serviceable": true,
-      "sha512": "sha512-hDmBK2P9Kf714vpP3QX+plbzXOZbmLOSyInJ7agXWbGlspmqSCO9tdkg7qkcndDCUtJgtfuLTaflgiueGopH3A==",
-      "path": "microsoft.aspnetcore.identity.ui/10.0.15",
-      "hashPath": "microsoft.aspnetcore.identity.ui.10.0.15.nupkg.sha512"
+      "sha512": "sha512-F5KBJGh3vvPI8d+5fxDcpt7VRUy/MhsJcYmdUYERm3oTcg8/s8FZrW1gv6JzzV7KwOjO12TEfPEO/kQAlgGxMw==",
+      "path": "microsoft.aspnetcore.identity.ui/10.0.16",
+      "hashPath": "microsoft.aspnetcore.identity.ui.10.0.16.nupkg.sha512"
     },
     "Microsoft.Bcl.AsyncInterfaces/10.0.3": {
       "type": "package",
@@ -1003,12 +966,12 @@
       "path": "microsoft.bcl.asyncinterfaces/10.0.3",
       "hashPath": "microsoft.bcl.asyncinterfaces.10.0.3.nupkg.sha512"
     },
-    "Microsoft.Bcl.Cryptography/9.0.21": {
+    "Microsoft.Bcl.Cryptography/10.0.15": {
       "type": "package",
       "serviceable": true,
-      "sha512": "sha512-IhLL+yg+vSw/m8IJIPP0oWZ6Nzwvun7Dm9UNnJ13cDH+0hK2C5Ut7kr0hXLPOusAz6YugPcQbsSXImTNgil2ew==",
-      "path": "microsoft.bcl.cryptography/9.0.21",
-      "hashPath": "microsoft.bcl.cryptography.9.0.21.nupkg.sha512"
+      "sha512": "sha512-hJw6ERV3MBPjI/nhGPAUQMLBhc0xu2UPxcUuKPgrhsGiV0uKEcZknXICvo14PL+v37U9SdZFCUYo19qbkvLg3A==",
+      "path": "microsoft.bcl.cryptography/10.0.15",
+      "hashPath": "microsoft.bcl.cryptography.10.0.15.nupkg.sha512"
     },
     "Microsoft.Build.Framework/18.0.2": {
       "type": "package",
@@ -1052,75 +1015,75 @@
       "path": "microsoft.codeanalysis.workspaces.msbuild/5.0.0",
       "hashPath": "microsoft.codeanalysis.workspaces.msbuild.5.0.0.nupkg.sha512"
     },
-    "Microsoft.Data.SqlClient/7.1.2": {
+    "Microsoft.Data.SqlClient/8.0.0": {
       "type": "package",
       "serviceable": true,
-      "sha512": "sha512-guqzpThPuZhyrNAKLyNRB0NtuR87gw5iZbF5QniyKZXtESAP3kcPEN9bwJ0ZVYXjfXbSCIv15S0kRh9YTrz0sQ==",
-      "path": "microsoft.data.sqlclient/7.1.2",
-      "hashPath": "microsoft.data.sqlclient.7.1.2.nupkg.sha512"
+      "sha512": "sha512-vsUutdiXip2B7d5f6x+WeqNYjMqxDO8nLoJPMAwH8Wr1Yxqi84EtuM+zQP54Lj7ohqk2TKbKmHMjZ1zk9OPmPg==",
+      "path": "microsoft.data.sqlclient/8.0.0",
+      "hashPath": "microsoft.data.sqlclient.8.0.0.nupkg.sha512"
     },
-    "Microsoft.Data.SqlClient.Extensions.Abstractions/7.1.2": {
+    "Microsoft.Data.SqlClient.Extensions.Abstractions/8.0.0": {
       "type": "package",
       "serviceable": true,
-      "sha512": "sha512-UaHg/zJIaJRF+Qu6ywK9s66CL3digE+X640sfjUsF8TCY5gGapNXgHgm+HJ5VWnKgQF1ksHygRRKc8aV6orlJQ==",
-      "path": "microsoft.data.sqlclient.extensions.abstractions/7.1.2",
-      "hashPath": "microsoft.data.sqlclient.extensions.abstractions.7.1.2.nupkg.sha512"
+      "sha512": "sha512-c6E9UrGlGM//yaKIGxAozf+5vSvSCttxLKFk5ZagkAF0UyJTyInyBUwCpEgz4e2VGGLzsOBDY4bCUuHrVyUMoQ==",
+      "path": "microsoft.data.sqlclient.extensions.abstractions/8.0.0",
+      "hashPath": "microsoft.data.sqlclient.extensions.abstractions.8.0.0.nupkg.sha512"
     },
-    "Microsoft.Data.SqlClient.Internal.Logging/7.1.2": {
+    "Microsoft.Data.SqlClient.Internal.Logging/8.0.0": {
       "type": "package",
       "serviceable": true,
-      "sha512": "sha512-Ed+xxBVIUJPJNQGg6EnmIOsULBMl/xBXFouVGzc23/PpJx2EGuZtVu00pTOoaPXJB/J9pNnVOshpjKn63Xnvgw==",
-      "path": "microsoft.data.sqlclient.internal.logging/7.1.2",
-      "hashPath": "microsoft.data.sqlclient.internal.logging.7.1.2.nupkg.sha512"
+      "sha512": "sha512-zaInxU/AozYWza/uw9aIlWyCug38eqFIjA5nvSuYKgyslFFoqSmM1YbJ898YMypa8pWioPyr559LVuwYBIqLPg==",
+      "path": "microsoft.data.sqlclient.internal.logging/8.0.0",
+      "hashPath": "microsoft.data.sqlclient.internal.logging.8.0.0.nupkg.sha512"
     },
-    "Microsoft.Data.SqlClient.SNI.runtime/7.1.2": {
+    "Microsoft.Data.SqlClient.SNI.runtime/8.0.0": {
       "type": "package",
       "serviceable": true,
-      "sha512": "sha512-t5AECn7LT/VuS56mCQ+ps9LQy9ZJ23nIGoOfBpXfC35E4/sM4D9fbE0KnCqqKHemtwuFhe/QuTnneGChs5ez4Q==",
-      "path": "microsoft.data.sqlclient.sni.runtime/7.1.2",
-      "hashPath": "microsoft.data.sqlclient.sni.runtime.7.1.2.nupkg.sha512"
+      "sha512": "sha512-GIQahNAtlJB47El7zclYbCK0dIluwhvpK6qS+MDzF5m3Ed/i6WO/XEuKOa3C0beZgSB9XQdZd+99lM/N9m9Z/Q==",
+      "path": "microsoft.data.sqlclient.sni.runtime/8.0.0",
+      "hashPath": "microsoft.data.sqlclient.sni.runtime.8.0.0.nupkg.sha512"
     },
-    "Microsoft.EntityFrameworkCore/10.0.15": {
+    "Microsoft.EntityFrameworkCore/10.0.16": {
       "type": "package",
       "serviceable": true,
-      "sha512": "sha512-cp0ocqFrk6SXPy5xAI4gf2RlTk7jO4LcybDGWKp5F5zjPKyn2fEulElXIrCWreQFe8/4u01xoVhscrabhOOnhw==",
-      "path": "microsoft.entityframeworkcore/10.0.15",
-      "hashPath": "microsoft.entityframeworkcore.10.0.15.nupkg.sha512"
+      "sha512": "sha512-qwoVrgJ22rLp++53XnK5LFG8xlPjIGggfjOITfwnOlzKdq5toumDSDMQED89e7m7q5N3esanEqkUaanW5EaYTw==",
+      "path": "microsoft.entityframeworkcore/10.0.16",
+      "hashPath": "microsoft.entityframeworkcore.10.0.16.nupkg.sha512"
     },
-    "Microsoft.EntityFrameworkCore.Abstractions/10.0.15": {
+    "Microsoft.EntityFrameworkCore.Abstractions/10.0.16": {
       "type": "package",
       "serviceable": true,
-      "sha512": "sha512-aLHlTnngp1CcWF5gWbqNwcfROjINCaQVKoySCFpl8O/EQaCdvtW+miv9KoSpKDtWIN+W7lZ8yr4KnbK3hp9oYQ==",
-      "path": "microsoft.entityframeworkcore.abstractions/10.0.15",
-      "hashPath": "microsoft.entityframeworkcore.abstractions.10.0.15.nupkg.sha512"
+      "sha512": "sha512-T2kfP0qUwgENbmSFgWUhzFeUw8UPXd+RVFju3lQCcGtYhTWZ3XSUy/jypA/FSVagvb1zqZzVPtLMmSJRGQIFlA==",
+      "path": "microsoft.entityframeworkcore.abstractions/10.0.16",
+      "hashPath": "microsoft.entityframeworkcore.abstractions.10.0.16.nupkg.sha512"
     },
-    "Microsoft.EntityFrameworkCore.Design/10.0.15": {
+    "Microsoft.EntityFrameworkCore.Design/10.0.16": {
       "type": "package",
       "serviceable": true,
-      "sha512": "sha512-qCTGE4sLT4BJECCedcx5AYXlj9cc3mDgtWyxyeGAQxxpxSFh0nJ0tb/8djU/nVdtILlrXSWAisMeMOIFfPO1WA==",
-      "path": "microsoft.entityframeworkcore.design/10.0.15",
-      "hashPath": "microsoft.entityframeworkcore.design.10.0.15.nupkg.sha512"
+      "sha512": "sha512-vwZ7cz7e3ssRmZQx/C5v3TAITiiql+J2E6HRig4ZA4fco+AxNeDKTIrzUgvwr3dSkirWxRMZdVkStEuWIO6+Xw==",
+      "path": "microsoft.entityframeworkcore.design/10.0.16",
+      "hashPath": "microsoft.entityframeworkcore.design.10.0.16.nupkg.sha512"
     },
-    "Microsoft.EntityFrameworkCore.Relational/10.0.15": {
+    "Microsoft.EntityFrameworkCore.Relational/10.0.16": {
       "type": "package",
       "serviceable": true,
-      "sha512": "sha512-8rEj7IN4+cW1fXkENqCsHeqDrty3izIvWIw6YlXA3sYLPpie1S1MMAWrF3/QjPSI9AWL3sXT6tQqBeNeX6QWEw==",
-      "path": "microsoft.entityframeworkcore.relational/10.0.15",
-      "hashPath": "microsoft.entityframeworkcore.relational.10.0.15.nupkg.sha512"
+      "sha512": "sha512-tIg2/qG9bgBhksejMon7Qm79H6p+pQZms28Z9u7qKaSFLExEzgLiPyYtjb0rn2ENkUHshtuNDYnCfBvSa/EwJA==",
+      "path": "microsoft.entityframeworkcore.relational/10.0.16",
+      "hashPath": "microsoft.entityframeworkcore.relational.10.0.16.nupkg.sha512"
     },
-    "Microsoft.EntityFrameworkCore.SqlServer/10.0.15": {
+    "Microsoft.EntityFrameworkCore.SqlServer/10.0.16": {
       "type": "package",
       "serviceable": true,
-      "sha512": "sha512-qmeCoE17q6fetbYTXCYIUoyJku/omxxPhffGpJoeUsKCV2eljhb6v3nP/e64QjOe8aqKJwTudIV2VL0asUxhbw==",
-      "path": "microsoft.entityframeworkcore.sqlserver/10.0.15",
-      "hashPath": "microsoft.entityframeworkcore.sqlserver.10.0.15.nupkg.sha512"
+      "sha512": "sha512-r3jGBpPwzGkQPVWwE0pAoVm88mFl+RYPtoULl1WbbCq7YIZkUI/FgbILXByrs2ccAwBTm2LXvh42WvFZiCpZvg==",
+      "path": "microsoft.entityframeworkcore.sqlserver/10.0.16",
+      "hashPath": "microsoft.entityframeworkcore.sqlserver.10.0.16.nupkg.sha512"
     },
-    "Microsoft.Extensions.DependencyModel/10.0.15": {
+    "Microsoft.Extensions.DependencyModel/10.0.16": {
       "type": "package",
       "serviceable": true,
-      "sha512": "sha512-087ome/PndkacsUGmB6OoTyhQ3UwoSRqv9odKbvdD4h3o6TqSIVIK/v1WaNKZ/oiMUVuMcV0l2yXdt55RHRxGw==",
-      "path": "microsoft.extensions.dependencymodel/10.0.15",
-      "hashPath": "microsoft.extensions.dependencymodel.10.0.15.nupkg.sha512"
+      "sha512": "sha512-MTCvZDWqNy4bLfR2fHpndBnbBEz518Ptme0rpIZC1RFY1j5juGv8TLjk8JDlpF1s424bqza/50aGfPTOQqR/1g==",
+      "path": "microsoft.extensions.dependencymodel/10.0.16",
+      "hashPath": "microsoft.extensions.dependencymodel.10.0.16.nupkg.sha512"
     },
     "Microsoft.Identity.Client/4.83.1": {
       "type": "package",
@@ -1136,47 +1099,12 @@
       "path": "microsoft.identity.client.extensions.msal/4.83.1",
       "hashPath": "microsoft.identity.client.extensions.msal.4.83.1.nupkg.sha512"
     },
-    "Microsoft.IdentityModel.Abstractions/8.16.0": {
+    "Microsoft.IdentityModel.Abstractions/8.14.0": {
       "type": "package",
       "serviceable": true,
-      "sha512": "sha512-gSxKLWRZzBpIsEoeUPkxfywNCCvRvl7hkq146XHPk5vOQc9izSf1I+uL1vh4y2U19QPxd9Z8K/8AdWyxYz2lSg==",
-      "path": "microsoft.identitymodel.abstractions/8.16.0",
-      "hashPath": "microsoft.identitymodel.abstractions.8.16.0.nupkg.sha512"
-    },
-    "Microsoft.IdentityModel.JsonWebTokens/8.16.0": {
-      "type": "package",
-      "serviceable": true,
-      "sha512": "sha512-prBU72cIP4V8E9fhN+o/YdskTsLeIcnKPbhZf0X6mD7fdxoZqnS/NdEkSr+9Zp+2q7OZBOMfNBKGbTbhXODO4w==",
-      "path": "microsoft.identitymodel.jsonwebtokens/8.16.0",
-      "hashPath": "microsoft.identitymodel.jsonwebtokens.8.16.0.nupkg.sha512"
-    },
-    "Microsoft.IdentityModel.Logging/8.16.0": {
-      "type": "package",
-      "serviceable": true,
-      "sha512": "sha512-MTzXmETkNQPACR7/XCXM1OGM6oU9RkyibqeJRtO9Ndew2LnGjMf9Atqj2VSf4XC27X0FQycUAlzxxEgQMWn2xQ==",
-      "path": "microsoft.identitymodel.logging/8.16.0",
-      "hashPath": "microsoft.identitymodel.logging.8.16.0.nupkg.sha512"
-    },
-    "Microsoft.IdentityModel.Protocols/8.16.0": {
-      "type": "package",
-      "serviceable": true,
-      "sha512": "sha512-UFrU7d46UTsPQTa2HIEIpB9H1uJe1BW9FLw5uhEJ2ZuKdur8bcUA/bO5caq5dlBt5gNJeRIB3QQXYNs5fCQCZA==",
-      "path": "microsoft.identitymodel.protocols/8.16.0",
-      "hashPath": "microsoft.identitymodel.protocols.8.16.0.nupkg.sha512"
-    },
-    "Microsoft.IdentityModel.Protocols.OpenIdConnect/8.16.0": {
-      "type": "package",
-      "serviceable": true,
-      "sha512": "sha512-h4yVXyJsEBBX5lg2G5ftMsi5JzcNEGAzrNphA6DQ6eOd8P0s+cDCOyPwVTYLePZvJL5unbPvYIvzrbTXzFjXnQ==",
-      "path": "microsoft.identitymodel.protocols.openidconnect/8.16.0",
-      "hashPath": "microsoft.identitymodel.protocols.openidconnect.8.16.0.nupkg.sha512"
-    },
-    "Microsoft.IdentityModel.Tokens/8.16.0": {
-      "type": "package",
-      "serviceable": true,
-      "sha512": "sha512-rtViGJcGsN7WcfUNErwNeQgjuU5cJNl6FDQsfi9TncwO+Epzn0FTfBsg3YuFW1Q0Ch/KPxaVdjLw3/+5Z5ceFQ==",
-      "path": "microsoft.identitymodel.tokens/8.16.0",
-      "hashPath": "microsoft.identitymodel.tokens.8.16.0.nupkg.sha512"
+      "sha512": "sha512-iwbCpSjD3ehfTwBhtSNEtKPK0ICun6ov7Ibx6ISNA9bfwIyzI2Siwyi9eJFCJBwxowK9xcA1mj+jBWiigeqgcQ==",
+      "path": "microsoft.identitymodel.abstractions/8.14.0",
+      "hashPath": "microsoft.identitymodel.abstractions.8.14.0.nupkg.sha512"
     },
     "Microsoft.SqlServer.Server/1.0.0": {
       "type": "package",
@@ -1262,19 +1190,12 @@
       "path": "system.composition.typedparts/9.0.0",
       "hashPath": "system.composition.typedparts.9.0.0.nupkg.sha512"
     },
-    "System.Configuration.ConfigurationManager/9.0.21": {
+    "System.Configuration.ConfigurationManager/10.0.15": {
       "type": "package",
       "serviceable": true,
-      "sha512": "sha512-q9yXPb2WrT/TtIXdIjM2OBCQIQO2lc1NmgWKdRlZZGHYNED5GKkk3UlGbcYFaqLRGw8Y2glC0A3//hvvnAE1ag==",
-      "path": "system.configuration.configurationmanager/9.0.21",
-      "hashPath": "system.configuration.configurationmanager.9.0.21.nupkg.sha512"
-    },
-    "System.IdentityModel.Tokens.Jwt/8.16.0": {
-      "type": "package",
-      "serviceable": true,
-      "sha512": "sha512-rrs2u7DRMXQG2yh0oVyF/vLwosfRv20Ld2iEpYcKwQWXHjfV+gFXNQsQ9p008kR9Ou4pxBs68Q6/9zC8Gi1wjg==",
-      "path": "system.identitymodel.tokens.jwt/8.16.0",
-      "hashPath": "system.identitymodel.tokens.jwt.8.16.0.nupkg.sha512"
+      "sha512": "sha512-AIJMj3a6xpgisz8lkBetOJB0gwVcX5EbKi282IkBnDISubkPnY3BIUxztARim3+mwTMF84+/z81cBAvXdy1l6A==",
+      "path": "system.configuration.configurationmanager/10.0.15",
+      "hashPath": "system.configuration.configurationmanager.10.0.15.nupkg.sha512"
     },
     "System.Memory.Data/10.0.3": {
       "type": "package",
@@ -1283,12 +1204,12 @@
       "path": "system.memory.data/10.0.3",
       "hashPath": "system.memory.data.10.0.3.nupkg.sha512"
     },
-    "System.Security.Cryptography.ProtectedData/9.0.21": {
+    "System.Security.Cryptography.ProtectedData/10.0.15": {
       "type": "package",
       "serviceable": true,
-      "sha512": "sha512-zyXIA630BG8DQnWzzS6WATjnnzXdelvJaW9U/qajt+09JV7Xvu8YuvQdwLldmPF4W5jYS76811eGcDdXxGYmfw==",
-      "path": "system.security.cryptography.protecteddata/9.0.21",
-      "hashPath": "system.security.cryptography.protecteddata.9.0.21.nupkg.sha512"
+      "sha512": "sha512-AG49oTxB0R4YQJzeIIHRgqyaI3SOT8Q8vEfGUcju2WxOvsBkDJU4FKTQ8gYQAYCxmHOHqyJL0UDGcCf8nzRoiw==",
+      "path": "system.security.cryptography.protecteddata/10.0.15",
+      "hashPath": "system.security.cryptography.protecteddata.10.0.15.nupkg.sha512"
     },
     "X.PagedList/10.6.0": {
       "type": "package",
