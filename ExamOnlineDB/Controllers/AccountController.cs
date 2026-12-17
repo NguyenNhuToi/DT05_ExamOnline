@@ -1,6 +1,6 @@
 using ExamOnlineDB.Data;
 using ExamOnlineDB.Models;
-using ExamOnlineDB.Models.ViewModels; // Lưu ý: namespace này có thể khác của bạn, hãy kiểm tra lại
+using ExamOnlineDB.Models.ViewModels; 
 using Microsoft.AspNetCore.Mvc;
 using Microsoft.AspNetCore.Identity;
 using Microsoft.EntityFrameworkCore;
@@ -69,13 +69,11 @@ public class AccountController : Controller
             return View(model);
         }
 
-        // Lưu thông tin vào Session
         HttpContext.Session.SetInt32("UserId", user.UserId);
         HttpContext.Session.SetString("Username", user.Username);
         HttpContext.Session.SetString("FullName", user.FullName);
         HttpContext.Session.SetString("RoleName", user.Role?.RoleName ?? "Student");
 
-        // Điều hướng theo quyền
         return user.Role?.RoleName switch
         {
             "Admin" => RedirectToAction("Index", "Dashboard", new { area = "Admin" }),
@@ -158,7 +156,6 @@ public class AccountController : Controller
         return RedirectToAction(nameof(Login));
     }
 
-    // ĐÃ THÊM [HttpPost] VÀ [ValidateAntiForgeryToken] ĐỂ KHỚP VỚI FORM Ở _LAYOUT
     [HttpPost]
     [ValidateAntiForgeryToken]
     public IActionResult Logout()

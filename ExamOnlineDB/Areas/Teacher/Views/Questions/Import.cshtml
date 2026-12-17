@@ -19,7 +19,7 @@
                         @Html.AntiForgeryToken()
                         <div asp-validation-summary="ModelOnly" class="text-danger"></div>
 
-                        <!-- BƯỚC 1: CHỌN MÔN HỌC -->
+                        
                         <div class="mb-3">
                             <label class="form-label">Môn học</label>
                             <select id="subjectSelect" class="form-select" required>
@@ -31,7 +31,6 @@
                             </select>
                         </div>
 
-                        <!-- BƯỚC 2: CHỌN CHỦ ĐỀ (Sẽ tự động load theo môn) -->
                         <div class="mb-3">
                             <label asp-for="TopicId" class="form-label">Chủ đề áp dụng</label>
                             <select asp-for="TopicId" id="topicSelect" class="form-select" required disabled>
@@ -40,7 +39,7 @@
                             <span asp-validation-for="TopicId" class="text-danger"></span>
                         </div>
 
-                        <!-- BƯỚC 3: CHỌN FILE -->
+                       
                         <div class="mb-3">
                             <label asp-for="FileUpload" class="form-label">Chọn file CSV</label>
                             <input asp-for="FileUpload" type="file" accept=".csv" class="form-control" />

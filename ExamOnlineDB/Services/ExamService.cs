@@ -70,7 +70,6 @@ public class ExamService : IExamService
         var usedIds = new HashSet<int>();
         int order = 1;
 
-        // Tạo đối tượng Random để xáo trộn
         var random = new Random();
 
         foreach (var d in details)
@@ -85,8 +84,6 @@ public class ExamService : IExamService
                 .Take(d.QuestionCount)
                 .ToListAsync();
 
-            // --- XÁO TRỘN CÂU HỎI ---
-            // Nếu Kỳ thi bật tính năng ShuffleQuestions (xáo trộn câu hỏi)
             if (exam.ShuffleQuestions)
             {
                 qs = qs.OrderBy(x => random.Next()).ToList();
@@ -109,8 +106,6 @@ public class ExamService : IExamService
                     .Where(o => o.QuestionId == q.QuestionId)
                     .ToListAsync();
 
-                // --- XÁO TRỘN ĐÁP ÁN ---
-                // Nếu Kỳ thi bật tính năng ShuffleOptions (xáo trộn đáp án)
                 if (exam.ShuffleOptions)
                 {
                     opts = opts.OrderBy(x => random.Next()).ToList();
@@ -192,7 +187,7 @@ public class ExamService : IExamService
 
         ue.TotalScore = total;
         ue.SubmittedAt = DateTime.Now;
-        ue.Status = 2; // Đã nộp
+        ue.Status = 2; 
         await _db.SaveChangesAsync();
         return true;
     }

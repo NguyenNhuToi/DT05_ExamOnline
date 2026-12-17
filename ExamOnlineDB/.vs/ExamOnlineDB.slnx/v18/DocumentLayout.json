@@ -3,64 +3,220 @@
   "WorkspaceRootPath": "D:\\K24CNT1-NET\\ExamOnline_G4_K24CNT1\\ExamOnlineDB\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{C69D26FC-C7C1-2D82-5ACF-62CBF0E78066}|ExamOnlineDB.csproj|d:\\k24cnt1-net\\examonline_g4_k24cnt1\\examonlinedb\\examonlinedb.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
-      "RelativeMoniker": "D:0:0:{C69D26FC-C7C1-2D82-5ACF-62CBF0E78066}|ExamOnlineDB.csproj|solutionrelative:examonlinedb.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+      "AbsoluteMoniker": "D:0:0:{C69D26FC-C7C1-2D82-5ACF-62CBF0E78066}|ExamOnlineDB.csproj|d:\\k24cnt1-net\\examonline_g4_k24cnt1\\examonlinedb\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C69D26FC-C7C1-2D82-5ACF-62CBF0E78066}|ExamOnlineDB.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{C69D26FC-C7C1-2D82-5ACF-62CBF0E78066}|ExamOnlineDB.csproj|d:\\k24cnt1-net\\examonline_g4_k24cnt1\\examonlinedb\\areas\\student\\views\\takeexam\\review.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{C69D26FC-C7C1-2D82-5ACF-62CBF0E78066}|ExamOnlineDB.csproj|solutionrelative:areas\\student\\views\\takeexam\\review.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+      "AbsoluteMoniker": "D:0:0:{C69D26FC-C7C1-2D82-5ACF-62CBF0E78066}|ExamOnlineDB.csproj|d:\\k24cnt1-net\\examonline_g4_k24cnt1\\examonlinedb\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{C69D26FC-C7C1-2D82-5ACF-62CBF0E78066}|ExamOnlineDB.csproj|solutionrelative:appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{C69D26FC-C7C1-2D82-5ACF-62CBF0E78066}|ExamOnlineDB.csproj|d:\\k24cnt1-net\\examonline_g4_k24cnt1\\examonlinedb\\areas\\student\\views\\exams\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{C69D26FC-C7C1-2D82-5ACF-62CBF0E78066}|ExamOnlineDB.csproj|solutionrelative:areas\\student\\views\\exams\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+      "AbsoluteMoniker": "D:0:0:{C69D26FC-C7C1-2D82-5ACF-62CBF0E78066}|ExamOnlineDB.csproj|d:\\k24cnt1-net\\examonline_g4_k24cnt1\\examonlinedb\\views\\profile\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{C69D26FC-C7C1-2D82-5ACF-62CBF0E78066}|ExamOnlineDB.csproj|solutionrelative:views\\profile\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C69D26FC-C7C1-2D82-5ACF-62CBF0E78066}|ExamOnlineDB.csproj|d:\\k24cnt1-net\\examonline_g4_k24cnt1\\examonlinedb\\views\\account\\register.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{C69D26FC-C7C1-2D82-5ACF-62CBF0E78066}|ExamOnlineDB.csproj|solutionrelative:views\\account\\register.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{C69D26FC-C7C1-2D82-5ACF-62CBF0E78066}|ExamOnlineDB.csproj|d:\\k24cnt1-net\\examonline_g4_k24cnt1\\examonlinedb\\views\\account\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
       "RelativeMoniker": "D:0:0:{C69D26FC-C7C1-2D82-5ACF-62CBF0E78066}|ExamOnlineDB.csproj|solutionrelative:views\\account\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{C69D26FC-C7C1-2D82-5ACF-62CBF0E78066}|ExamOnlineDB.csproj|d:\\k24cnt1-net\\examonline_g4_k24cnt1\\examonlinedb\\wwwroot\\css\\site.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
-      "RelativeMoniker": "D:0:0:{C69D26FC-C7C1-2D82-5ACF-62CBF0E78066}|ExamOnlineDB.csproj|solutionrelative:wwwroot\\css\\site.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{C69D26FC-C7C1-2D82-5ACF-62CBF0E78066}|ExamOnlineDB.csproj|d:\\k24cnt1-net\\examonline_g4_k24cnt1\\examonlinedb\\areas\\student\\views\\takeexam\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{C69D26FC-C7C1-2D82-5ACF-62CBF0E78066}|ExamOnlineDB.csproj|solutionrelative:areas\\student\\views\\takeexam\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{C69D26FC-C7C1-2D82-5ACF-62CBF0E78066}|ExamOnlineDB.csproj|d:\\k24cnt1-net\\examonline_g4_k24cnt1\\examonlinedb\\areas\\teacher\\views\\topics\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{C69D26FC-C7C1-2D82-5ACF-62CBF0E78066}|ExamOnlineDB.csproj|solutionrelative:areas\\teacher\\views\\topics\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{C69D26FC-C7C1-2D82-5ACF-62CBF0E78066}|ExamOnlineDB.csproj|d:\\k24cnt1-net\\examonline_g4_k24cnt1\\examonlinedb\\areas\\student\\controllers\\examscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{C69D26FC-C7C1-2D82-5ACF-62CBF0E78066}|ExamOnlineDB.csproj|solutionrelative:areas\\student\\controllers\\examscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{C69D26FC-C7C1-2D82-5ACF-62CBF0E78066}|ExamOnlineDB.csproj|d:\\k24cnt1-net\\examonline_g4_k24cnt1\\examonlinedb\\services\\iexamservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C69D26FC-C7C1-2D82-5ACF-62CBF0E78066}|ExamOnlineDB.csproj|solutionrelative:services\\iexamservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{C69D26FC-C7C1-2D82-5ACF-62CBF0E78066}|ExamOnlineDB.csproj|d:\\k24cnt1-net\\examonline_g4_k24cnt1\\examonlinedb\\services\\examservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{C69D26FC-C7C1-2D82-5ACF-62CBF0E78066}|ExamOnlineDB.csproj|solutionrelative:services\\examservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{C69D26FC-C7C1-2D82-5ACF-62CBF0E78066}|ExamOnlineDB.csproj|d:\\k24cnt1-net\\examonline_g4_k24cnt1\\examonlinedb\\areas\\student\\views\\takeexam\\result.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{C69D26FC-C7C1-2D82-5ACF-62CBF0E78066}|ExamOnlineDB.csproj|solutionrelative:areas\\student\\views\\takeexam\\result.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+      "AbsoluteMoniker": "D:0:0:{C69D26FC-C7C1-2D82-5ACF-62CBF0E78066}|ExamOnlineDB.csproj|d:\\k24cnt1-net\\examonline_g4_k24cnt1\\examonlinedb\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C69D26FC-C7C1-2D82-5ACF-62CBF0E78066}|ExamOnlineDB.csproj|solutionrelative:models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{C69D26FC-C7C1-2D82-5ACF-62CBF0E78066}|ExamOnlineDB.csproj|d:\\k24cnt1-net\\examonline_g4_k24cnt1\\examonlinedb\\areas\\teacher\\controllers\\questionscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{C69D26FC-C7C1-2D82-5ACF-62CBF0E78066}|ExamOnlineDB.csproj|solutionrelative:areas\\teacher\\controllers\\questionscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{C69D26FC-C7C1-2D82-5ACF-62CBF0E78066}|ExamOnlineDB.csproj|d:\\k24cnt1-net\\examonline_g4_k24cnt1\\examonlinedb\\models\\topic.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C69D26FC-C7C1-2D82-5ACF-62CBF0E78066}|ExamOnlineDB.csproj|solutionrelative:models\\topic.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C69D26FC-C7C1-2D82-5ACF-62CBF0E78066}|ExamOnlineDB.csproj|d:\\k24cnt1-net\\examonline_g4_k24cnt1\\examonlinedb\\models\\subject.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C69D26FC-C7C1-2D82-5ACF-62CBF0E78066}|ExamOnlineDB.csproj|solutionrelative:models\\subject.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{C69D26FC-C7C1-2D82-5ACF-62CBF0E78066}|ExamOnlineDB.csproj|d:\\k24cnt1-net\\examonline_g4_k24cnt1\\examonlinedb\\models\\role.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{C69D26FC-C7C1-2D82-5ACF-62CBF0E78066}|ExamOnlineDB.csproj|solutionrelative:models\\role.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
+      "AbsoluteMoniker": "D:0:0:{C69D26FC-C7C1-2D82-5ACF-62CBF0E78066}|ExamOnlineDB.csproj|d:\\k24cnt1-net\\examonline_g4_k24cnt1\\examonlinedb\\models\\questionoption.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C69D26FC-C7C1-2D82-5ACF-62CBF0E78066}|ExamOnlineDB.csproj|solutionrelative:models\\questionoption.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C69D26FC-C7C1-2D82-5ACF-62CBF0E78066}|ExamOnlineDB.csproj|d:\\k24cnt1-net\\examonline_g4_k24cnt1\\examonlinedb\\models\\question.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C69D26FC-C7C1-2D82-5ACF-62CBF0E78066}|ExamOnlineDB.csproj|solutionrelative:models\\question.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C69D26FC-C7C1-2D82-5ACF-62CBF0E78066}|ExamOnlineDB.csproj|d:\\k24cnt1-net\\examonline_g4_k24cnt1\\examonlinedb\\models\\examparticipant.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C69D26FC-C7C1-2D82-5ACF-62CBF0E78066}|ExamOnlineDB.csproj|solutionrelative:models\\examparticipant.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C69D26FC-C7C1-2D82-5ACF-62CBF0E78066}|ExamOnlineDB.csproj|d:\\k24cnt1-net\\examonline_g4_k24cnt1\\examonlinedb\\models\\exammatrixdetail.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C69D26FC-C7C1-2D82-5ACF-62CBF0E78066}|ExamOnlineDB.csproj|solutionrelative:models\\exammatrixdetail.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C69D26FC-C7C1-2D82-5ACF-62CBF0E78066}|ExamOnlineDB.csproj|d:\\k24cnt1-net\\examonline_g4_k24cnt1\\examonlinedb\\models\\exam.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C69D26FC-C7C1-2D82-5ACF-62CBF0E78066}|ExamOnlineDB.csproj|solutionrelative:models\\exam.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C69D26FC-C7C1-2D82-5ACF-62CBF0E78066}|ExamOnlineDB.csproj|d:\\k24cnt1-net\\examonline_g4_k24cnt1\\examonlinedb\\data\\examonlinedbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C69D26FC-C7C1-2D82-5ACF-62CBF0E78066}|ExamOnlineDB.csproj|solutionrelative:data\\examonlinedbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C69D26FC-C7C1-2D82-5ACF-62CBF0E78066}|ExamOnlineDB.csproj|d:\\k24cnt1-net\\examonline_g4_k24cnt1\\examonlinedb\\controllers\\api\\reportsapicontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C69D26FC-C7C1-2D82-5ACF-62CBF0E78066}|ExamOnlineDB.csproj|solutionrelative:controllers\\api\\reportsapicontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C69D26FC-C7C1-2D82-5ACF-62CBF0E78066}|ExamOnlineDB.csproj|d:\\k24cnt1-net\\examonline_g4_k24cnt1\\examonlinedb\\controllers\\profilecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C69D26FC-C7C1-2D82-5ACF-62CBF0E78066}|ExamOnlineDB.csproj|solutionrelative:controllers\\profilecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{C69D26FC-C7C1-2D82-5ACF-62CBF0E78066}|ExamOnlineDB.csproj|d:\\k24cnt1-net\\examonline_g4_k24cnt1\\examonlinedb\\controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{C69D26FC-C7C1-2D82-5ACF-62CBF0E78066}|ExamOnlineDB.csproj|solutionrelative:controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C69D26FC-C7C1-2D82-5ACF-62CBF0E78066}|ExamOnlineDB.csproj|d:\\k24cnt1-net\\examonline_g4_k24cnt1\\examonlinedb\\areas\\teacher\\views\\topics\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{C69D26FC-C7C1-2D82-5ACF-62CBF0E78066}|ExamOnlineDB.csproj|solutionrelative:areas\\teacher\\views\\topics\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C69D26FC-C7C1-2D82-5ACF-62CBF0E78066}|ExamOnlineDB.csproj|d:\\k24cnt1-net\\examonline_g4_k24cnt1\\examonlinedb\\areas\\teacher\\views\\questions\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{C69D26FC-C7C1-2D82-5ACF-62CBF0E78066}|ExamOnlineDB.csproj|solutionrelative:areas\\teacher\\views\\questions\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C69D26FC-C7C1-2D82-5ACF-62CBF0E78066}|ExamOnlineDB.csproj|d:\\k24cnt1-net\\examonline_g4_k24cnt1\\examonlinedb\\areas\\teacher\\views\\questions\\import.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{C69D26FC-C7C1-2D82-5ACF-62CBF0E78066}|ExamOnlineDB.csproj|solutionrelative:areas\\teacher\\views\\questions\\import.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C69D26FC-C7C1-2D82-5ACF-62CBF0E78066}|ExamOnlineDB.csproj|d:\\k24cnt1-net\\examonline_g4_k24cnt1\\examonlinedb\\areas\\teacher\\views\\questions\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{C69D26FC-C7C1-2D82-5ACF-62CBF0E78066}|ExamOnlineDB.csproj|solutionrelative:areas\\teacher\\views\\questions\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C69D26FC-C7C1-2D82-5ACF-62CBF0E78066}|ExamOnlineDB.csproj|d:\\k24cnt1-net\\examonline_g4_k24cnt1\\examonlinedb\\areas\\teacher\\views\\questions\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{C69D26FC-C7C1-2D82-5ACF-62CBF0E78066}|ExamOnlineDB.csproj|solutionrelative:areas\\teacher\\views\\questions\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C69D26FC-C7C1-2D82-5ACF-62CBF0E78066}|ExamOnlineDB.csproj|d:\\k24cnt1-net\\examonline_g4_k24cnt1\\examonlinedb\\areas\\teacher\\views\\preview\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{C69D26FC-C7C1-2D82-5ACF-62CBF0E78066}|ExamOnlineDB.csproj|solutionrelative:areas\\teacher\\views\\preview\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C69D26FC-C7C1-2D82-5ACF-62CBF0E78066}|ExamOnlineDB.csproj|d:\\k24cnt1-net\\examonline_g4_k24cnt1\\examonlinedb\\areas\\teacher\\views\\matrix\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{C69D26FC-C7C1-2D82-5ACF-62CBF0E78066}|ExamOnlineDB.csproj|solutionrelative:areas\\teacher\\views\\matrix\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C69D26FC-C7C1-2D82-5ACF-62CBF0E78066}|ExamOnlineDB.csproj|d:\\k24cnt1-net\\examonline_g4_k24cnt1\\examonlinedb\\areas\\teacher\\views\\exams\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{C69D26FC-C7C1-2D82-5ACF-62CBF0E78066}|ExamOnlineDB.csproj|solutionrelative:areas\\teacher\\views\\exams\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C69D26FC-C7C1-2D82-5ACF-62CBF0E78066}|ExamOnlineDB.csproj|d:\\k24cnt1-net\\examonline_g4_k24cnt1\\examonlinedb\\areas\\teacher\\views\\exams\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{C69D26FC-C7C1-2D82-5ACF-62CBF0E78066}|ExamOnlineDB.csproj|solutionrelative:areas\\teacher\\views\\exams\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{C69D26FC-C7C1-2D82-5ACF-62CBF0E78066}|ExamOnlineDB.csproj|d:\\k24cnt1-net\\examonline_g4_k24cnt1\\examonlinedb\\areas\\teacher\\views\\exams\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
       "RelativeMoniker": "D:0:0:{C69D26FC-C7C1-2D82-5ACF-62CBF0E78066}|ExamOnlineDB.csproj|solutionrelative:areas\\teacher\\views\\exams\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
+      "AbsoluteMoniker": "D:0:0:{C69D26FC-C7C1-2D82-5ACF-62CBF0E78066}|ExamOnlineDB.csproj|d:\\k24cnt1-net\\examonline_g4_k24cnt1\\examonlinedb\\areas\\teacher\\views\\exams\\assign.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{C69D26FC-C7C1-2D82-5ACF-62CBF0E78066}|ExamOnlineDB.csproj|solutionrelative:areas\\teacher\\views\\exams\\assign.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C69D26FC-C7C1-2D82-5ACF-62CBF0E78066}|ExamOnlineDB.csproj|d:\\k24cnt1-net\\examonline_g4_k24cnt1\\examonlinedb\\areas\\teacher\\controllers\\topicscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C69D26FC-C7C1-2D82-5ACF-62CBF0E78066}|ExamOnlineDB.csproj|solutionrelative:areas\\teacher\\controllers\\topicscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C69D26FC-C7C1-2D82-5ACF-62CBF0E78066}|ExamOnlineDB.csproj|d:\\k24cnt1-net\\examonline_g4_k24cnt1\\examonlinedb\\areas\\teacher\\controllers\\questionscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C69D26FC-C7C1-2D82-5ACF-62CBF0E78066}|ExamOnlineDB.csproj|solutionrelative:areas\\teacher\\controllers\\questionscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C69D26FC-C7C1-2D82-5ACF-62CBF0E78066}|ExamOnlineDB.csproj|d:\\k24cnt1-net\\examonline_g4_k24cnt1\\examonlinedb\\areas\\teacher\\controllers\\previewcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C69D26FC-C7C1-2D82-5ACF-62CBF0E78066}|ExamOnlineDB.csproj|solutionrelative:areas\\teacher\\controllers\\previewcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C69D26FC-C7C1-2D82-5ACF-62CBF0E78066}|ExamOnlineDB.csproj|d:\\k24cnt1-net\\examonline_g4_k24cnt1\\examonlinedb\\areas\\teacher\\controllers\\matrixcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C69D26FC-C7C1-2D82-5ACF-62CBF0E78066}|ExamOnlineDB.csproj|solutionrelative:areas\\teacher\\controllers\\matrixcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C69D26FC-C7C1-2D82-5ACF-62CBF0E78066}|ExamOnlineDB.csproj|d:\\k24cnt1-net\\examonline_g4_k24cnt1\\examonlinedb\\areas\\teacher\\controllers\\examscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C69D26FC-C7C1-2D82-5ACF-62CBF0E78066}|ExamOnlineDB.csproj|solutionrelative:areas\\teacher\\controllers\\examscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C69D26FC-C7C1-2D82-5ACF-62CBF0E78066}|ExamOnlineDB.csproj|d:\\k24cnt1-net\\examonline_g4_k24cnt1\\examonlinedb\\areas\\student\\views\\takeexam\\result.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{C69D26FC-C7C1-2D82-5ACF-62CBF0E78066}|ExamOnlineDB.csproj|solutionrelative:areas\\student\\views\\takeexam\\result.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C69D26FC-C7C1-2D82-5ACF-62CBF0E78066}|ExamOnlineDB.csproj|d:\\k24cnt1-net\\examonline_g4_k24cnt1\\examonlinedb\\areas\\student\\views\\takeexam\\review.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{C69D26FC-C7C1-2D82-5ACF-62CBF0E78066}|ExamOnlineDB.csproj|solutionrelative:areas\\student\\views\\takeexam\\review.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C69D26FC-C7C1-2D82-5ACF-62CBF0E78066}|ExamOnlineDB.csproj|d:\\k24cnt1-net\\examonline_g4_k24cnt1\\examonlinedb\\areas\\student\\views\\takeexam\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{C69D26FC-C7C1-2D82-5ACF-62CBF0E78066}|ExamOnlineDB.csproj|solutionrelative:areas\\student\\views\\takeexam\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C69D26FC-C7C1-2D82-5ACF-62CBF0E78066}|ExamOnlineDB.csproj|d:\\k24cnt1-net\\examonline_g4_k24cnt1\\examonlinedb\\areas\\student\\views\\history\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{C69D26FC-C7C1-2D82-5ACF-62CBF0E78066}|ExamOnlineDB.csproj|solutionrelative:areas\\student\\views\\history\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C69D26FC-C7C1-2D82-5ACF-62CBF0E78066}|ExamOnlineDB.csproj|d:\\k24cnt1-net\\examonline_g4_k24cnt1\\examonlinedb\\areas\\student\\views\\exams\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{C69D26FC-C7C1-2D82-5ACF-62CBF0E78066}|ExamOnlineDB.csproj|solutionrelative:areas\\student\\views\\exams\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C69D26FC-C7C1-2D82-5ACF-62CBF0E78066}|ExamOnlineDB.csproj|d:\\k24cnt1-net\\examonline_g4_k24cnt1\\examonlinedb\\areas\\student\\controllers\\takeexamcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C69D26FC-C7C1-2D82-5ACF-62CBF0E78066}|ExamOnlineDB.csproj|solutionrelative:areas\\student\\controllers\\takeexamcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C69D26FC-C7C1-2D82-5ACF-62CBF0E78066}|ExamOnlineDB.csproj|d:\\k24cnt1-net\\examonline_g4_k24cnt1\\examonlinedb\\areas\\student\\controllers\\historycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C69D26FC-C7C1-2D82-5ACF-62CBF0E78066}|ExamOnlineDB.csproj|solutionrelative:areas\\student\\controllers\\historycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C69D26FC-C7C1-2D82-5ACF-62CBF0E78066}|ExamOnlineDB.csproj|d:\\k24cnt1-net\\examonline_g4_k24cnt1\\examonlinedb\\areas\\student\\controllers\\examscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C69D26FC-C7C1-2D82-5ACF-62CBF0E78066}|ExamOnlineDB.csproj|solutionrelative:areas\\student\\controllers\\examscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C69D26FC-C7C1-2D82-5ACF-62CBF0E78066}|ExamOnlineDB.csproj|d:\\k24cnt1-net\\examonline_g4_k24cnt1\\examonlinedb\\areas\\admin\\views\\users\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{C69D26FC-C7C1-2D82-5ACF-62CBF0E78066}|ExamOnlineDB.csproj|solutionrelative:areas\\admin\\views\\users\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C69D26FC-C7C1-2D82-5ACF-62CBF0E78066}|ExamOnlineDB.csproj|d:\\k24cnt1-net\\examonline_g4_k24cnt1\\examonlinedb\\areas\\admin\\views\\subjects\\topics.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{C69D26FC-C7C1-2D82-5ACF-62CBF0E78066}|ExamOnlineDB.csproj|solutionrelative:areas\\admin\\views\\subjects\\topics.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C69D26FC-C7C1-2D82-5ACF-62CBF0E78066}|ExamOnlineDB.csproj|d:\\k24cnt1-net\\examonline_g4_k24cnt1\\examonlinedb\\areas\\admin\\views\\subjects\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{C69D26FC-C7C1-2D82-5ACF-62CBF0E78066}|ExamOnlineDB.csproj|solutionrelative:areas\\admin\\views\\subjects\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C69D26FC-C7C1-2D82-5ACF-62CBF0E78066}|ExamOnlineDB.csproj|d:\\k24cnt1-net\\examonline_g4_k24cnt1\\examonlinedb\\areas\\admin\\views\\subjects\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{C69D26FC-C7C1-2D82-5ACF-62CBF0E78066}|ExamOnlineDB.csproj|solutionrelative:areas\\admin\\views\\subjects\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C69D26FC-C7C1-2D82-5ACF-62CBF0E78066}|ExamOnlineDB.csproj|d:\\k24cnt1-net\\examonline_g4_k24cnt1\\examonlinedb\\areas\\admin\\views\\subjects\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{C69D26FC-C7C1-2D82-5ACF-62CBF0E78066}|ExamOnlineDB.csproj|solutionrelative:areas\\admin\\views\\subjects\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C69D26FC-C7C1-2D82-5ACF-62CBF0E78066}|ExamOnlineDB.csproj|d:\\k24cnt1-net\\examonline_g4_k24cnt1\\examonlinedb\\areas\\admin\\controllers\\userscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C69D26FC-C7C1-2D82-5ACF-62CBF0E78066}|ExamOnlineDB.csproj|solutionrelative:areas\\admin\\controllers\\userscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C69D26FC-C7C1-2D82-5ACF-62CBF0E78066}|ExamOnlineDB.csproj|d:\\k24cnt1-net\\examonline_g4_k24cnt1\\examonlinedb\\areas\\admin\\controllers\\subjectscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C69D26FC-C7C1-2D82-5ACF-62CBF0E78066}|ExamOnlineDB.csproj|solutionrelative:areas\\admin\\controllers\\subjectscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{C69D26FC-C7C1-2D82-5ACF-62CBF0E78066}|ExamOnlineDB.csproj|d:\\k24cnt1-net\\examonline_g4_k24cnt1\\examonlinedb\\wwwroot\\js\\exam-create.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
       "RelativeMoniker": "D:0:0:{C69D26FC-C7C1-2D82-5ACF-62CBF0E78066}|ExamOnlineDB.csproj|solutionrelative:wwwroot\\js\\exam-create.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C69D26FC-C7C1-2D82-5ACF-62CBF0E78066}|ExamOnlineDB.csproj|d:\\k24cnt1-net\\examonline_g4_k24cnt1\\examonlinedb\\wwwroot\\css\\site.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{C69D26FC-C7C1-2D82-5ACF-62CBF0E78066}|ExamOnlineDB.csproj|solutionrelative:wwwroot\\css\\site.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C69D26FC-C7C1-2D82-5ACF-62CBF0E78066}|ExamOnlineDB.csproj|d:\\k24cnt1-net\\examonline_g4_k24cnt1\\examonlinedb\\examonlinedb.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{C69D26FC-C7C1-2D82-5ACF-62CBF0E78066}|ExamOnlineDB.csproj|solutionrelative:examonlinedb.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
     },
     {
       "AbsoluteMoniker": "D:0:0:{C69D26FC-C7C1-2D82-5ACF-62CBF0E78066}|ExamOnlineDB.csproj|d:\\k24cnt1-net\\examonline_g4_k24cnt1\\examonlinedb\\wwwroot\\js\\take-exam.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
@@ -79,156 +235,28 @@
       "RelativeMoniker": "D:0:0:{C69D26FC-C7C1-2D82-5ACF-62CBF0E78066}|ExamOnlineDB.csproj|solutionrelative:wwwroot\\js\\exam-timer.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{C69D26FC-C7C1-2D82-5ACF-62CBF0E78066}|ExamOnlineDB.csproj|d:\\k24cnt1-net\\examonline_g4_k24cnt1\\examonlinedb\\areas\\teacher\\controllers\\examscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{C69D26FC-C7C1-2D82-5ACF-62CBF0E78066}|ExamOnlineDB.csproj|solutionrelative:areas\\teacher\\controllers\\examscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{C69D26FC-C7C1-2D82-5ACF-62CBF0E78066}|ExamOnlineDB.csproj|d:\\k24cnt1-net\\examonline_g4_k24cnt1\\examonlinedb\\areas\\teacher\\controllers\\previewcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{C69D26FC-C7C1-2D82-5ACF-62CBF0E78066}|ExamOnlineDB.csproj|solutionrelative:areas\\teacher\\controllers\\previewcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{C69D26FC-C7C1-2D82-5ACF-62CBF0E78066}|ExamOnlineDB.csproj|d:\\k24cnt1-net\\examonline_g4_k24cnt1\\examonlinedb\\areas\\teacher\\views\\exams\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{C69D26FC-C7C1-2D82-5ACF-62CBF0E78066}|ExamOnlineDB.csproj|solutionrelative:areas\\teacher\\views\\exams\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{C69D26FC-C7C1-2D82-5ACF-62CBF0E78066}|ExamOnlineDB.csproj|d:\\k24cnt1-net\\examonline_g4_k24cnt1\\examonlinedb\\areas\\student\\views\\history\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{C69D26FC-C7C1-2D82-5ACF-62CBF0E78066}|ExamOnlineDB.csproj|solutionrelative:areas\\student\\views\\history\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{C69D26FC-C7C1-2D82-5ACF-62CBF0E78066}|ExamOnlineDB.csproj|d:\\k24cnt1-net\\examonline_g4_k24cnt1\\examonlinedb\\areas\\teacher\\views\\preview\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{C69D26FC-C7C1-2D82-5ACF-62CBF0E78066}|ExamOnlineDB.csproj|solutionrelative:areas\\teacher\\views\\preview\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{C69D26FC-C7C1-2D82-5ACF-62CBF0E78066}|ExamOnlineDB.csproj|d:\\k24cnt1-net\\examonline_g4_k24cnt1\\examonlinedb\\areas\\teacher\\views\\matrix\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{C69D26FC-C7C1-2D82-5ACF-62CBF0E78066}|ExamOnlineDB.csproj|solutionrelative:areas\\teacher\\views\\matrix\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{C69D26FC-C7C1-2D82-5ACF-62CBF0E78066}|ExamOnlineDB.csproj|d:\\k24cnt1-net\\examonline_g4_k24cnt1\\examonlinedb\\areas\\teacher\\views\\questions\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{C69D26FC-C7C1-2D82-5ACF-62CBF0E78066}|ExamOnlineDB.csproj|solutionrelative:areas\\teacher\\views\\questions\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{C69D26FC-C7C1-2D82-5ACF-62CBF0E78066}|ExamOnlineDB.csproj|d:\\k24cnt1-net\\examonline_g4_k24cnt1\\examonlinedb\\areas\\admin\\controllers\\subjectscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{C69D26FC-C7C1-2D82-5ACF-62CBF0E78066}|ExamOnlineDB.csproj|solutionrelative:areas\\admin\\controllers\\subjectscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{C69D26FC-C7C1-2D82-5ACF-62CBF0E78066}|ExamOnlineDB.csproj|d:\\k24cnt1-net\\examonline_g4_k24cnt1\\examonlinedb\\areas\\teacher\\views\\questions\\import.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{C69D26FC-C7C1-2D82-5ACF-62CBF0E78066}|ExamOnlineDB.csproj|solutionrelative:areas\\teacher\\views\\questions\\import.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{C69D26FC-C7C1-2D82-5ACF-62CBF0E78066}|ExamOnlineDB.csproj|d:\\k24cnt1-net\\examonline_g4_k24cnt1\\examonlinedb\\areas\\teacher\\views\\questions\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{C69D26FC-C7C1-2D82-5ACF-62CBF0E78066}|ExamOnlineDB.csproj|solutionrelative:areas\\teacher\\views\\questions\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{C69D26FC-C7C1-2D82-5ACF-62CBF0E78066}|ExamOnlineDB.csproj|d:\\k24cnt1-net\\examonline_g4_k24cnt1\\examonlinedb\\controllers\\api\\reportsapicontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{C69D26FC-C7C1-2D82-5ACF-62CBF0E78066}|ExamOnlineDB.csproj|solutionrelative:controllers\\api\\reportsapicontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{C69D26FC-C7C1-2D82-5ACF-62CBF0E78066}|ExamOnlineDB.csproj|d:\\k24cnt1-net\\examonline_g4_k24cnt1\\examonlinedb\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
       "RelativeMoniker": "D:0:0:{C69D26FC-C7C1-2D82-5ACF-62CBF0E78066}|ExamOnlineDB.csproj|solutionrelative:views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{C69D26FC-C7C1-2D82-5ACF-62CBF0E78066}|ExamOnlineDB.csproj|d:\\k24cnt1-net\\examonline_g4_k24cnt1\\examonlinedb\\areas\\teacher\\controllers\\matrixcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{C69D26FC-C7C1-2D82-5ACF-62CBF0E78066}|ExamOnlineDB.csproj|solutionrelative:areas\\teacher\\controllers\\matrixcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{C69D26FC-C7C1-2D82-5ACF-62CBF0E78066}|ExamOnlineDB.csproj|d:\\k24cnt1-net\\examonline_g4_k24cnt1\\examonlinedb\\models\\viewmodels\\matrixviewmodels.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{C69D26FC-C7C1-2D82-5ACF-62CBF0E78066}|ExamOnlineDB.csproj|solutionrelative:models\\viewmodels\\matrixviewmodels.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{C69D26FC-C7C1-2D82-5ACF-62CBF0E78066}|ExamOnlineDB.csproj|d:\\k24cnt1-net\\examonline_g4_k24cnt1\\examonlinedb\\models\\subject.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{C69D26FC-C7C1-2D82-5ACF-62CBF0E78066}|ExamOnlineDB.csproj|solutionrelative:models\\subject.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{C69D26FC-C7C1-2D82-5ACF-62CBF0E78066}|ExamOnlineDB.csproj|d:\\k24cnt1-net\\examonline_g4_k24cnt1\\examonlinedb\\areas\\teacher\\controllers\\topicscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{C69D26FC-C7C1-2D82-5ACF-62CBF0E78066}|ExamOnlineDB.csproj|solutionrelative:areas\\teacher\\controllers\\topicscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{C69D26FC-C7C1-2D82-5ACF-62CBF0E78066}|ExamOnlineDB.csproj|d:\\k24cnt1-net\\examonline_g4_k24cnt1\\examonlinedb\\models\\viewmodels\\subjectviewmodels.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{C69D26FC-C7C1-2D82-5ACF-62CBF0E78066}|ExamOnlineDB.csproj|solutionrelative:models\\viewmodels\\subjectviewmodels.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{C69D26FC-C7C1-2D82-5ACF-62CBF0E78066}|ExamOnlineDB.csproj|d:\\k24cnt1-net\\examonline_g4_k24cnt1\\examonlinedb\\areas\\admin\\views\\subjects\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{C69D26FC-C7C1-2D82-5ACF-62CBF0E78066}|ExamOnlineDB.csproj|solutionrelative:areas\\admin\\views\\subjects\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{C69D26FC-C7C1-2D82-5ACF-62CBF0E78066}|ExamOnlineDB.csproj|d:\\k24cnt1-net\\examonline_g4_k24cnt1\\examonlinedb\\areas\\admin\\views\\subjects\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{C69D26FC-C7C1-2D82-5ACF-62CBF0E78066}|ExamOnlineDB.csproj|solutionrelative:areas\\admin\\views\\subjects\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{C69D26FC-C7C1-2D82-5ACF-62CBF0E78066}|ExamOnlineDB.csproj|d:\\k24cnt1-net\\examonline_g4_k24cnt1\\examonlinedb\\data\\examonlinedbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{C69D26FC-C7C1-2D82-5ACF-62CBF0E78066}|ExamOnlineDB.csproj|solutionrelative:data\\examonlinedbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{C69D26FC-C7C1-2D82-5ACF-62CBF0E78066}|ExamOnlineDB.csproj|d:\\k24cnt1-net\\examonline_g4_k24cnt1\\examonlinedb\\models\\viewmodels\\importquestionviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{C69D26FC-C7C1-2D82-5ACF-62CBF0E78066}|ExamOnlineDB.csproj|solutionrelative:models\\viewmodels\\importquestionviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{C69D26FC-C7C1-2D82-5ACF-62CBF0E78066}|ExamOnlineDB.csproj|d:\\k24cnt1-net\\examonline_g4_k24cnt1\\examonlinedb\\areas\\teacher\\views\\questions\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{C69D26FC-C7C1-2D82-5ACF-62CBF0E78066}|ExamOnlineDB.csproj|solutionrelative:areas\\teacher\\views\\questions\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{C69D26FC-C7C1-2D82-5ACF-62CBF0E78066}|ExamOnlineDB.csproj|d:\\k24cnt1-net\\examonline_g4_k24cnt1\\examonlinedb\\views\\profile\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{C69D26FC-C7C1-2D82-5ACF-62CBF0E78066}|ExamOnlineDB.csproj|solutionrelative:views\\profile\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{C69D26FC-C7C1-2D82-5ACF-62CBF0E78066}|ExamOnlineDB.csproj|d:\\k24cnt1-net\\examonline_g4_k24cnt1\\examonlinedb\\controllers\\profilecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{C69D26FC-C7C1-2D82-5ACF-62CBF0E78066}|ExamOnlineDB.csproj|solutionrelative:controllers\\profilecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{C69D26FC-C7C1-2D82-5ACF-62CBF0E78066}|ExamOnlineDB.csproj|d:\\k24cnt1-net\\examonline_g4_k24cnt1\\examonlinedb\\models\\viewmodels\\profileviewmodels.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{C69D26FC-C7C1-2D82-5ACF-62CBF0E78066}|ExamOnlineDB.csproj|solutionrelative:models\\viewmodels\\profileviewmodels.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{C69D26FC-C7C1-2D82-5ACF-62CBF0E78066}|ExamOnlineDB.csproj|d:\\k24cnt1-net\\examonline_g4_k24cnt1\\examonlinedb\\areas\\admin\\views\\subjects\\topics.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{C69D26FC-C7C1-2D82-5ACF-62CBF0E78066}|ExamOnlineDB.csproj|solutionrelative:areas\\admin\\views\\subjects\\topics.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{C69D26FC-C7C1-2D82-5ACF-62CBF0E78066}|ExamOnlineDB.csproj|d:\\k24cnt1-net\\examonline_g4_k24cnt1\\examonlinedb\\areas\\admin\\views\\subjects\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{C69D26FC-C7C1-2D82-5ACF-62CBF0E78066}|ExamOnlineDB.csproj|solutionrelative:areas\\admin\\views\\subjects\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{C69D26FC-C7C1-2D82-5ACF-62CBF0E78066}|ExamOnlineDB.csproj|d:\\k24cnt1-net\\examonline_g4_k24cnt1\\examonlinedb\\areas\\student\\controllers\\takeexamcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{C69D26FC-C7C1-2D82-5ACF-62CBF0E78066}|ExamOnlineDB.csproj|solutionrelative:areas\\student\\controllers\\takeexamcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{C69D26FC-C7C1-2D82-5ACF-62CBF0E78066}|ExamOnlineDB.csproj|d:\\k24cnt1-net\\examonline_g4_k24cnt1\\examonlinedb\\services\\iexamservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{C69D26FC-C7C1-2D82-5ACF-62CBF0E78066}|ExamOnlineDB.csproj|solutionrelative:services\\iexamservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{C69D26FC-C7C1-2D82-5ACF-62CBF0E78066}|ExamOnlineDB.csproj|d:\\k24cnt1-net\\examonline_g4_k24cnt1\\examonlinedb\\areas\\student\\controllers\\historycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{C69D26FC-C7C1-2D82-5ACF-62CBF0E78066}|ExamOnlineDB.csproj|solutionrelative:areas\\student\\controllers\\historycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{C69D26FC-C7C1-2D82-5ACF-62CBF0E78066}|ExamOnlineDB.csproj|d:\\k24cnt1-net\\examonline_g4_k24cnt1\\examonlinedb\\areas\\teacher\\views\\exams\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{C69D26FC-C7C1-2D82-5ACF-62CBF0E78066}|ExamOnlineDB.csproj|solutionrelative:areas\\teacher\\views\\exams\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{C69D26FC-C7C1-2D82-5ACF-62CBF0E78066}|ExamOnlineDB.csproj|d:\\k24cnt1-net\\examonline_g4_k24cnt1\\examonlinedb\\areas\\teacher\\views\\exams\\assign.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{C69D26FC-C7C1-2D82-5ACF-62CBF0E78066}|ExamOnlineDB.csproj|solutionrelative:areas\\teacher\\views\\exams\\assign.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{C69D26FC-C7C1-2D82-5ACF-62CBF0E78066}|ExamOnlineDB.csproj|d:\\k24cnt1-net\\examonline_g4_k24cnt1\\examonlinedb\\models\\viewmodels\\examviewmodels.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{C69D26FC-C7C1-2D82-5ACF-62CBF0E78066}|ExamOnlineDB.csproj|solutionrelative:models\\viewmodels\\examviewmodels.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{C69D26FC-C7C1-2D82-5ACF-62CBF0E78066}|ExamOnlineDB.csproj|d:\\k24cnt1-net\\examonline_g4_k24cnt1\\examonlinedb\\areas\\admin\\views\\users\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{C69D26FC-C7C1-2D82-5ACF-62CBF0E78066}|ExamOnlineDB.csproj|solutionrelative:areas\\admin\\views\\users\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{C69D26FC-C7C1-2D82-5ACF-62CBF0E78066}|ExamOnlineDB.csproj|d:\\k24cnt1-net\\examonline_g4_k24cnt1\\examonlinedb\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
-      "RelativeMoniker": "D:0:0:{C69D26FC-C7C1-2D82-5ACF-62CBF0E78066}|ExamOnlineDB.csproj|solutionrelative:appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{C69D26FC-C7C1-2D82-5ACF-62CBF0E78066}|ExamOnlineDB.csproj|d:\\k24cnt1-net\\examonline_g4_k24cnt1\\examonlinedb\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{C69D26FC-C7C1-2D82-5ACF-62CBF0E78066}|ExamOnlineDB.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{C69D26FC-C7C1-2D82-5ACF-62CBF0E78066}|ExamOnlineDB.csproj|d:\\k24cnt1-net\\examonline_g4_k24cnt1\\examonlinedb\\areas\\admin\\controllers\\userscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{C69D26FC-C7C1-2D82-5ACF-62CBF0E78066}|ExamOnlineDB.csproj|solutionrelative:areas\\admin\\controllers\\userscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{C69D26FC-C7C1-2D82-5ACF-62CBF0E78066}|ExamOnlineDB.csproj|d:\\k24cnt1-net\\examonline_g4_k24cnt1\\examonlinedb\\views\\account\\register.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{C69D26FC-C7C1-2D82-5ACF-62CBF0E78066}|ExamOnlineDB.csproj|solutionrelative:views\\account\\register.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{C69D26FC-C7C1-2D82-5ACF-62CBF0E78066}|ExamOnlineDB.csproj|d:\\k24cnt1-net\\examonline_g4_k24cnt1\\examonlinedb\\models\\viewmodels\\loginviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -237,34 +265,6 @@
     {
       "AbsoluteMoniker": "D:0:0:{C69D26FC-C7C1-2D82-5ACF-62CBF0E78066}|ExamOnlineDB.csproj|d:\\k24cnt1-net\\examonline_g4_k24cnt1\\examonlinedb\\models\\viewmodels\\registerviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{C69D26FC-C7C1-2D82-5ACF-62CBF0E78066}|ExamOnlineDB.csproj|solutionrelative:models\\viewmodels\\registerviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{C69D26FC-C7C1-2D82-5ACF-62CBF0E78066}|ExamOnlineDB.csproj|d:\\k24cnt1-net\\examonline_g4_k24cnt1\\examonlinedb\\models\\examparticipant.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{C69D26FC-C7C1-2D82-5ACF-62CBF0E78066}|ExamOnlineDB.csproj|solutionrelative:models\\examparticipant.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{C69D26FC-C7C1-2D82-5ACF-62CBF0E78066}|ExamOnlineDB.csproj|d:\\k24cnt1-net\\examonline_g4_k24cnt1\\examonlinedb\\models\\exam.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{C69D26FC-C7C1-2D82-5ACF-62CBF0E78066}|ExamOnlineDB.csproj|solutionrelative:models\\exam.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{C69D26FC-C7C1-2D82-5ACF-62CBF0E78066}|ExamOnlineDB.csproj|d:\\k24cnt1-net\\examonline_g4_k24cnt1\\examonlinedb\\models\\exammatrixdetail.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{C69D26FC-C7C1-2D82-5ACF-62CBF0E78066}|ExamOnlineDB.csproj|solutionrelative:models\\exammatrixdetail.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{C69D26FC-C7C1-2D82-5ACF-62CBF0E78066}|ExamOnlineDB.csproj|d:\\k24cnt1-net\\examonline_g4_k24cnt1\\examonlinedb\\models\\questionoption.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{C69D26FC-C7C1-2D82-5ACF-62CBF0E78066}|ExamOnlineDB.csproj|solutionrelative:models\\questionoption.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{C69D26FC-C7C1-2D82-5ACF-62CBF0E78066}|ExamOnlineDB.csproj|d:\\k24cnt1-net\\examonline_g4_k24cnt1\\examonlinedb\\models\\question.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{C69D26FC-C7C1-2D82-5ACF-62CBF0E78066}|ExamOnlineDB.csproj|solutionrelative:models\\question.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{C69D26FC-C7C1-2D82-5ACF-62CBF0E78066}|ExamOnlineDB.csproj|d:\\k24cnt1-net\\examonline_g4_k24cnt1\\examonlinedb\\models\\topic.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{C69D26FC-C7C1-2D82-5ACF-62CBF0E78066}|ExamOnlineDB.csproj|solutionrelative:models\\topic.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{C69D26FC-C7C1-2D82-5ACF-62CBF0E78066}|ExamOnlineDB.csproj|d:\\k24cnt1-net\\examonline_g4_k24cnt1\\examonlinedb\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{C69D26FC-C7C1-2D82-5ACF-62CBF0E78066}|ExamOnlineDB.csproj|solutionrelative:models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -274,7 +274,7 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 5,
+          "SelectedChildIndex": 12,
           "Children": [
             {
               "$type": "Bookmark",
@@ -298,34 +298,147 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
-              "Title": "ExamOnlineDB",
-              "DocumentMoniker": "D:\\K24CNT1-NET\\ExamOnline_G4_K24CNT1\\ExamOnlineDB\\ExamOnlineDB.csproj",
-              "RelativeDocumentMoniker": "ExamOnlineDB.csproj",
-              "ToolTip": "D:\\K24CNT1-NET\\ExamOnline_G4_K24CNT1\\ExamOnlineDB\\ExamOnlineDB.csproj",
-              "RelativeToolTip": "ExamOnlineDB.csproj",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
-              "WhenOpened": "2026-12-16T13:01:39.545Z",
+              "DocumentIndex": 7,
+              "Title": "User.cs",
+              "DocumentMoniker": "D:\\K24CNT1-NET\\ExamOnline_G4_K24CNT1\\ExamOnlineDB\\Models\\User.cs",
+              "RelativeDocumentMoniker": "Models\\User.cs",
+              "ToolTip": "D:\\K24CNT1-NET\\ExamOnline_G4_K24CNT1\\ExamOnlineDB\\Models\\User.cs",
+              "RelativeToolTip": "Models\\User.cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAzwA8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-15T16:21:29.459Z",
               "EditorCaption": "",
-              "OwnerCaption": "ExamOnlineDB"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 4,
-              "Title": "site.css",
-              "DocumentMoniker": "D:\\K24CNT1-NET\\ExamOnline_G4_K24CNT1\\ExamOnlineDB\\wwwroot\\css\\site.css",
-              "RelativeDocumentMoniker": "wwwroot\\css\\site.css",
-              "ToolTip": "D:\\K24CNT1-NET\\ExamOnline_G4_K24CNT1\\ExamOnlineDB\\wwwroot\\css\\site.css",
-              "RelativeToolTip": "wwwroot\\css\\site.css",
-              "ViewState": "AgIAAMgAAAAAAAAAAAAAACwAAAAvAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
-              "WhenOpened": "2026-12-10T02:24:31.48Z",
               "OwnerCaption": "%2"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 11,
+              "DocumentIndex": 6,
+              "Title": "ExamService.cs",
+              "DocumentMoniker": "D:\\K24CNT1-NET\\ExamOnline_G4_K24CNT1\\ExamOnlineDB\\Services\\ExamService.cs",
+              "RelativeDocumentMoniker": "Services\\ExamService.cs",
+              "ToolTip": "D:\\K24CNT1-NET\\ExamOnline_G4_K24CNT1\\ExamOnlineDB\\Services\\ExamService.cs",
+              "RelativeToolTip": "Services\\ExamService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAL0AAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-25T14:57:07.853Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "IExamService.cs",
+              "DocumentMoniker": "D:\\K24CNT1-NET\\ExamOnline_G4_K24CNT1\\ExamOnlineDB\\Services\\IExamService.cs",
+              "RelativeDocumentMoniker": "Services\\IExamService.cs",
+              "ToolTip": "D:\\K24CNT1-NET\\ExamOnline_G4_K24CNT1\\ExamOnlineDB\\Services\\IExamService.cs",
+              "RelativeToolTip": "Services\\IExamService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAMwAoAAABcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-25T15:01:50.583Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Login.cshtml",
+              "DocumentMoniker": "D:\\K24CNT1-NET\\ExamOnline_G4_K24CNT1\\ExamOnlineDB\\Views\\Account\\Login.cshtml",
+              "RelativeDocumentMoniker": "Views\\Account\\Login.cshtml",
+              "ToolTip": "D:\\K24CNT1-NET\\ExamOnline_G4_K24CNT1\\ExamOnlineDB\\Views\\Account\\Login.cshtml",
+              "RelativeToolTip": "Views\\Account\\Login.cshtml",
+              "ViewState": "AgIAAB4AAAAAAAAAAAAAAAQAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-11-18T16:07:11.707Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Register.cshtml",
+              "DocumentMoniker": "D:\\K24CNT1-NET\\ExamOnline_G4_K24CNT1\\ExamOnlineDB\\Views\\Account\\Register.cshtml",
+              "RelativeDocumentMoniker": "Views\\Account\\Register.cshtml",
+              "ToolTip": "D:\\K24CNT1-NET\\ExamOnline_G4_K24CNT1\\ExamOnlineDB\\Views\\Account\\Register.cshtml",
+              "RelativeToolTip": "Views\\Account\\Register.cshtml",
+              "ViewState": "AgIAADAAAAAAAAAAAAAAAE8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-11-18T16:07:25.359Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\K24CNT1-NET\\ExamOnline_G4_K24CNT1\\ExamOnlineDB\\Views\\Profile\\Index.cshtml",
+              "RelativeDocumentMoniker": "Views\\Profile\\Index.cshtml",
+              "ToolTip": "D:\\K24CNT1-NET\\ExamOnline_G4_K24CNT1\\ExamOnlineDB\\Views\\Profile\\Index.cshtml",
+              "RelativeToolTip": "Views\\Profile\\Index.cshtml",
+              "ViewState": "AgIAADMAAAAAAAAAAAAAAA4AAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-11-26T01:48:32.787Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "D:\\K24CNT1-NET\\ExamOnline_G4_K24CNT1\\ExamOnlineDB\\appsettings.json",
+              "RelativeDocumentMoniker": "appsettings.json",
+              "ToolTip": "D:\\K24CNT1-NET\\ExamOnline_G4_K24CNT1\\ExamOnlineDB\\appsettings.json",
+              "RelativeToolTip": "appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAABSAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-11-18T16:16:40.769Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\K24CNT1-NET\\ExamOnline_G4_K24CNT1\\ExamOnlineDB\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "D:\\K24CNT1-NET\\ExamOnline_G4_K24CNT1\\ExamOnlineDB\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-18T16:00:48.368Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Topic.cs",
+              "DocumentMoniker": "D:\\K24CNT1-NET\\ExamOnline_G4_K24CNT1\\ExamOnlineDB\\Models\\Topic.cs",
+              "RelativeDocumentMoniker": "Models\\Topic.cs",
+              "ToolTip": "D:\\K24CNT1-NET\\ExamOnline_G4_K24CNT1\\ExamOnlineDB\\Models\\Topic.cs",
+              "RelativeToolTip": "Models\\Topic.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-15T16:22:04.055Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Subject.cs",
+              "DocumentMoniker": "D:\\K24CNT1-NET\\ExamOnline_G4_K24CNT1\\ExamOnlineDB\\Models\\Subject.cs",
+              "RelativeDocumentMoniker": "Models\\Subject.cs",
+              "ToolTip": "D:\\K24CNT1-NET\\ExamOnline_G4_K24CNT1\\ExamOnlineDB\\Models\\Subject.cs",
+              "RelativeToolTip": "Models\\Subject.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-15T16:21:46.825Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
               "Title": "Role.cs",
               "DocumentMoniker": "D:\\K24CNT1-NET\\ExamOnline_G4_K24CNT1\\ExamOnlineDB\\Models\\Role.cs",
               "RelativeDocumentMoniker": "Models\\Role.cs",
@@ -334,141 +447,613 @@
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAEAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-11-15T16:18:33.196Z",
+              "EditorCaption": "",
               "OwnerCaption": "%2"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 7,
-              "Title": "ExamsController.cs",
-              "DocumentMoniker": "D:\\K24CNT1-NET\\ExamOnline_G4_K24CNT1\\ExamOnlineDB\\Areas\\Student\\Controllers\\ExamsController.cs",
-              "RelativeDocumentMoniker": "Areas\\Student\\Controllers\\ExamsController.cs",
-              "ToolTip": "D:\\K24CNT1-NET\\ExamOnline_G4_K24CNT1\\ExamOnlineDB\\Areas\\Student\\Controllers\\ExamsController.cs",
-              "RelativeToolTip": "Areas\\Student\\Controllers\\ExamsController.cs",
-              "ViewState": "AgIAABUAAAAAAAAAAAAAwCoAAAABAAAAAAAAAA==",
+              "DocumentIndex": 11,
+              "Title": "QuestionOption.cs",
+              "DocumentMoniker": "D:\\K24CNT1-NET\\ExamOnline_G4_K24CNT1\\ExamOnlineDB\\Models\\QuestionOption.cs",
+              "RelativeDocumentMoniker": "Models\\QuestionOption.cs",
+              "ToolTip": "D:\\K24CNT1-NET\\ExamOnline_G4_K24CNT1\\ExamOnlineDB\\Models\\QuestionOption.cs",
+              "RelativeToolTip": "Models\\QuestionOption.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-25T15:01:50.875Z",
-              "OwnerCaption": "%2"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 5,
-              "Title": "Index.cshtml",
-              "DocumentMoniker": "D:\\K24CNT1-NET\\ExamOnline_G4_K24CNT1\\ExamOnlineDB\\Areas\\Student\\Views\\TakeExam\\Index.cshtml",
-              "RelativeDocumentMoniker": "Areas\\Student\\Views\\TakeExam\\Index.cshtml",
-              "ToolTip": "D:\\K24CNT1-NET\\ExamOnline_G4_K24CNT1\\ExamOnlineDB\\Areas\\Student\\Views\\TakeExam\\Index.cshtml",
-              "RelativeToolTip": "Areas\\Student\\Views\\TakeExam\\Index.cshtml",
-              "ViewState": "AgIAAB4AAAAAAAAAAAAAACsAAAAHAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-11-25T15:24:01.35Z",
-              "OwnerCaption": "%2"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 1,
-              "Title": "Review.cshtml",
-              "DocumentMoniker": "D:\\K24CNT1-NET\\ExamOnline_G4_K24CNT1\\ExamOnlineDB\\Areas\\Student\\Views\\TakeExam\\Review.cshtml",
-              "RelativeDocumentMoniker": "Areas\\Student\\Views\\TakeExam\\Review.cshtml",
-              "ToolTip": "D:\\K24CNT1-NET\\ExamOnline_G4_K24CNT1\\ExamOnlineDB\\Areas\\Student\\Views\\TakeExam\\Review.cshtml",
-              "RelativeToolTip": "Areas\\Student\\Views\\TakeExam\\Review.cshtml",
-              "ViewState": "AgIAADYAAAAAAAAAAAAAwEsAAAAIAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-11-25T15:33:08.043Z",
-              "OwnerCaption": "%2"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 2,
-              "Title": "Index.cshtml",
-              "DocumentMoniker": "D:\\K24CNT1-NET\\ExamOnline_G4_K24CNT1\\ExamOnlineDB\\Areas\\Student\\Views\\Exams\\Index.cshtml",
-              "RelativeDocumentMoniker": "Areas\\Student\\Views\\Exams\\Index.cshtml",
-              "ToolTip": "D:\\K24CNT1-NET\\ExamOnline_G4_K24CNT1\\ExamOnlineDB\\Areas\\Student\\Views\\Exams\\Index.cshtml",
-              "RelativeToolTip": "Areas\\Student\\Views\\Exams\\Index.cshtml",
-              "ViewState": "AgIAAAkAAAAAAAAAAADwvxEAAABXAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-11-25T15:26:19.487Z",
-              "OwnerCaption": "%2"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 3,
-              "Title": "Login.cshtml",
-              "DocumentMoniker": "D:\\K24CNT1-NET\\ExamOnline_G4_K24CNT1\\ExamOnlineDB\\Views\\Account\\Login.cshtml",
-              "RelativeDocumentMoniker": "Views\\Account\\Login.cshtml",
-              "ToolTip": "D:\\K24CNT1-NET\\ExamOnline_G4_K24CNT1\\ExamOnlineDB\\Views\\Account\\Login.cshtml",
-              "RelativeToolTip": "Views\\Account\\Login.cshtml",
-              "ViewState": "AgIAAAIAAAAAAAAAAADwvwsAAABJAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-11-18T16:07:11.707Z",
-              "OwnerCaption": "%2"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 6,
-              "Title": "Index.cshtml",
-              "DocumentMoniker": "D:\\K24CNT1-NET\\ExamOnline_G4_K24CNT1\\ExamOnlineDB\\Areas\\Teacher\\Views\\Topics\\Index.cshtml",
-              "RelativeDocumentMoniker": "Areas\\Teacher\\Views\\Topics\\Index.cshtml",
-              "ToolTip": "D:\\K24CNT1-NET\\ExamOnline_G4_K24CNT1\\ExamOnlineDB\\Areas\\Teacher\\Views\\Topics\\Index.cshtml",
-              "RelativeToolTip": "Areas\\Teacher\\Views\\Topics\\Index.cshtml",
-              "ViewState": "AgIAAA8AAAAAAAAAAAAAABYAAAA9AAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-11-26T03:11:34.2Z",
-              "OwnerCaption": "%2"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 9,
-              "Title": "Result.cshtml",
-              "DocumentMoniker": "D:\\K24CNT1-NET\\ExamOnline_G4_K24CNT1\\ExamOnlineDB\\Areas\\Student\\Views\\TakeExam\\Result.cshtml",
-              "RelativeDocumentMoniker": "Areas\\Student\\Views\\TakeExam\\Result.cshtml",
-              "ToolTip": "D:\\K24CNT1-NET\\ExamOnline_G4_K24CNT1\\ExamOnlineDB\\Areas\\Student\\Views\\TakeExam\\Result.cshtml",
-              "RelativeToolTip": "Areas\\Student\\Views\\TakeExam\\Result.cshtml",
-              "ViewState": "AgIAACQAAAAAAAAAAAAAADAAAAAGAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-11-25T15:23:24.181Z",
-              "OwnerCaption": "%2"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 8,
-              "Title": "ExamService.cs",
-              "DocumentMoniker": "D:\\K24CNT1-NET\\ExamOnline_G4_K24CNT1\\ExamOnlineDB\\Services\\ExamService.cs",
-              "RelativeDocumentMoniker": "Services\\ExamService.cs",
-              "ToolTip": "D:\\K24CNT1-NET\\ExamOnline_G4_K24CNT1\\ExamOnlineDB\\Services\\ExamService.cs",
-              "RelativeToolTip": "Services\\ExamService.cs",
-              "ViewState": "AgIAAJkAAAAAAAAAAAAuwAcAAAABAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-25T14:57:07.853Z",
-              "OwnerCaption": "%2"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 10,
-              "Title": "QuestionsController.cs",
-              "DocumentMoniker": "D:\\K24CNT1-NET\\ExamOnline_G4_K24CNT1\\ExamOnlineDB\\Areas\\Teacher\\Controllers\\QuestionsController.cs",
-              "RelativeDocumentMoniker": "Areas\\Teacher\\Controllers\\QuestionsController.cs",
-              "ToolTip": "D:\\K24CNT1-NET\\ExamOnline_G4_K24CNT1\\ExamOnlineDB\\Areas\\Teacher\\Controllers\\QuestionsController.cs",
-              "RelativeToolTip": "Areas\\Teacher\\Controllers\\QuestionsController.cs",
-              "ViewState": "AgIAAHoBAAAAAAAAAAAAwIMBAAAeAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-25T15:26:43.309Z",
+              "WhenOpened": "2026-11-15T16:22:31.11Z",
+              "EditorCaption": "",
               "OwnerCaption": "%2"
             },
             {
               "$type": "Document",
               "DocumentIndex": 12,
-              "Title": "AccountController.cs",
-              "DocumentMoniker": "D:\\K24CNT1-NET\\ExamOnline_G4_K24CNT1\\ExamOnlineDB\\Controllers\\AccountController.cs",
-              "RelativeDocumentMoniker": "Controllers\\AccountController.cs",
-              "ToolTip": "D:\\K24CNT1-NET\\ExamOnline_G4_K24CNT1\\ExamOnlineDB\\Controllers\\AccountController.cs",
-              "RelativeToolTip": "Controllers\\AccountController.cs",
-              "ViewState": "AgIAABoAAAAAAAAAAAAiwB8AAAAIAAAAAAAAAA==",
+              "Title": "Question.cs",
+              "DocumentMoniker": "D:\\K24CNT1-NET\\ExamOnline_G4_K24CNT1\\ExamOnlineDB\\Models\\Question.cs",
+              "RelativeDocumentMoniker": "Models\\Question.cs",
+              "ToolTip": "D:\\K24CNT1-NET\\ExamOnline_G4_K24CNT1\\ExamOnlineDB\\Models\\Question.cs",
+              "RelativeToolTip": "Models\\Question.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAYwBAAAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-18T16:07:05.53Z",
+              "WhenOpened": "2026-11-15T16:22:17.627Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "ExamParticipant.cs",
+              "DocumentMoniker": "D:\\K24CNT1-NET\\ExamOnline_G4_K24CNT1\\ExamOnlineDB\\Models\\ExamParticipant.cs",
+              "RelativeDocumentMoniker": "Models\\ExamParticipant.cs",
+              "ToolTip": "D:\\K24CNT1-NET\\ExamOnline_G4_K24CNT1\\ExamOnlineDB\\Models\\ExamParticipant.cs",
+              "RelativeToolTip": "Models\\ExamParticipant.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-15T16:23:28.598Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "ExamMatrixDetail.cs",
+              "DocumentMoniker": "D:\\K24CNT1-NET\\ExamOnline_G4_K24CNT1\\ExamOnlineDB\\Models\\ExamMatrixDetail.cs",
+              "RelativeDocumentMoniker": "Models\\ExamMatrixDetail.cs",
+              "ToolTip": "D:\\K24CNT1-NET\\ExamOnline_G4_K24CNT1\\ExamOnlineDB\\Models\\ExamMatrixDetail.cs",
+              "RelativeToolTip": "Models\\ExamMatrixDetail.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-15T16:22:58.894Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Exam.cs",
+              "DocumentMoniker": "D:\\K24CNT1-NET\\ExamOnline_G4_K24CNT1\\ExamOnlineDB\\Models\\Exam.cs",
+              "RelativeDocumentMoniker": "Models\\Exam.cs",
+              "ToolTip": "D:\\K24CNT1-NET\\ExamOnline_G4_K24CNT1\\ExamOnlineDB\\Models\\Exam.cs",
+              "RelativeToolTip": "Models\\Exam.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-15T16:23:12.563Z",
+              "EditorCaption": "",
               "OwnerCaption": "%2"
             },
             {
               "$type": "Document",
               "DocumentIndex": 16,
+              "Title": "ExamOnlineDBContext.cs",
+              "DocumentMoniker": "D:\\K24CNT1-NET\\ExamOnline_G4_K24CNT1\\ExamOnlineDB\\Data\\ExamOnlineDBContext.cs",
+              "RelativeDocumentMoniker": "Data\\ExamOnlineDBContext.cs",
+              "ToolTip": "D:\\K24CNT1-NET\\ExamOnline_G4_K24CNT1\\ExamOnlineDB\\Data\\ExamOnlineDBContext.cs",
+              "RelativeToolTip": "Data\\ExamOnlineDBContext.cs",
+              "ViewState": "AgIAAEIAAAAAAAAAAAAAADcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-19T02:05:26.152Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "ReportsApiController.cs",
+              "DocumentMoniker": "D:\\K24CNT1-NET\\ExamOnline_G4_K24CNT1\\ExamOnlineDB\\Controllers\\Api\\ReportsApiController.cs",
+              "RelativeDocumentMoniker": "Controllers\\Api\\ReportsApiController.cs",
+              "ToolTip": "D:\\K24CNT1-NET\\ExamOnline_G4_K24CNT1\\ExamOnlineDB\\Controllers\\Api\\ReportsApiController.cs",
+              "RelativeToolTip": "Controllers\\Api\\ReportsApiController.cs",
+              "ViewState": "AgIAAB0AAAAAAAAAAAAgwAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-02T15:05:37.283Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "ProfileController.cs",
+              "DocumentMoniker": "D:\\K24CNT1-NET\\ExamOnline_G4_K24CNT1\\ExamOnlineDB\\Controllers\\ProfileController.cs",
+              "RelativeDocumentMoniker": "Controllers\\ProfileController.cs",
+              "ToolTip": "D:\\K24CNT1-NET\\ExamOnline_G4_K24CNT1\\ExamOnlineDB\\Controllers\\ProfileController.cs",
+              "RelativeToolTip": "Controllers\\ProfileController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAGcAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-26T01:47:40.215Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "AccountController.cs",
+              "DocumentMoniker": "D:\\K24CNT1-NET\\ExamOnline_G4_K24CNT1\\ExamOnlineDB\\Controllers\\AccountController.cs",
+              "RelativeDocumentMoniker": "Controllers\\AccountController.cs",
+              "ToolTip": "D:\\K24CNT1-NET\\ExamOnline_G4_K24CNT1\\ExamOnlineDB\\Controllers\\AccountController.cs",
+              "RelativeToolTip": "Controllers\\AccountController.cs",
+              "ViewState": "AgIAAKAAAAAAAAAAAAAwwJ0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-18T16:07:05.53Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\K24CNT1-NET\\ExamOnline_G4_K24CNT1\\ExamOnlineDB\\Areas\\Teacher\\Views\\Topics\\Index.cshtml",
+              "RelativeDocumentMoniker": "Areas\\Teacher\\Views\\Topics\\Index.cshtml",
+              "ToolTip": "D:\\K24CNT1-NET\\ExamOnline_G4_K24CNT1\\ExamOnlineDB\\Areas\\Teacher\\Views\\Topics\\Index.cshtml",
+              "RelativeToolTip": "Areas\\Teacher\\Views\\Topics\\Index.cshtml",
+              "ViewState": "AgIAACQAAAAAAAAAAAAAACkAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-11-26T03:11:34.2Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\K24CNT1-NET\\ExamOnline_G4_K24CNT1\\ExamOnlineDB\\Areas\\Teacher\\Views\\Questions\\Index.cshtml",
+              "RelativeDocumentMoniker": "Areas\\Teacher\\Views\\Questions\\Index.cshtml",
+              "ToolTip": "D:\\K24CNT1-NET\\ExamOnline_G4_K24CNT1\\ExamOnlineDB\\Areas\\Teacher\\Views\\Questions\\Index.cshtml",
+              "RelativeToolTip": "Areas\\Teacher\\Views\\Questions\\Index.cshtml",
+              "ViewState": "AgIAAHIAAAAAAAAAAAAAABQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-11-26T01:50:33.812Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "Import.cshtml",
+              "DocumentMoniker": "D:\\K24CNT1-NET\\ExamOnline_G4_K24CNT1\\ExamOnlineDB\\Areas\\Teacher\\Views\\Questions\\Import.cshtml",
+              "RelativeDocumentMoniker": "Areas\\Teacher\\Views\\Questions\\Import.cshtml",
+              "ToolTip": "D:\\K24CNT1-NET\\ExamOnline_G4_K24CNT1\\ExamOnlineDB\\Areas\\Teacher\\Views\\Questions\\Import.cshtml",
+              "RelativeToolTip": "Areas\\Teacher\\Views\\Questions\\Import.cshtml",
+              "ViewState": "AgIAAEUAAAAAAAAAAAAAACkAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-11-26T02:23:45.174Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "D:\\K24CNT1-NET\\ExamOnline_G4_K24CNT1\\ExamOnlineDB\\Areas\\Teacher\\Views\\Questions\\Edit.cshtml",
+              "RelativeDocumentMoniker": "Areas\\Teacher\\Views\\Questions\\Edit.cshtml",
+              "ToolTip": "D:\\K24CNT1-NET\\ExamOnline_G4_K24CNT1\\ExamOnlineDB\\Areas\\Teacher\\Views\\Questions\\Edit.cshtml",
+              "RelativeToolTip": "Areas\\Teacher\\Views\\Questions\\Edit.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-11-26T02:16:52.173Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "D:\\K24CNT1-NET\\ExamOnline_G4_K24CNT1\\ExamOnlineDB\\Areas\\Teacher\\Views\\Questions\\Create.cshtml",
+              "RelativeDocumentMoniker": "Areas\\Teacher\\Views\\Questions\\Create.cshtml",
+              "ToolTip": "D:\\K24CNT1-NET\\ExamOnline_G4_K24CNT1\\ExamOnlineDB\\Areas\\Teacher\\Views\\Questions\\Create.cshtml",
+              "RelativeToolTip": "Areas\\Teacher\\Views\\Questions\\Create.cshtml",
+              "ViewState": "AgIAADwAAAAAAAAAAAAAAAsAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-11-26T02:16:39.097Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\K24CNT1-NET\\ExamOnline_G4_K24CNT1\\ExamOnlineDB\\Areas\\Teacher\\Views\\Preview\\Index.cshtml",
+              "RelativeDocumentMoniker": "Areas\\Teacher\\Views\\Preview\\Index.cshtml",
+              "ToolTip": "D:\\K24CNT1-NET\\ExamOnline_G4_K24CNT1\\ExamOnlineDB\\Areas\\Teacher\\Views\\Preview\\Index.cshtml",
+              "RelativeToolTip": "Areas\\Teacher\\Views\\Preview\\Index.cshtml",
+              "ViewState": "AgIAABsAAAAAAAAAAAAAACsAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-02T17:04:17.207Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\K24CNT1-NET\\ExamOnline_G4_K24CNT1\\ExamOnlineDB\\Areas\\Teacher\\Views\\Matrix\\Index.cshtml",
+              "RelativeDocumentMoniker": "Areas\\Teacher\\Views\\Matrix\\Index.cshtml",
+              "ToolTip": "D:\\K24CNT1-NET\\ExamOnline_G4_K24CNT1\\ExamOnlineDB\\Areas\\Teacher\\Views\\Matrix\\Index.cshtml",
+              "RelativeToolTip": "Areas\\Teacher\\Views\\Matrix\\Index.cshtml",
+              "ViewState": "AgIAAHUAAAAAAAAAAAAAABIAAAADAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-02T15:03:38.768Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\K24CNT1-NET\\ExamOnline_G4_K24CNT1\\ExamOnlineDB\\Areas\\Teacher\\Views\\Exams\\Index.cshtml",
+              "RelativeDocumentMoniker": "Areas\\Teacher\\Views\\Exams\\Index.cshtml",
+              "ToolTip": "D:\\K24CNT1-NET\\ExamOnline_G4_K24CNT1\\ExamOnlineDB\\Areas\\Teacher\\Views\\Exams\\Index.cshtml",
+              "RelativeToolTip": "Areas\\Teacher\\Views\\Exams\\Index.cshtml",
+              "ViewState": "AgIAAE4AAAAAAAAAAAAAAD8AAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-11-25T14:54:22.637Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "Details.cshtml",
+              "DocumentMoniker": "D:\\K24CNT1-NET\\ExamOnline_G4_K24CNT1\\ExamOnlineDB\\Areas\\Teacher\\Views\\Exams\\Details.cshtml",
+              "RelativeDocumentMoniker": "Areas\\Teacher\\Views\\Exams\\Details.cshtml",
+              "ToolTip": "D:\\K24CNT1-NET\\ExamOnline_G4_K24CNT1\\ExamOnlineDB\\Areas\\Teacher\\Views\\Exams\\Details.cshtml",
+              "RelativeToolTip": "Areas\\Teacher\\Views\\Exams\\Details.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-11-25T14:55:06.376Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "D:\\K24CNT1-NET\\ExamOnline_G4_K24CNT1\\ExamOnlineDB\\Areas\\Teacher\\Views\\Exams\\Create.cshtml",
+              "RelativeDocumentMoniker": "Areas\\Teacher\\Views\\Exams\\Create.cshtml",
+              "ToolTip": "D:\\K24CNT1-NET\\ExamOnline_G4_K24CNT1\\ExamOnlineDB\\Areas\\Teacher\\Views\\Exams\\Create.cshtml",
+              "RelativeToolTip": "Areas\\Teacher\\Views\\Exams\\Create.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAD0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-11-25T14:54:46.174Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "Assign.cshtml",
+              "DocumentMoniker": "D:\\K24CNT1-NET\\ExamOnline_G4_K24CNT1\\ExamOnlineDB\\Areas\\Teacher\\Views\\Exams\\Assign.cshtml",
+              "RelativeDocumentMoniker": "Areas\\Teacher\\Views\\Exams\\Assign.cshtml",
+              "ToolTip": "D:\\K24CNT1-NET\\ExamOnline_G4_K24CNT1\\ExamOnlineDB\\Areas\\Teacher\\Views\\Exams\\Assign.cshtml",
+              "RelativeToolTip": "Areas\\Teacher\\Views\\Exams\\Assign.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-11-25T14:55:23.148Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "TopicsController.cs",
+              "DocumentMoniker": "D:\\K24CNT1-NET\\ExamOnline_G4_K24CNT1\\ExamOnlineDB\\Areas\\Teacher\\Controllers\\TopicsController.cs",
+              "RelativeDocumentMoniker": "Areas\\Teacher\\Controllers\\TopicsController.cs",
+              "ToolTip": "D:\\K24CNT1-NET\\ExamOnline_G4_K24CNT1\\ExamOnlineDB\\Areas\\Teacher\\Controllers\\TopicsController.cs",
+              "RelativeToolTip": "Areas\\Teacher\\Controllers\\TopicsController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACwAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-26T03:10:57.14Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "QuestionsController.cs",
+              "DocumentMoniker": "D:\\K24CNT1-NET\\ExamOnline_G4_K24CNT1\\ExamOnlineDB\\Areas\\Teacher\\Controllers\\QuestionsController.cs",
+              "RelativeDocumentMoniker": "Areas\\Teacher\\Controllers\\QuestionsController.cs",
+              "ToolTip": "D:\\K24CNT1-NET\\ExamOnline_G4_K24CNT1\\ExamOnlineDB\\Areas\\Teacher\\Controllers\\QuestionsController.cs",
+              "RelativeToolTip": "Areas\\Teacher\\Controllers\\QuestionsController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAADAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-25T15:26:43.309Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "PreviewController.cs",
+              "DocumentMoniker": "D:\\K24CNT1-NET\\ExamOnline_G4_K24CNT1\\ExamOnlineDB\\Areas\\Teacher\\Controllers\\PreviewController.cs",
+              "RelativeDocumentMoniker": "Areas\\Teacher\\Controllers\\PreviewController.cs",
+              "ToolTip": "D:\\K24CNT1-NET\\ExamOnline_G4_K24CNT1\\ExamOnlineDB\\Areas\\Teacher\\Controllers\\PreviewController.cs",
+              "RelativeToolTip": "Areas\\Teacher\\Controllers\\PreviewController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-02T17:05:42.724Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "MatrixController.cs",
+              "DocumentMoniker": "D:\\K24CNT1-NET\\ExamOnline_G4_K24CNT1\\ExamOnlineDB\\Areas\\Teacher\\Controllers\\MatrixController.cs",
+              "RelativeDocumentMoniker": "Areas\\Teacher\\Controllers\\MatrixController.cs",
+              "ToolTip": "D:\\K24CNT1-NET\\ExamOnline_G4_K24CNT1\\ExamOnlineDB\\Areas\\Teacher\\Controllers\\MatrixController.cs",
+              "RelativeToolTip": "Areas\\Teacher\\Controllers\\MatrixController.cs",
+              "ViewState": "AgIAAEsAAAAAAAAAAAAowE0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-02T15:02:07.742Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "ExamsController.cs",
+              "DocumentMoniker": "D:\\K24CNT1-NET\\ExamOnline_G4_K24CNT1\\ExamOnlineDB\\Areas\\Teacher\\Controllers\\ExamsController.cs",
+              "RelativeDocumentMoniker": "Areas\\Teacher\\Controllers\\ExamsController.cs",
+              "ToolTip": "D:\\K24CNT1-NET\\ExamOnline_G4_K24CNT1\\ExamOnlineDB\\Areas\\Teacher\\Controllers\\ExamsController.cs",
+              "RelativeToolTip": "Areas\\Teacher\\Controllers\\ExamsController.cs",
+              "ViewState": "AgIAALgAAAAAAAAAAAAcwBIAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-25T14:53:29.494Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "Result.cshtml",
+              "DocumentMoniker": "D:\\K24CNT1-NET\\ExamOnline_G4_K24CNT1\\ExamOnlineDB\\Areas\\Student\\Views\\TakeExam\\Result.cshtml",
+              "RelativeDocumentMoniker": "Areas\\Student\\Views\\TakeExam\\Result.cshtml",
+              "ToolTip": "D:\\K24CNT1-NET\\ExamOnline_G4_K24CNT1\\ExamOnlineDB\\Areas\\Student\\Views\\TakeExam\\Result.cshtml",
+              "RelativeToolTip": "Areas\\Student\\Views\\TakeExam\\Result.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADAAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-11-25T15:23:24.181Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "Review.cshtml",
+              "DocumentMoniker": "D:\\K24CNT1-NET\\ExamOnline_G4_K24CNT1\\ExamOnlineDB\\Areas\\Student\\Views\\TakeExam\\Review.cshtml",
+              "RelativeDocumentMoniker": "Areas\\Student\\Views\\TakeExam\\Review.cshtml",
+              "ToolTip": "D:\\K24CNT1-NET\\ExamOnline_G4_K24CNT1\\ExamOnlineDB\\Areas\\Student\\Views\\TakeExam\\Review.cshtml",
+              "RelativeToolTip": "Areas\\Student\\Views\\TakeExam\\Review.cshtml",
+              "ViewState": "AgIAABUAAAAAAAAAAAAAABgAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-11-25T15:33:08.043Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\K24CNT1-NET\\ExamOnline_G4_K24CNT1\\ExamOnlineDB\\Areas\\Student\\Views\\TakeExam\\Index.cshtml",
+              "RelativeDocumentMoniker": "Areas\\Student\\Views\\TakeExam\\Index.cshtml",
+              "ToolTip": "D:\\K24CNT1-NET\\ExamOnline_G4_K24CNT1\\ExamOnlineDB\\Areas\\Student\\Views\\TakeExam\\Index.cshtml",
+              "RelativeToolTip": "Areas\\Student\\Views\\TakeExam\\Index.cshtml",
+              "ViewState": "AgIAACQAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-11-25T15:24:01.35Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\K24CNT1-NET\\ExamOnline_G4_K24CNT1\\ExamOnlineDB\\Areas\\Student\\Views\\History\\Index.cshtml",
+              "RelativeDocumentMoniker": "Areas\\Student\\Views\\History\\Index.cshtml",
+              "ToolTip": "D:\\K24CNT1-NET\\ExamOnline_G4_K24CNT1\\ExamOnlineDB\\Areas\\Student\\Views\\History\\Index.cshtml",
+              "RelativeToolTip": "Areas\\Student\\Views\\History\\Index.cshtml",
+              "ViewState": "AgIAAC0AAAAAAAAAAAAAACoAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-11-25T14:56:37.497Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\K24CNT1-NET\\ExamOnline_G4_K24CNT1\\ExamOnlineDB\\Areas\\Student\\Views\\Exams\\Index.cshtml",
+              "RelativeDocumentMoniker": "Areas\\Student\\Views\\Exams\\Index.cshtml",
+              "ToolTip": "D:\\K24CNT1-NET\\ExamOnline_G4_K24CNT1\\ExamOnlineDB\\Areas\\Student\\Views\\Exams\\Index.cshtml",
+              "RelativeToolTip": "Areas\\Student\\Views\\Exams\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEQAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-11-25T15:26:19.487Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 41,
+              "Title": "TakeExamController.cs",
+              "DocumentMoniker": "D:\\K24CNT1-NET\\ExamOnline_G4_K24CNT1\\ExamOnlineDB\\Areas\\Student\\Controllers\\TakeExamController.cs",
+              "RelativeDocumentMoniker": "Areas\\Student\\Controllers\\TakeExamController.cs",
+              "ToolTip": "D:\\K24CNT1-NET\\ExamOnline_G4_K24CNT1\\ExamOnlineDB\\Areas\\Student\\Controllers\\TakeExamController.cs",
+              "RelativeToolTip": "Areas\\Student\\Controllers\\TakeExamController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAHcAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-25T15:01:50.964Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 42,
+              "Title": "HistoryController.cs",
+              "DocumentMoniker": "D:\\K24CNT1-NET\\ExamOnline_G4_K24CNT1\\ExamOnlineDB\\Areas\\Student\\Controllers\\HistoryController.cs",
+              "RelativeDocumentMoniker": "Areas\\Student\\Controllers\\HistoryController.cs",
+              "ToolTip": "D:\\K24CNT1-NET\\ExamOnline_G4_K24CNT1\\ExamOnlineDB\\Areas\\Student\\Controllers\\HistoryController.cs",
+              "RelativeToolTip": "Areas\\Student\\Controllers\\HistoryController.cs",
+              "ViewState": "AgIAABcAAAAAAAAAAAAgwBwAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-25T14:55:50.63Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 43,
+              "Title": "ExamsController.cs",
+              "DocumentMoniker": "D:\\K24CNT1-NET\\ExamOnline_G4_K24CNT1\\ExamOnlineDB\\Areas\\Student\\Controllers\\ExamsController.cs",
+              "RelativeDocumentMoniker": "Areas\\Student\\Controllers\\ExamsController.cs",
+              "ToolTip": "D:\\K24CNT1-NET\\ExamOnline_G4_K24CNT1\\ExamOnlineDB\\Areas\\Student\\Controllers\\ExamsController.cs",
+              "RelativeToolTip": "Areas\\Student\\Controllers\\ExamsController.cs",
+              "ViewState": "AgIAABoAAAAAAAAAAAAgwBMAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-25T15:01:50.875Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 44,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\K24CNT1-NET\\ExamOnline_G4_K24CNT1\\ExamOnlineDB\\Areas\\Admin\\Views\\Users\\Index.cshtml",
+              "RelativeDocumentMoniker": "Areas\\Admin\\Views\\Users\\Index.cshtml",
+              "ToolTip": "D:\\K24CNT1-NET\\ExamOnline_G4_K24CNT1\\ExamOnlineDB\\Areas\\Admin\\Views\\Users\\Index.cshtml",
+              "RelativeToolTip": "Areas\\Admin\\Views\\Users\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-11-18T16:07:55.679Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 45,
+              "Title": "Topics.cshtml",
+              "DocumentMoniker": "D:\\K24CNT1-NET\\ExamOnline_G4_K24CNT1\\ExamOnlineDB\\Areas\\Admin\\Views\\Subjects\\Topics.cshtml",
+              "RelativeDocumentMoniker": "Areas\\Admin\\Views\\Subjects\\Topics.cshtml",
+              "ToolTip": "D:\\K24CNT1-NET\\ExamOnline_G4_K24CNT1\\ExamOnlineDB\\Areas\\Admin\\Views\\Subjects\\Topics.cshtml",
+              "RelativeToolTip": "Areas\\Admin\\Views\\Subjects\\Topics.cshtml",
+              "ViewState": "AgIAADkAAAAAAAAAAAAAAEsAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-11-26T01:46:46.162Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 46,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\K24CNT1-NET\\ExamOnline_G4_K24CNT1\\ExamOnlineDB\\Areas\\Admin\\Views\\Subjects\\Index.cshtml",
+              "RelativeDocumentMoniker": "Areas\\Admin\\Views\\Subjects\\Index.cshtml",
+              "ToolTip": "D:\\K24CNT1-NET\\ExamOnline_G4_K24CNT1\\ExamOnlineDB\\Areas\\Admin\\Views\\Subjects\\Index.cshtml",
+              "RelativeToolTip": "Areas\\Admin\\Views\\Subjects\\Index.cshtml",
+              "ViewState": "AgIAAC0AAAAAAAAAAAAAADwAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-11-26T01:45:46.93Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 47,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "D:\\K24CNT1-NET\\ExamOnline_G4_K24CNT1\\ExamOnlineDB\\Areas\\Admin\\Views\\Subjects\\Create.cshtml",
+              "RelativeDocumentMoniker": "Areas\\Admin\\Views\\Subjects\\Create.cshtml",
+              "ToolTip": "D:\\K24CNT1-NET\\ExamOnline_G4_K24CNT1\\ExamOnlineDB\\Areas\\Admin\\Views\\Subjects\\Create.cshtml",
+              "RelativeToolTip": "Areas\\Admin\\Views\\Subjects\\Create.cshtml",
+              "ViewState": "AgIAABIAAAAAAAAAAAAAAB0AAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-11-26T01:46:08.57Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 48,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "D:\\K24CNT1-NET\\ExamOnline_G4_K24CNT1\\ExamOnlineDB\\Areas\\Admin\\Views\\Subjects\\Edit.cshtml",
+              "RelativeDocumentMoniker": "Areas\\Admin\\Views\\Subjects\\Edit.cshtml",
+              "ToolTip": "D:\\K24CNT1-NET\\ExamOnline_G4_K24CNT1\\ExamOnlineDB\\Areas\\Admin\\Views\\Subjects\\Edit.cshtml",
+              "RelativeToolTip": "Areas\\Admin\\Views\\Subjects\\Edit.cshtml",
+              "ViewState": "AgIAABAAAAAAAAAAAIAwwB4AAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-11-26T01:46:27.902Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 49,
+              "Title": "UsersController.cs",
+              "DocumentMoniker": "D:\\K24CNT1-NET\\ExamOnline_G4_K24CNT1\\ExamOnlineDB\\Areas\\Admin\\Controllers\\UsersController.cs",
+              "RelativeDocumentMoniker": "Areas\\Admin\\Controllers\\UsersController.cs",
+              "ToolTip": "D:\\K24CNT1-NET\\ExamOnline_G4_K24CNT1\\ExamOnlineDB\\Areas\\Admin\\Controllers\\UsersController.cs",
+              "RelativeToolTip": "Areas\\Admin\\Controllers\\UsersController.cs",
+              "ViewState": "AgIAACcAAAAAAAAAAAAowDUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-18T16:07:49.629Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 50,
+              "Title": "SubjectsController.cs",
+              "DocumentMoniker": "D:\\K24CNT1-NET\\ExamOnline_G4_K24CNT1\\ExamOnlineDB\\Areas\\Admin\\Controllers\\SubjectsController.cs",
+              "RelativeDocumentMoniker": "Areas\\Admin\\Controllers\\SubjectsController.cs",
+              "ToolTip": "D:\\K24CNT1-NET\\ExamOnline_G4_K24CNT1\\ExamOnlineDB\\Areas\\Admin\\Controllers\\SubjectsController.cs",
+              "RelativeToolTip": "Areas\\Admin\\Controllers\\SubjectsController.cs",
+              "ViewState": "AgIAALEAAAAAAAAAAAAiwIoAAAACAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-26T01:45:06.46Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 52,
+              "Title": "site.css",
+              "DocumentMoniker": "D:\\K24CNT1-NET\\ExamOnline_G4_K24CNT1\\ExamOnlineDB\\wwwroot\\css\\site.css",
+              "RelativeDocumentMoniker": "wwwroot\\css\\site.css",
+              "ToolTip": "D:\\K24CNT1-NET\\ExamOnline_G4_K24CNT1\\ExamOnlineDB\\wwwroot\\css\\site.css",
+              "RelativeToolTip": "wwwroot\\css\\site.css",
+              "ViewState": "AgIAAMgAAAAAAAAAAAAAACwAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2026-12-10T02:24:31.48Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 51,
+              "Title": "exam-create.js",
+              "DocumentMoniker": "D:\\K24CNT1-NET\\ExamOnline_G4_K24CNT1\\ExamOnlineDB\\wwwroot\\js\\exam-create.js",
+              "RelativeDocumentMoniker": "wwwroot\\js\\exam-create.js",
+              "ToolTip": "D:\\K24CNT1-NET\\ExamOnline_G4_K24CNT1\\ExamOnlineDB\\wwwroot\\js\\exam-create.js",
+              "RelativeToolTip": "wwwroot\\js\\exam-create.js",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACYAAAADAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2026-12-09T09:10:02.164Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 53,
+              "Title": "ExamOnlineDB",
+              "DocumentMoniker": "D:\\K24CNT1-NET\\ExamOnline_G4_K24CNT1\\ExamOnlineDB\\ExamOnlineDB.csproj",
+              "RelativeDocumentMoniker": "ExamOnlineDB.csproj",
+              "ToolTip": "D:\\K24CNT1-NET\\ExamOnline_G4_K24CNT1\\ExamOnlineDB\\ExamOnlineDB.csproj",
+              "RelativeToolTip": "ExamOnlineDB.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-12-16T13:01:39.545Z",
+              "OwnerCaption": "ExamOnlineDB"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 55,
               "Title": "question-management.js",
               "DocumentMoniker": "D:\\K24CNT1-NET\\ExamOnline_G4_K24CNT1\\ExamOnlineDB\\wwwroot\\js\\question-management.js",
               "RelativeDocumentMoniker": "wwwroot\\js\\question-management.js",
@@ -481,7 +1066,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 17,
+              "DocumentIndex": 56,
               "Title": "matrix.js",
               "DocumentMoniker": "D:\\K24CNT1-NET\\ExamOnline_G4_K24CNT1\\ExamOnlineDB\\wwwroot\\js\\matrix.js",
               "RelativeDocumentMoniker": "wwwroot\\js\\matrix.js",
@@ -494,46 +1079,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 13,
-              "Title": "Create.cshtml",
-              "DocumentMoniker": "D:\\K24CNT1-NET\\ExamOnline_G4_K24CNT1\\ExamOnlineDB\\Areas\\Teacher\\Views\\Exams\\Create.cshtml",
-              "RelativeDocumentMoniker": "Areas\\Teacher\\Views\\Exams\\Create.cshtml",
-              "ToolTip": "D:\\K24CNT1-NET\\ExamOnline_G4_K24CNT1\\ExamOnlineDB\\Areas\\Teacher\\Views\\Exams\\Create.cshtml",
-              "RelativeToolTip": "Areas\\Teacher\\Views\\Exams\\Create.cshtml",
-              "ViewState": "AgIAADYAAAAAAAAAAADwvz0AAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-11-25T14:54:46.174Z",
-              "OwnerCaption": "%2"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 19,
-              "Title": "ExamsController.cs",
-              "DocumentMoniker": "D:\\K24CNT1-NET\\ExamOnline_G4_K24CNT1\\ExamOnlineDB\\Areas\\Teacher\\Controllers\\ExamsController.cs",
-              "RelativeDocumentMoniker": "Areas\\Teacher\\Controllers\\ExamsController.cs",
-              "ToolTip": "D:\\K24CNT1-NET\\ExamOnline_G4_K24CNT1\\ExamOnlineDB\\Areas\\Teacher\\Controllers\\ExamsController.cs",
-              "RelativeToolTip": "Areas\\Teacher\\Controllers\\ExamsController.cs",
-              "ViewState": "AgIAANQAAAAAAAAAAAAxwOkAAAABAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-25T14:53:29.494Z",
-              "OwnerCaption": "%2"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 20,
-              "Title": "PreviewController.cs",
-              "DocumentMoniker": "D:\\K24CNT1-NET\\ExamOnline_G4_K24CNT1\\ExamOnlineDB\\Areas\\Teacher\\Controllers\\PreviewController.cs",
-              "RelativeDocumentMoniker": "Areas\\Teacher\\Controllers\\PreviewController.cs",
-              "ToolTip": "D:\\K24CNT1-NET\\ExamOnline_G4_K24CNT1\\ExamOnlineDB\\Areas\\Teacher\\Controllers\\PreviewController.cs",
-              "RelativeToolTip": "Areas\\Teacher\\Controllers\\PreviewController.cs",
-              "ViewState": "AgIAADIAAAAAAAAAAADwv0MAAAABAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-02T17:05:42.724Z",
-              "OwnerCaption": "%2"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 18,
+              "DocumentIndex": 57,
               "Title": "exam-timer.js",
               "DocumentMoniker": "D:\\K24CNT1-NET\\ExamOnline_G4_K24CNT1\\ExamOnlineDB\\wwwroot\\js\\exam-timer.js",
               "RelativeDocumentMoniker": "wwwroot\\js\\exam-timer.js",
@@ -546,20 +1092,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 14,
-              "Title": "exam-create.js",
-              "DocumentMoniker": "D:\\K24CNT1-NET\\ExamOnline_G4_K24CNT1\\ExamOnlineDB\\wwwroot\\js\\exam-create.js",
-              "RelativeDocumentMoniker": "wwwroot\\js\\exam-create.js",
-              "ToolTip": "D:\\K24CNT1-NET\\ExamOnline_G4_K24CNT1\\ExamOnlineDB\\wwwroot\\js\\exam-create.js",
-              "RelativeToolTip": "wwwroot\\js\\exam-create.js",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAACYAAAADAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
-              "WhenOpened": "2026-12-09T09:10:02.164Z",
-              "OwnerCaption": "%2"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 15,
+              "DocumentIndex": 54,
               "Title": "take-exam.js",
               "DocumentMoniker": "D:\\K24CNT1-NET\\ExamOnline_G4_K24CNT1\\ExamOnlineDB\\wwwroot\\js\\take-exam.js",
               "RelativeDocumentMoniker": "wwwroot\\js\\take-exam.js",
@@ -572,111 +1105,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 21,
-              "Title": "Index.cshtml",
-              "DocumentMoniker": "D:\\K24CNT1-NET\\ExamOnline_G4_K24CNT1\\ExamOnlineDB\\Areas\\Teacher\\Views\\Exams\\Index.cshtml",
-              "RelativeDocumentMoniker": "Areas\\Teacher\\Views\\Exams\\Index.cshtml",
-              "ToolTip": "D:\\K24CNT1-NET\\ExamOnline_G4_K24CNT1\\ExamOnlineDB\\Areas\\Teacher\\Views\\Exams\\Index.cshtml",
-              "RelativeToolTip": "Areas\\Teacher\\Views\\Exams\\Index.cshtml",
-              "ViewState": "AgIAAEYAAAAAAAAAAAAAwFsAAAAGAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-11-25T14:54:22.637Z",
-              "OwnerCaption": "%2"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 22,
-              "Title": "Index.cshtml",
-              "DocumentMoniker": "D:\\K24CNT1-NET\\ExamOnline_G4_K24CNT1\\ExamOnlineDB\\Areas\\Student\\Views\\History\\Index.cshtml",
-              "RelativeDocumentMoniker": "Areas\\Student\\Views\\History\\Index.cshtml",
-              "ToolTip": "D:\\K24CNT1-NET\\ExamOnline_G4_K24CNT1\\ExamOnlineDB\\Areas\\Student\\Views\\History\\Index.cshtml",
-              "RelativeToolTip": "Areas\\Student\\Views\\History\\Index.cshtml",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAC4AAAAuAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-11-25T14:56:37.497Z",
-              "OwnerCaption": "%2"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 24,
-              "Title": "Index.cshtml",
-              "DocumentMoniker": "D:\\K24CNT1-NET\\ExamOnline_G4_K24CNT1\\ExamOnlineDB\\Areas\\Teacher\\Views\\Matrix\\Index.cshtml",
-              "RelativeDocumentMoniker": "Areas\\Teacher\\Views\\Matrix\\Index.cshtml",
-              "ToolTip": "D:\\K24CNT1-NET\\ExamOnline_G4_K24CNT1\\ExamOnlineDB\\Areas\\Teacher\\Views\\Matrix\\Index.cshtml",
-              "RelativeToolTip": "Areas\\Teacher\\Views\\Matrix\\Index.cshtml",
-              "ViewState": "AgIAAGAAAAAAAAAAAAAAwHUAAAABAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-12-02T15:03:38.768Z",
-              "OwnerCaption": "%2"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 23,
-              "Title": "Index.cshtml",
-              "DocumentMoniker": "D:\\K24CNT1-NET\\ExamOnline_G4_K24CNT1\\ExamOnlineDB\\Areas\\Teacher\\Views\\Preview\\Index.cshtml",
-              "RelativeDocumentMoniker": "Areas\\Teacher\\Views\\Preview\\Index.cshtml",
-              "ToolTip": "D:\\K24CNT1-NET\\ExamOnline_G4_K24CNT1\\ExamOnlineDB\\Areas\\Teacher\\Views\\Preview\\Index.cshtml",
-              "RelativeToolTip": "Areas\\Teacher\\Views\\Preview\\Index.cshtml",
-              "ViewState": "AgIAABoAAAAAAAAAAADwvysAAAAGAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-12-02T17:04:17.207Z",
-              "OwnerCaption": "%2"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 25,
-              "Title": "Index.cshtml",
-              "DocumentMoniker": "D:\\K24CNT1-NET\\ExamOnline_G4_K24CNT1\\ExamOnlineDB\\Areas\\Teacher\\Views\\Questions\\Index.cshtml",
-              "RelativeDocumentMoniker": "Areas\\Teacher\\Views\\Questions\\Index.cshtml",
-              "ToolTip": "D:\\K24CNT1-NET\\ExamOnline_G4_K24CNT1\\ExamOnlineDB\\Areas\\Teacher\\Views\\Questions\\Index.cshtml",
-              "RelativeToolTip": "Areas\\Teacher\\Views\\Questions\\Index.cshtml",
-              "ViewState": "AgIAAGQAAAAAAAAAAAAAwHkAAAAGAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-11-26T01:50:33.812Z",
-              "OwnerCaption": "%2"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 26,
-              "Title": "SubjectsController.cs",
-              "DocumentMoniker": "D:\\K24CNT1-NET\\ExamOnline_G4_K24CNT1\\ExamOnlineDB\\Areas\\Admin\\Controllers\\SubjectsController.cs",
-              "RelativeDocumentMoniker": "Areas\\Admin\\Controllers\\SubjectsController.cs",
-              "ToolTip": "D:\\K24CNT1-NET\\ExamOnline_G4_K24CNT1\\ExamOnlineDB\\Areas\\Admin\\Controllers\\SubjectsController.cs",
-              "RelativeToolTip": "Areas\\Admin\\Controllers\\SubjectsController.cs",
-              "ViewState": "AgIAAAoAAAAAAAAAAAAwwBUAAAAYAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-26T01:45:06.46Z",
-              "OwnerCaption": "%2"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 27,
-              "Title": "Import.cshtml",
-              "DocumentMoniker": "D:\\K24CNT1-NET\\ExamOnline_G4_K24CNT1\\ExamOnlineDB\\Areas\\Teacher\\Views\\Questions\\Import.cshtml",
-              "RelativeDocumentMoniker": "Areas\\Teacher\\Views\\Questions\\Import.cshtml",
-              "ToolTip": "D:\\K24CNT1-NET\\ExamOnline_G4_K24CNT1\\ExamOnlineDB\\Areas\\Teacher\\Views\\Questions\\Import.cshtml",
-              "RelativeToolTip": "Areas\\Teacher\\Views\\Questions\\Import.cshtml",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEsAAAABAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-11-26T02:23:45.174Z",
-              "OwnerCaption": "%2"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 28,
-              "Title": "Create.cshtml",
-              "DocumentMoniker": "D:\\K24CNT1-NET\\ExamOnline_G4_K24CNT1\\ExamOnlineDB\\Areas\\Teacher\\Views\\Questions\\Create.cshtml",
-              "RelativeDocumentMoniker": "Areas\\Teacher\\Views\\Questions\\Create.cshtml",
-              "ToolTip": "D:\\K24CNT1-NET\\ExamOnline_G4_K24CNT1\\ExamOnlineDB\\Areas\\Teacher\\Views\\Questions\\Create.cshtml",
-              "RelativeToolTip": "Areas\\Teacher\\Views\\Questions\\Create.cshtml",
-              "ViewState": "AgIAADMAAAAAAAAAAADwv0AAAAABAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-11-26T02:16:39.097Z",
-              "OwnerCaption": "%2"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 30,
+              "DocumentIndex": 58,
               "Title": "_Layout.cshtml",
               "DocumentMoniker": "D:\\K24CNT1-NET\\ExamOnline_G4_K24CNT1\\ExamOnlineDB\\Views\\Shared\\_Layout.cshtml",
               "RelativeDocumentMoniker": "Views\\Shared\\_Layout.cshtml",
@@ -689,33 +1118,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 33,
-              "Title": "Subject.cs",
-              "DocumentMoniker": "D:\\K24CNT1-NET\\ExamOnline_G4_K24CNT1\\ExamOnlineDB\\Models\\Subject.cs",
-              "RelativeDocumentMoniker": "Models\\Subject.cs",
-              "ToolTip": "D:\\K24CNT1-NET\\ExamOnline_G4_K24CNT1\\ExamOnlineDB\\Models\\Subject.cs",
-              "RelativeToolTip": "Models\\Subject.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAeAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-15T16:21:46.825Z",
-              "OwnerCaption": "%2"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 34,
-              "Title": "TopicsController.cs",
-              "DocumentMoniker": "D:\\K24CNT1-NET\\ExamOnline_G4_K24CNT1\\ExamOnlineDB\\Areas\\Teacher\\Controllers\\TopicsController.cs",
-              "RelativeDocumentMoniker": "Areas\\Teacher\\Controllers\\TopicsController.cs",
-              "ToolTip": "D:\\K24CNT1-NET\\ExamOnline_G4_K24CNT1\\ExamOnlineDB\\Areas\\Teacher\\Controllers\\TopicsController.cs",
-              "RelativeToolTip": "Areas\\Teacher\\Controllers\\TopicsController.cs",
-              "ViewState": "AgIAABYAAAAAAAAAAAAcwDgAAAABAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-26T03:10:57.14Z",
-              "OwnerCaption": "%2"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 32,
+              "DocumentIndex": 59,
               "Title": "MatrixViewModels.cs",
               "DocumentMoniker": "D:\\K24CNT1-NET\\ExamOnline_G4_K24CNT1\\ExamOnlineDB\\Models\\ViewModels\\MatrixViewModels.cs",
               "RelativeDocumentMoniker": "Models\\ViewModels\\MatrixViewModels.cs",
@@ -728,72 +1131,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 29,
-              "Title": "ReportsApiController.cs",
-              "DocumentMoniker": "D:\\K24CNT1-NET\\ExamOnline_G4_K24CNT1\\ExamOnlineDB\\Controllers\\Api\\ReportsApiController.cs",
-              "RelativeDocumentMoniker": "Controllers\\Api\\ReportsApiController.cs",
-              "ToolTip": "D:\\K24CNT1-NET\\ExamOnline_G4_K24CNT1\\ExamOnlineDB\\Controllers\\Api\\ReportsApiController.cs",
-              "RelativeToolTip": "Controllers\\Api\\ReportsApiController.cs",
-              "ViewState": "AgIAABoAAAAAAAAAAAAgwCoAAAAaAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-02T15:05:37.283Z",
-              "OwnerCaption": "%2"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 31,
-              "Title": "MatrixController.cs",
-              "DocumentMoniker": "D:\\K24CNT1-NET\\ExamOnline_G4_K24CNT1\\ExamOnlineDB\\Areas\\Teacher\\Controllers\\MatrixController.cs",
-              "RelativeDocumentMoniker": "Areas\\Teacher\\Controllers\\MatrixController.cs",
-              "ToolTip": "D:\\K24CNT1-NET\\ExamOnline_G4_K24CNT1\\ExamOnlineDB\\Areas\\Teacher\\Controllers\\MatrixController.cs",
-              "RelativeToolTip": "Areas\\Teacher\\Controllers\\MatrixController.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAF8AAAABAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-02T15:02:07.742Z",
-              "OwnerCaption": "%2"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 37,
-              "Title": "Create.cshtml",
-              "DocumentMoniker": "D:\\K24CNT1-NET\\ExamOnline_G4_K24CNT1\\ExamOnlineDB\\Areas\\Admin\\Views\\Subjects\\Create.cshtml",
-              "RelativeDocumentMoniker": "Areas\\Admin\\Views\\Subjects\\Create.cshtml",
-              "ToolTip": "D:\\K24CNT1-NET\\ExamOnline_G4_K24CNT1\\ExamOnlineDB\\Areas\\Admin\\Views\\Subjects\\Create.cshtml",
-              "RelativeToolTip": "Areas\\Admin\\Views\\Subjects\\Create.cshtml",
-              "ViewState": "AgIAAAgAAAAAAAAAAAAwwC4AAAAGAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-11-26T01:46:08.57Z",
-              "OwnerCaption": "%2"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 36,
-              "Title": "Edit.cshtml",
-              "DocumentMoniker": "D:\\K24CNT1-NET\\ExamOnline_G4_K24CNT1\\ExamOnlineDB\\Areas\\Admin\\Views\\Subjects\\Edit.cshtml",
-              "RelativeDocumentMoniker": "Areas\\Admin\\Views\\Subjects\\Edit.cshtml",
-              "ToolTip": "D:\\K24CNT1-NET\\ExamOnline_G4_K24CNT1\\ExamOnlineDB\\Areas\\Admin\\Views\\Subjects\\Edit.cshtml",
-              "RelativeToolTip": "Areas\\Admin\\Views\\Subjects\\Edit.cshtml",
-              "ViewState": "AgIAABAAAAAAAAAAAIAwwCQAAAAmAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-11-26T01:46:27.902Z",
-              "OwnerCaption": "%2"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 38,
-              "Title": "ExamOnlineDBContext.cs",
-              "DocumentMoniker": "D:\\K24CNT1-NET\\ExamOnline_G4_K24CNT1\\ExamOnlineDB\\Data\\ExamOnlineDBContext.cs",
-              "RelativeDocumentMoniker": "Data\\ExamOnlineDBContext.cs",
-              "ToolTip": "D:\\K24CNT1-NET\\ExamOnline_G4_K24CNT1\\ExamOnlineDB\\Data\\ExamOnlineDBContext.cs",
-              "RelativeToolTip": "Data\\ExamOnlineDBContext.cs",
-              "ViewState": "AgIAAD0AAAAAAAAAAAAwwGMAAAABAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-19T02:05:26.152Z",
-              "OwnerCaption": "%2"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 35,
+              "DocumentIndex": 60,
               "Title": "SubjectViewModels.cs",
               "DocumentMoniker": "D:\\K24CNT1-NET\\ExamOnline_G4_K24CNT1\\ExamOnlineDB\\Models\\ViewModels\\SubjectViewModels.cs",
               "RelativeDocumentMoniker": "Models\\ViewModels\\SubjectViewModels.cs",
@@ -806,20 +1144,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 44,
-              "Title": "Topics.cshtml",
-              "DocumentMoniker": "D:\\K24CNT1-NET\\ExamOnline_G4_K24CNT1\\ExamOnlineDB\\Areas\\Admin\\Views\\Subjects\\Topics.cshtml",
-              "RelativeDocumentMoniker": "Areas\\Admin\\Views\\Subjects\\Topics.cshtml",
-              "ToolTip": "D:\\K24CNT1-NET\\ExamOnline_G4_K24CNT1\\ExamOnlineDB\\Areas\\Admin\\Views\\Subjects\\Topics.cshtml",
-              "RelativeToolTip": "Areas\\Admin\\Views\\Subjects\\Topics.cshtml",
-              "ViewState": "AgIAACUAAAAAAAAAAAAwwEsAAAAGAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-11-26T01:46:46.162Z",
-              "OwnerCaption": "%2"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 43,
+              "DocumentIndex": 62,
               "Title": "ProfileViewModels.cs",
               "DocumentMoniker": "D:\\K24CNT1-NET\\ExamOnline_G4_K24CNT1\\ExamOnlineDB\\Models\\ViewModels\\ProfileViewModels.cs",
               "RelativeDocumentMoniker": "Models\\ViewModels\\ProfileViewModels.cs",
@@ -832,7 +1157,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 39,
+              "DocumentIndex": 61,
               "Title": "ImportQuestionViewModel.cs",
               "DocumentMoniker": "D:\\K24CNT1-NET\\ExamOnline_G4_K24CNT1\\ExamOnlineDB\\Models\\ViewModels\\ImportQuestionViewModel.cs",
               "RelativeDocumentMoniker": "Models\\ViewModels\\ImportQuestionViewModel.cs",
@@ -845,124 +1170,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 40,
-              "Title": "Edit.cshtml",
-              "DocumentMoniker": "D:\\K24CNT1-NET\\ExamOnline_G4_K24CNT1\\ExamOnlineDB\\Areas\\Teacher\\Views\\Questions\\Edit.cshtml",
-              "RelativeDocumentMoniker": "Areas\\Teacher\\Views\\Questions\\Edit.cshtml",
-              "ToolTip": "D:\\K24CNT1-NET\\ExamOnline_G4_K24CNT1\\ExamOnlineDB\\Areas\\Teacher\\Views\\Questions\\Edit.cshtml",
-              "RelativeToolTip": "Areas\\Teacher\\Views\\Questions\\Edit.cshtml",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAtAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-11-26T02:16:52.173Z",
-              "OwnerCaption": "%2"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 42,
-              "Title": "ProfileController.cs",
-              "DocumentMoniker": "D:\\K24CNT1-NET\\ExamOnline_G4_K24CNT1\\ExamOnlineDB\\Controllers\\ProfileController.cs",
-              "RelativeDocumentMoniker": "Controllers\\ProfileController.cs",
-              "ToolTip": "D:\\K24CNT1-NET\\ExamOnline_G4_K24CNT1\\ExamOnlineDB\\Controllers\\ProfileController.cs",
-              "RelativeToolTip": "Controllers\\ProfileController.cs",
-              "ViewState": "AgIAAEkAAAAAAAAAAAAwwG8AAAABAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-26T01:47:40.215Z",
-              "OwnerCaption": "%2"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 41,
-              "Title": "Index.cshtml",
-              "DocumentMoniker": "D:\\K24CNT1-NET\\ExamOnline_G4_K24CNT1\\ExamOnlineDB\\Views\\Profile\\Index.cshtml",
-              "RelativeDocumentMoniker": "Views\\Profile\\Index.cshtml",
-              "ToolTip": "D:\\K24CNT1-NET\\ExamOnline_G4_K24CNT1\\ExamOnlineDB\\Views\\Profile\\Index.cshtml",
-              "RelativeToolTip": "Views\\Profile\\Index.cshtml",
-              "ViewState": "AgIAAB4AAAAAAAAAAAAwwEQAAAAGAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-11-26T01:48:32.787Z",
-              "OwnerCaption": "%2"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 45,
-              "Title": "Index.cshtml",
-              "DocumentMoniker": "D:\\K24CNT1-NET\\ExamOnline_G4_K24CNT1\\ExamOnlineDB\\Areas\\Admin\\Views\\Subjects\\Index.cshtml",
-              "RelativeDocumentMoniker": "Areas\\Admin\\Views\\Subjects\\Index.cshtml",
-              "ToolTip": "D:\\K24CNT1-NET\\ExamOnline_G4_K24CNT1\\ExamOnlineDB\\Areas\\Admin\\Views\\Subjects\\Index.cshtml",
-              "RelativeToolTip": "Areas\\Admin\\Views\\Subjects\\Index.cshtml",
-              "ViewState": "AgIAABYAAAAAAAAAAAAwwDwAAAAGAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-11-26T01:45:46.93Z",
-              "OwnerCaption": "%2"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 46,
-              "Title": "TakeExamController.cs",
-              "DocumentMoniker": "D:\\K24CNT1-NET\\ExamOnline_G4_K24CNT1\\ExamOnlineDB\\Areas\\Student\\Controllers\\TakeExamController.cs",
-              "RelativeDocumentMoniker": "Areas\\Student\\Controllers\\TakeExamController.cs",
-              "ToolTip": "D:\\K24CNT1-NET\\ExamOnline_G4_K24CNT1\\ExamOnlineDB\\Areas\\Student\\Controllers\\TakeExamController.cs",
-              "RelativeToolTip": "Areas\\Student\\Controllers\\TakeExamController.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAACoAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-25T15:01:50.964Z",
-              "OwnerCaption": "%2"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 47,
-              "Title": "IExamService.cs",
-              "DocumentMoniker": "D:\\K24CNT1-NET\\ExamOnline_G4_K24CNT1\\ExamOnlineDB\\Services\\IExamService.cs",
-              "RelativeDocumentMoniker": "Services\\IExamService.cs",
-              "ToolTip": "D:\\K24CNT1-NET\\ExamOnline_G4_K24CNT1\\ExamOnlineDB\\Services\\IExamService.cs",
-              "RelativeToolTip": "Services\\IExamService.cs",
-              "ViewState": "AgIAAAUAAAAAAAAAAAAWwBQAAAABAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-25T15:01:50.583Z",
-              "OwnerCaption": "%2"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 49,
-              "Title": "Details.cshtml",
-              "DocumentMoniker": "D:\\K24CNT1-NET\\ExamOnline_G4_K24CNT1\\ExamOnlineDB\\Areas\\Teacher\\Views\\Exams\\Details.cshtml",
-              "RelativeDocumentMoniker": "Areas\\Teacher\\Views\\Exams\\Details.cshtml",
-              "ToolTip": "D:\\K24CNT1-NET\\ExamOnline_G4_K24CNT1\\ExamOnlineDB\\Areas\\Teacher\\Views\\Exams\\Details.cshtml",
-              "RelativeToolTip": "Areas\\Teacher\\Views\\Exams\\Details.cshtml",
-              "ViewState": "AgIAADgAAAAAAAAAAAApwEcAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-11-25T14:55:06.376Z",
-              "OwnerCaption": "%2"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 48,
-              "Title": "HistoryController.cs",
-              "DocumentMoniker": "D:\\K24CNT1-NET\\ExamOnline_G4_K24CNT1\\ExamOnlineDB\\Areas\\Student\\Controllers\\HistoryController.cs",
-              "RelativeDocumentMoniker": "Areas\\Student\\Controllers\\HistoryController.cs",
-              "ToolTip": "D:\\K24CNT1-NET\\ExamOnline_G4_K24CNT1\\ExamOnlineDB\\Areas\\Student\\Controllers\\HistoryController.cs",
-              "RelativeToolTip": "Areas\\Student\\Controllers\\HistoryController.cs",
-              "ViewState": "AgIAAAsAAAAAAAAAAAA3wCYAAAABAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-25T14:55:50.63Z",
-              "OwnerCaption": "%2"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 50,
-              "Title": "Assign.cshtml",
-              "DocumentMoniker": "D:\\K24CNT1-NET\\ExamOnline_G4_K24CNT1\\ExamOnlineDB\\Areas\\Teacher\\Views\\Exams\\Assign.cshtml",
-              "RelativeDocumentMoniker": "Areas\\Teacher\\Views\\Exams\\Assign.cshtml",
-              "ToolTip": "D:\\K24CNT1-NET\\ExamOnline_G4_K24CNT1\\ExamOnlineDB\\Areas\\Teacher\\Views\\Exams\\Assign.cshtml",
-              "RelativeToolTip": "Areas\\Teacher\\Views\\Exams\\Assign.cshtml",
-              "ViewState": "AgIAACMAAAAAAAAAAAApwDYAAAABAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-11-25T14:55:23.148Z",
-              "OwnerCaption": "%2"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 51,
+              "DocumentIndex": 63,
               "Title": "ExamViewModels.cs",
               "DocumentMoniker": "D:\\K24CNT1-NET\\ExamOnline_G4_K24CNT1\\ExamOnlineDB\\Models\\ViewModels\\ExamViewModels.cs",
               "RelativeDocumentMoniker": "Models\\ViewModels\\ExamViewModels.cs",
@@ -975,72 +1183,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 53,
-              "Title": "appsettings.json",
-              "DocumentMoniker": "D:\\K24CNT1-NET\\ExamOnline_G4_K24CNT1\\ExamOnlineDB\\appsettings.json",
-              "RelativeDocumentMoniker": "appsettings.json",
-              "ToolTip": "D:\\K24CNT1-NET\\ExamOnline_G4_K24CNT1\\ExamOnlineDB\\appsettings.json",
-              "RelativeToolTip": "appsettings.json",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAABSAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
-              "WhenOpened": "2026-11-18T16:16:40.769Z",
-              "OwnerCaption": "%2"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 52,
-              "Title": "Index.cshtml",
-              "DocumentMoniker": "D:\\K24CNT1-NET\\ExamOnline_G4_K24CNT1\\ExamOnlineDB\\Areas\\Admin\\Views\\Users\\Index.cshtml",
-              "RelativeDocumentMoniker": "Areas\\Admin\\Views\\Users\\Index.cshtml",
-              "ToolTip": "D:\\K24CNT1-NET\\ExamOnline_G4_K24CNT1\\ExamOnlineDB\\Areas\\Admin\\Views\\Users\\Index.cshtml",
-              "RelativeToolTip": "Areas\\Admin\\Views\\Users\\Index.cshtml",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAARAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-11-18T16:07:55.679Z",
-              "OwnerCaption": "%2"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 55,
-              "Title": "UsersController.cs",
-              "DocumentMoniker": "D:\\K24CNT1-NET\\ExamOnline_G4_K24CNT1\\ExamOnlineDB\\Areas\\Admin\\Controllers\\UsersController.cs",
-              "RelativeDocumentMoniker": "Areas\\Admin\\Controllers\\UsersController.cs",
-              "ToolTip": "D:\\K24CNT1-NET\\ExamOnline_G4_K24CNT1\\ExamOnlineDB\\Areas\\Admin\\Controllers\\UsersController.cs",
-              "RelativeToolTip": "Areas\\Admin\\Controllers\\UsersController.cs",
-              "ViewState": "AgIAABwAAAAAAAAAAAAkwDUAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-18T16:07:49.629Z",
-              "OwnerCaption": "%2"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 54,
-              "Title": "Program.cs",
-              "DocumentMoniker": "D:\\K24CNT1-NET\\ExamOnline_G4_K24CNT1\\ExamOnlineDB\\Program.cs",
-              "RelativeDocumentMoniker": "Program.cs",
-              "ToolTip": "D:\\K24CNT1-NET\\ExamOnline_G4_K24CNT1\\ExamOnlineDB\\Program.cs",
-              "RelativeToolTip": "Program.cs",
-              "ViewState": "AgIAAAMAAAAAAAAAAIBJwAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-18T16:00:48.368Z",
-              "OwnerCaption": "%2"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 56,
-              "Title": "Register.cshtml",
-              "DocumentMoniker": "D:\\K24CNT1-NET\\ExamOnline_G4_K24CNT1\\ExamOnlineDB\\Views\\Account\\Register.cshtml",
-              "RelativeDocumentMoniker": "Views\\Account\\Register.cshtml",
-              "ToolTip": "D:\\K24CNT1-NET\\ExamOnline_G4_K24CNT1\\ExamOnlineDB\\Views\\Account\\Register.cshtml",
-              "RelativeToolTip": "Views\\Account\\Register.cshtml",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAE8AAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-11-18T16:07:25.359Z",
-              "OwnerCaption": "%2"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 57,
+              "DocumentIndex": 64,
               "Title": "LoginViewModel.cs",
               "DocumentMoniker": "D:\\K24CNT1-NET\\ExamOnline_G4_K24CNT1\\ExamOnlineDB\\Models\\ViewModels\\LoginViewModel.cs",
               "RelativeDocumentMoniker": "Models\\ViewModels\\LoginViewModel.cs",
@@ -1053,7 +1196,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 58,
+              "DocumentIndex": 65,
               "Title": "RegisterViewModel.cs",
               "DocumentMoniker": "D:\\K24CNT1-NET\\ExamOnline_G4_K24CNT1\\ExamOnlineDB\\Models\\ViewModels\\RegisterViewModel.cs",
               "RelativeDocumentMoniker": "Models\\ViewModels\\RegisterViewModel.cs",
@@ -1062,97 +1205,6 @@
               "ViewState": "AgIAAAAAAAAAAAAAAAAAACkAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-11-18T16:06:43.663Z",
-              "OwnerCaption": "%2"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 59,
-              "Title": "ExamParticipant.cs",
-              "DocumentMoniker": "D:\\K24CNT1-NET\\ExamOnline_G4_K24CNT1\\ExamOnlineDB\\Models\\ExamParticipant.cs",
-              "RelativeDocumentMoniker": "Models\\ExamParticipant.cs",
-              "ToolTip": "D:\\K24CNT1-NET\\ExamOnline_G4_K24CNT1\\ExamOnlineDB\\Models\\ExamParticipant.cs",
-              "RelativeToolTip": "Models\\ExamParticipant.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAjAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-15T16:23:28.598Z",
-              "OwnerCaption": "%2"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 60,
-              "Title": "Exam.cs",
-              "DocumentMoniker": "D:\\K24CNT1-NET\\ExamOnline_G4_K24CNT1\\ExamOnlineDB\\Models\\Exam.cs",
-              "RelativeDocumentMoniker": "Models\\Exam.cs",
-              "ToolTip": "D:\\K24CNT1-NET\\ExamOnline_G4_K24CNT1\\ExamOnlineDB\\Models\\Exam.cs",
-              "RelativeToolTip": "Models\\Exam.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAABAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-15T16:23:12.563Z",
-              "OwnerCaption": "%2"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 61,
-              "Title": "ExamMatrixDetail.cs",
-              "DocumentMoniker": "D:\\K24CNT1-NET\\ExamOnline_G4_K24CNT1\\ExamOnlineDB\\Models\\ExamMatrixDetail.cs",
-              "RelativeDocumentMoniker": "Models\\ExamMatrixDetail.cs",
-              "ToolTip": "D:\\K24CNT1-NET\\ExamOnline_G4_K24CNT1\\ExamOnlineDB\\Models\\ExamMatrixDetail.cs",
-              "RelativeToolTip": "Models\\ExamMatrixDetail.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAABAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-15T16:22:58.894Z",
-              "OwnerCaption": "%2"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 62,
-              "Title": "QuestionOption.cs",
-              "DocumentMoniker": "D:\\K24CNT1-NET\\ExamOnline_G4_K24CNT1\\ExamOnlineDB\\Models\\QuestionOption.cs",
-              "RelativeDocumentMoniker": "Models\\QuestionOption.cs",
-              "ToolTip": "D:\\K24CNT1-NET\\ExamOnline_G4_K24CNT1\\ExamOnlineDB\\Models\\QuestionOption.cs",
-              "RelativeToolTip": "Models\\QuestionOption.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAABAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-15T16:22:31.11Z",
-              "OwnerCaption": "%2"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 63,
-              "Title": "Question.cs",
-              "DocumentMoniker": "D:\\K24CNT1-NET\\ExamOnline_G4_K24CNT1\\ExamOnlineDB\\Models\\Question.cs",
-              "RelativeDocumentMoniker": "Models\\Question.cs",
-              "ToolTip": "D:\\K24CNT1-NET\\ExamOnline_G4_K24CNT1\\ExamOnlineDB\\Models\\Question.cs",
-              "RelativeToolTip": "Models\\Question.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAABAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-15T16:22:17.627Z",
-              "OwnerCaption": "%2"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 64,
-              "Title": "Topic.cs",
-              "DocumentMoniker": "D:\\K24CNT1-NET\\ExamOnline_G4_K24CNT1\\ExamOnlineDB\\Models\\Topic.cs",
-              "RelativeDocumentMoniker": "Models\\Topic.cs",
-              "ToolTip": "D:\\K24CNT1-NET\\ExamOnline_G4_K24CNT1\\ExamOnlineDB\\Models\\Topic.cs",
-              "RelativeToolTip": "Models\\Topic.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAABAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-15T16:22:04.055Z",
-              "OwnerCaption": "%2"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 65,
-              "Title": "User.cs",
-              "DocumentMoniker": "D:\\K24CNT1-NET\\ExamOnline_G4_K24CNT1\\ExamOnlineDB\\Models\\User.cs",
-              "RelativeDocumentMoniker": "Models\\User.cs",
-              "ToolTip": "D:\\K24CNT1-NET\\ExamOnline_G4_K24CNT1\\ExamOnlineDB\\Models\\User.cs",
-              "RelativeToolTip": "Models\\User.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAABAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-15T16:21:29.459Z",
               "OwnerCaption": "%2"
             }
           ]

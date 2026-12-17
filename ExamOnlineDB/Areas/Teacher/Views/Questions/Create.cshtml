@@ -9,7 +9,7 @@
     <form asp-action="Create" method="post">
         @Html.AntiForgeryToken()
         
-        <!-- Ô chọn MÔN HỌC -->
+       
         <div class="mb-3">
             <label class="form-label">Môn học</label>
             <select id="subjectSelect" class="form-select" required>
@@ -21,7 +21,7 @@
             </select>
         </div>
 
-        <!-- Ô chọn CHỦ ĐỀ (Ban đầu sẽ bị khóa) -->
+        
         <div class="mb-3">
             <label class="form-label">Chủ đề</label>
             <select name="TopicId" id="topicSelect" class="form-select" required disabled>

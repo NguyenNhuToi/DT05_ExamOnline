@@ -15,7 +15,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("ExamOnlineDB")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+6689a23d2049b3b44af0a2eb78938c12de9ff3dc")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+b438237a13d1625d230561fe056effe92085a142")]
 [assembly: System.Reflection.AssemblyProductAttribute("ExamOnlineDB")]
 [assembly: System.Reflection.AssemblyTitleAttribute("ExamOnlineDB")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

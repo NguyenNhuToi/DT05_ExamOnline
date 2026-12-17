@@ -17,7 +17,7 @@ public class QuestionsController : Controller
 
     private bool IsTeacher() => HttpContext.Session.GetString("RoleName") == "Teacher";
 
-    // GET: /Teacher/Questions?searchString=abc&page=1
+   
     public async Task<IActionResult> Index(string searchString, int? page)
     {
         if (!IsTeacher())
@@ -61,7 +61,7 @@ public class QuestionsController : Controller
         return View(vm);
     }
 
-    // GET: /Teacher/Questions/Create
+    
     public async Task<IActionResult> Create()
     {
         if (!IsTeacher()) return RedirectToAction("Login", "Account", new { area = "" });
@@ -70,7 +70,7 @@ public class QuestionsController : Controller
         return View();
     }
 
-    // POST: /Teacher/Questions/Create
+    
     [HttpPost]
     [ValidateAntiForgeryToken]
     public async Task<IActionResult> Create([Bind("Content,DifficultyLevel,TopicId")] Question question, List<string> optionContent, int correctIndex)
@@ -118,7 +118,7 @@ public class QuestionsController : Controller
         return RedirectToAction(nameof(Index));
     }
 
-    // GET: /Teacher/Questions/Edit/5
+    
     public async Task<IActionResult> Edit(int id)
     {
         if (!IsTeacher()) return RedirectToAction("Login", "Account", new { area = "" });
@@ -130,7 +130,7 @@ public class QuestionsController : Controller
         return View(q);
     }
 
-    // POST: /Teacher/Questions/Edit/5
+    
     [HttpPost]
     [ValidateAntiForgeryToken]
     public async Task<IActionResult> Edit(int id, [Bind("Content,DifficultyLevel,TopicId")] Question question, List<string> optionContent, int correctIndex)
@@ -161,7 +161,7 @@ public class QuestionsController : Controller
         q.TopicId = question.TopicId;
         q.UpdatedAt = DateTime.Now;
 
-        // Xử lý cập nhật đáp án (Không dùng RemoveRange để tránh lỗi khóa ngoại)
+        
         var oldOptions = q.Options.OrderBy(o => o.OptionId).ToList();
         var newOptions = filteredOptions;
 
@@ -209,7 +209,6 @@ public class QuestionsController : Controller
         return RedirectToAction(nameof(Index));
     }
 
-    // API: Lấy danh sách chủ đề theo môn học (Dùng cho AJAX)
     [HttpGet]
     public async Task<IActionResult> GetTopicsBySubject(int subjectId)
     {
@@ -221,7 +220,7 @@ public class QuestionsController : Controller
         return Json(topics);
     }
 
-    // GET: /Teacher/Questions/Import
+    
     public async Task<IActionResult> Import()
     {
         if (!IsTeacher()) return RedirectToAction("Login", "Account", new { area = "" });
@@ -229,7 +228,7 @@ public class QuestionsController : Controller
         return View(new ImportQuestionViewModel());
     }
 
-    // POST: /Teacher/Questions/Import
+    
     [HttpPost]
     [ValidateAntiForgeryToken]
     public async Task<IActionResult> Import(ImportQuestionViewModel model)
@@ -269,11 +268,11 @@ public class QuestionsController : Controller
 
                 if (string.IsNullOrWhiteSpace(line)) continue;
 
-                // Sử dụng hàm ParseCsvLine để tách chuỗi đúng cách (bỏ qua dấu phẩy trong ngoặc kép)
+               
                 var parts = ParseCsvLine(line);
                 if (parts.Count < 7) continue;
 
-                // LÀM SẠCH DỮ LIỆU TRƯỚC KHI LƯU
+                
                 var content = CleanString(parts[0]);
                 var difficultyStr = CleanString(parts[1]);
                 var answerA = CleanString(parts[2]);
@@ -284,7 +283,7 @@ public class QuestionsController : Controller
 
                 if (string.IsNullOrWhiteSpace(content) || string.IsNullOrWhiteSpace(correctChar)) continue;
 
-                // Xác định mức độ (mặc định là 1 nếu không đọc được)
+                
                 byte difficulty = 1;
                 if (byte.TryParse(difficultyStr, out var d) && d >= 1 && d <= 3)
                 {
@@ -337,14 +336,14 @@ public class QuestionsController : Controller
         }
     }
 
-    // Hàm phụ: Làm sạch chuỗi (Xóa khoảng trắng và dấu ngoặc kép ở 2 đầu)
+    
     private string CleanString(string input)
     {
         if (string.IsNullOrWhiteSpace(input)) return string.Empty;
         return input.Trim().Trim('"');
     }
 
-    // Hàm phụ: Phân tích dòng CSV chuẩn (Hỗ trợ dấu phẩy nằm trong ngoặc kép)
+    
     private List<string> ParseCsvLine(string line)
     {
         var result = new List<string>();
@@ -357,7 +356,7 @@ public class QuestionsController : Controller
 
             if (c == '\"')
             {
-                // Nếu gặp 2 dấu ngoặc kép liên tiếp (""), nó đại diện cho 1 dấu ngoặc kép thực sự
+                
                 if (inQuotes && i + 1 < line.Length && line[i + 1] == '\"')
                 {
                     currentPart.Append('\"');
@@ -383,7 +382,7 @@ public class QuestionsController : Controller
         return result;
     }
 
-    // POST: /Teacher/Questions/Delete/5
+   
     [HttpPost]
     [ValidateAntiForgeryToken]
     public async Task<IActionResult> Delete(int id)

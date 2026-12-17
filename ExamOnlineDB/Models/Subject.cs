@@ -9,7 +9,6 @@ public class Subject
     public string? Description { get; set; }
     public bool IsActive { get; set; } = true;
 
-    // Dùng TeacherId (INT) thay vì UserCode
     public int? TeacherId { get; set; }
     public User? Teacher { get; set; }
 

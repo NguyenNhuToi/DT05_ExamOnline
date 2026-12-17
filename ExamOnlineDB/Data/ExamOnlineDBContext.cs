@@ -25,7 +25,6 @@ public class ExamOnlineDBContext : DbContext
     {
         base.OnModelCreating(mb);
 
-        // 1. Ánh xạ tên bảng theo script SQL
         mb.Entity<Role>().ToTable("Roles");
         mb.Entity<User>().ToTable("Users");
         mb.Entity<Subject>().ToTable("Subjects");
@@ -40,7 +39,7 @@ public class ExamOnlineDBContext : DbContext
         mb.Entity<UserExamQuestion>().ToTable("UserExamQuestions");
         mb.Entity<UserExamOption>().ToTable("UserExamOptions");
 
-        // 2. CHỈ ĐỊNH KHÓA CHÍNH
+        
         mb.Entity<Role>().HasKey(e => e.RoleId);
         mb.Entity<User>().HasKey(e => e.UserId);
         mb.Entity<Subject>().HasKey(e => e.SubjectId);
@@ -55,27 +54,24 @@ public class ExamOnlineDBContext : DbContext
         mb.Entity<UserExamQuestion>().HasKey(e => e.UserExamQuestionId);
         mb.Entity<UserExamOption>().HasKey(e => e.UserExamOptionId);
 
-        // 3. Precision decimal
         mb.Entity<ExamMatrixDetail>().Property(d => d.ScorePerQuestion).HasPrecision(5, 2);
         mb.Entity<UserExamQuestion>().Property(q => q.Point).HasPrecision(5, 2);
         mb.Entity<UserExam>().Property(u => u.TotalScore).HasPrecision(5, 2);
 
-        // 4. Cấu hình các mối quan hệ (Foreign Key)
+        
 
-        // MỚI: Cấu hình Giảng viên phụ trách môn học
+       
         mb.Entity<Subject>()
           .HasOne(s => s.Teacher)
           .WithMany()
           .HasForeignKey(s => s.TeacherId)
-          .OnDelete(DeleteBehavior.SetNull); // Nếu xóa giáo viên, môn học vẫn còn nhưng TeacherId = NULL
+          .OnDelete(DeleteBehavior.SetNull); 
 
-        // Ánh xạ đúng cột CreatedBy trong SQL cho Question
         mb.Entity<Question>()
           .HasOne(q => q.Creator)
           .WithMany()
           .HasForeignKey(q => q.CreatedBy);
 
-        // FK vòng: SelectedUserExamOptionId -> UserExamOptions (không cascade)
         mb.Entity<UserExamQuestion>()
           .HasOne<UserExamOption>()
           .WithMany()
@@ -83,14 +79,12 @@ public class ExamOnlineDBContext : DbContext
           .IsRequired(false)
           .OnDelete(DeleteBehavior.NoAction);
 
-        // UserExamQuestion -> Options (1-n, cascade)
         mb.Entity<UserExamQuestion>()
           .HasMany(q => q.Options)
           .WithOne(o => o.UserExamQuestion)
           .HasForeignKey(o => o.UserExamQuestionId)
           .OnDelete(DeleteBehavior.Cascade);
 
-        // UserExamOption -> OriginalOption (n-1, không cascade)
         mb.Entity<UserExamOption>()
           .HasOne(o => o.OriginalOption)
           .WithMany()

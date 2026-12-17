@@ -19,7 +19,7 @@ public class TakeExamController : Controller
         _db = db;
     }
 
-    // GET: /Student/TakeExam/Index/5
+   
     public async Task<IActionResult> Index(int examId)
     {
         var studentId = HttpContext.Session.GetInt32("UserId");
@@ -34,7 +34,7 @@ public class TakeExamController : Controller
         if (exam == null)
             return NotFound();
 
-        // Nếu sinh viên đã nộp bài rồi (Status = 2) thì chuyển thẳng sang trang Kết quả
+        
         if (ue.Status == 2)
         {
             return RedirectToAction(nameof(Result), new { userExamId = ue.UserExamId });
@@ -51,7 +51,7 @@ public class TakeExamController : Controller
         return View(vm);
     }
 
-    // POST: Lưu đáp án tự động
+    
     [HttpPost]
     [ValidateAntiForgeryToken]
     public async Task<IActionResult> SaveAnswer(int userExamQuestionId, int selectedOptionId)
@@ -64,7 +64,7 @@ public class TakeExamController : Controller
         return Json(new { success = ok });
     }
 
-    // POST: Nộp bài
+    
     [HttpPost]
     [ValidateAntiForgeryToken]
     public async Task<IActionResult> Submit(int userExamId)
@@ -77,7 +77,7 @@ public class TakeExamController : Controller
         if (!submitted)
             return Json(new { success = false });
 
-        // Chuyển hướng sang trang Kết quả
+       
         return Json(new
         {
             success = true,
@@ -85,7 +85,7 @@ public class TakeExamController : Controller
         });
     }
 
-    // GET: Trang xem kết quả bài thi
+    
     public async Task<IActionResult> Result(int userExamId)
     {
         var studentId = HttpContext.Session.GetInt32("UserId");
@@ -104,7 +104,7 @@ public class TakeExamController : Controller
         return View(ue);
     }
 
-    // MỚI: Trang xem lại chi tiết bài làm (đúng/sai)
+   
     public async Task<IActionResult> Review(int userExamId)
     {
         var studentId = HttpContext.Session.GetInt32("UserId");
@@ -117,7 +117,7 @@ public class TakeExamController : Controller
             .Include(u => u.Questions).ThenInclude(q => q.Options).ThenInclude(o => o.OriginalOption)
             .FirstOrDefaultAsync(u => u.UserExamId == userExamId && u.StudentId == studentId.Value);
 
-        if (ue == null || ue.Status != 2) // Chỉ cho xem lại khi đã nộp bài
+        if (ue == null || ue.Status != 2) 
             return NotFound();
 
         return View(ue);

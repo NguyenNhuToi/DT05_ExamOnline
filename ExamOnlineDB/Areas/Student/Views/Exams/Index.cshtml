@@ -13,7 +13,6 @@
     
     @if (!Model.Exams.Any())
     {
-        <!-- EMPTY STATE: Thay ảnh minh họa vào đây -->
         <div class="empty-state">
             <img src="~/images/Book.png" alt="Không có dữ liệu" style="height: 140px;" />
             <h4>Chưa có kỳ thi nào</h4>
@@ -67,7 +66,7 @@
                                 <td class="text-center pe-4">
                                     @if (done)
                                     {
-                                        <!-- Không hiện gì -->
+                                       
                                     }
                                     else if (isOpen)
                                     {

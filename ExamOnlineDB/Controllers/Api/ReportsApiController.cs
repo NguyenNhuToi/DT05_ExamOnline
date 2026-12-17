@@ -11,8 +11,6 @@ public class ReportsApiController : ControllerBase
     private readonly ExamOnlineDBContext _db;
     public ReportsApiController(ExamOnlineDBContext db) => _db = db;
 
-    // GET: /api/reports/top-products
-    // Lấy danh sách Top các câu hỏi có nhiều đáp án (Ví dụ minh họa)
     [HttpGet("top-questions")]
     public async Task<IActionResult> GetTopQuestions()
     {
@@ -31,8 +29,6 @@ public class ReportsApiController : ControllerBase
         return Ok(data);
     }
 
-    // GET: /api/reports/exam-stats
-    // Thống kê số lượng kỳ thi đang mở và đã đóng
     [HttpGet("exam-stats")]
     public async Task<IActionResult> GetExamStats()
     {

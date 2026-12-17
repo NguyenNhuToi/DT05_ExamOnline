@@ -3,7 +3,7 @@ using ExamOnlineDB.Models;
 using ExamOnlineDB.ViewModels;
 using Microsoft.AspNetCore.Mvc;
 using Microsoft.EntityFrameworkCore;
-using Microsoft.AspNetCore.Mvc.Rendering; // Thêm dòng này để dùng SelectList
+using Microsoft.AspNetCore.Mvc.Rendering; 
 
 namespace ExamOnlineDB.Areas.Admin.Controllers;
 
@@ -15,7 +15,6 @@ public class SubjectsController : Controller
 
     private bool IsAdmin() => HttpContext.Session.GetString("RoleName") == "Admin";
 
-    // Hàm hỗ trợ lấy danh sách Giảng viên (hiển thị Mã - Tên)
     private async Task PopulateTeachersDropDown(object? selectedTeacherId = null)
     {
         var teachers = await _db.Users
@@ -30,12 +29,10 @@ public class SubjectsController : Controller
         ViewBag.Teachers = new SelectList(teachers, "UserId", "DisplayName", selectedTeacherId);
     }
 
-    // ================== MÔN HỌC ==================
     public async Task<IActionResult> Index()
     {
         if (!IsAdmin()) return RedirectToAction("Login", "Account", new { area = "" });
 
-        // Lấy kèm thông tin Giảng viên để hiển thị ra bảng
         var subjects = await _db.Subjects
             .Include(s => s.Teacher)
             .OrderBy(s => s.SubjectCode)
@@ -92,7 +89,7 @@ public class SubjectsController : Controller
             SubjectCode = subject.SubjectCode,
             SubjectName = subject.SubjectName,
             Description = subject.Description,
-            TeacherId = subject.TeacherId, // Lấy Giảng viên hiện tại
+            TeacherId = subject.TeacherId, 
             IsActive = subject.IsActive
         });
     }
@@ -111,7 +108,7 @@ public class SubjectsController : Controller
             subject.SubjectCode = model.SubjectCode;
             subject.SubjectName = model.SubjectName;
             subject.Description = model.Description;
-            subject.TeacherId = model.TeacherId; // Cập nhật Giảng viên
+            subject.TeacherId = model.TeacherId;
             subject.IsActive = model.IsActive;
 
             await _db.SaveChangesAsync();
@@ -122,7 +119,7 @@ public class SubjectsController : Controller
         return View(model);
     }
 
-    // Xóa mềm
+    
     [HttpPost]
     [ValidateAntiForgeryToken]
     public async Task<IActionResult> Delete(int id)
@@ -139,7 +136,7 @@ public class SubjectsController : Controller
         return RedirectToAction(nameof(Index));
     }
 
-    // ================== CHỦ ĐỀ ==================
+  
     public async Task<IActionResult> Topics(int subjectId)
     {
         if (!IsAdmin()) return RedirectToAction("Login", "Account", new { area = "" });

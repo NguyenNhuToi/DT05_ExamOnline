@@ -16,7 +16,7 @@ public class ExamsController : Controller
     private bool IsTeacher() => HttpContext.Session.GetString("RoleName") == "Teacher";
     public ExamsController(ExamOnlineDBContext db) => _db = db;
 
-    // GET: /Teacher/Exams
+    
     public async Task<IActionResult> Index()
     {
         if (!IsTeacher())
@@ -29,20 +29,19 @@ public class ExamsController : Controller
         return View(new ExamListViewModel { Exams = exams });
     }
 
-    // GET: /Teacher/Exams/Create
+    
     public async Task<IActionResult> Create()
     {
         if (!IsTeacher())
             return RedirectToAction("Login", "Account", new { area = "" });
 
         ViewBag.Subjects = new SelectList(await _db.Subjects.Where(s => s.IsActive).ToListAsync(), "SubjectId", "SubjectName");
-        // Ban đầu chưa chọn môn nên danh sách ma trận để trống
+        
         ViewBag.Matrices = new SelectList(new List<ExamMatrix>(), "MatrixId", "MatrixName");
 
         return View(new CreateExamViewModel());
     }
 
-    // API: Lấy danh sách Ma trận theo Môn học (Dùng cho AJAX)
     [HttpGet]
     public async Task<IActionResult> GetMatricesBySubject(int subjectId)
     {
@@ -53,7 +52,7 @@ public class ExamsController : Controller
         return Json(matrices);
     }
 
-    // POST: /Teacher/Exams/Create
+    
     [HttpPost]
     [ValidateAntiForgeryToken]
     public async Task<IActionResult> Create(CreateExamViewModel model)
@@ -82,7 +81,7 @@ public class ExamsController : Controller
                 EndTime = model.EndTime,
                 ShuffleQuestions = model.ShuffleQuestions,
                 ShuffleOptions = model.ShuffleOptions,
-                Status = 0, // 0 = Nháp
+                Status = 0, 
                 CreatedBy = creatorId.Value,
                 CreatedAt = DateTime.Now
             };
@@ -97,7 +96,7 @@ public class ExamsController : Controller
         return View(model);
     }
 
-    // POST: /Teacher/Exams/ToggleStatus/5
+  
     [HttpPost]
     [ValidateAntiForgeryToken]
     public async Task<IActionResult> ToggleStatus(int id)
@@ -113,7 +112,7 @@ public class ExamsController : Controller
         return RedirectToAction(nameof(Index));
     }
 
-    // GET: /Teacher/Exams/Details/5
+   
     public async Task<IActionResult> Details(int id)
     {
         if (!IsTeacher())
@@ -143,7 +142,7 @@ public class ExamsController : Controller
         });
     }
 
-    // GET: /Teacher/Exams/Assign/5
+   
     public async Task<IActionResult> Assign(int id)
     {
         if (!IsTeacher())
@@ -174,7 +173,7 @@ public class ExamsController : Controller
         });
     }
 
-    // POST: /Teacher/Exams/Assign
+   
     [HttpPost]
     [ValidateAntiForgeryToken]
     public async Task<IActionResult> Assign(int examId, List<int> selectedStudentIds)
@@ -207,7 +206,7 @@ public class ExamsController : Controller
         return RedirectToAction(nameof(Details), new { id = examId });
     }
 
-    // POST: /Teacher/Exams/Delete/5
+    
     [HttpPost]
     [ValidateAntiForgeryToken]
     public async Task<IActionResult> Delete(int id)

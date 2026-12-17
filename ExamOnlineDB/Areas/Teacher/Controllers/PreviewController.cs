@@ -1,5 +1,5 @@
 ﻿using ExamOnlineDB.Data;
-using ExamOnlineDB.Models; // Cần thêm using này để dùng ExamMatrixDetail
+using ExamOnlineDB.Models; 
 using ExamOnlineDB.ViewModels;
 using Microsoft.AspNetCore.Mvc;
 using Microsoft.EntityFrameworkCore;
@@ -14,7 +14,7 @@ public class PreviewController : Controller
 
     public async Task<IActionResult> Index(int? examId)
     {
-        // 1. Lấy kỳ thi (nếu không truyền ID thì lấy kỳ thi mới nhất)
+        
         var exam = examId.HasValue
             ? await _db.Exams.Include(e => e.Matrix).ThenInclude(m => m!.Details).FirstOrDefaultAsync(e => e.ExamId == examId.Value)
             : await _db.Exams.Include(e => e.Matrix).ThenInclude(m => m!.Details).OrderByDescending(e => e.CreatedAt).FirstOrDefaultAsync();
@@ -22,7 +22,7 @@ public class PreviewController : Controller
         if (exam == null)
             return Content("Chưa có kỳ thi nào trong hệ thống để xem trước. Vui lòng tạo kỳ thi trước.");
 
-        // 2. Lấy câu hỏi dựa trên Ma trận của kỳ thi
+        
         var questions = new List<Question>();
 
         if (exam.Matrix != null && exam.Matrix.Details.Any())
@@ -32,7 +32,7 @@ public class PreviewController : Controller
 
             foreach (var detail in exam.Matrix.Details)
             {
-                // Lấy câu hỏi theo đúng Chủ đề, Mức độ và số lượng yêu cầu trong Ma trận
+                
                 var qs = await _db.Questions
                     .Include(q => q.Options)
                     .Where(q => q.TopicId == detail.TopicId
@@ -42,7 +42,7 @@ public class PreviewController : Controller
                     .Take(detail.QuestionCount)
                     .ToListAsync();
 
-                // Nếu kỳ thi bật xáo trộn câu hỏi
+                
                 if (exam.ShuffleQuestions)
                 {
                     qs = qs.OrderBy(x => random.Next()).ToList();
@@ -56,7 +56,7 @@ public class PreviewController : Controller
             }
         }
 
-        // 3. Trả về View
+       
         var vm = new ExamPreviewViewModel
         {
             ExamTitle = exam.ExamTitle,

@@ -1,5 +1,5 @@
 using ExamOnlineDB.Data;
-using ExamOnlineDB.Services; // Đã bỏ comment dòng này
+using ExamOnlineDB.Services; 
 using Microsoft.EntityFrameworkCore;
 using Microsoft.AspNetCore.Identity;
 using ExamOnlineDB.Models;
@@ -9,7 +9,6 @@ var builder = WebApplication.CreateBuilder(args);
 builder.Services.AddDbContext<ExamOnlineDBContext>(options =>
     options.UseSqlServer(builder.Configuration.GetConnectionString("DefaultConnection")));
 
-// Đã bỏ comment 2 dòng dưới đây để đăng ký Service
 builder.Services.AddScoped<IQuestionService, QuestionService>();
 builder.Services.AddScoped<IExamService, ExamService>();
 builder.Services.AddSingleton<IPasswordHasher<User>, PasswordHasher<User>>();

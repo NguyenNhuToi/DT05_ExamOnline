@@ -40,7 +40,6 @@
                         }
                     </ul>
                     
-                    <!-- Form thêm chủ đề nhanh -->
                     <form asp-action="CreateTopic" method="post" class="d-flex">
                         @Html.AntiForgeryToken()
                         <input type="hidden" name="subjectId" value="@subject.SubjectId" />

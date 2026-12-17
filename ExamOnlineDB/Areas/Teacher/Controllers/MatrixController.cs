@@ -14,7 +14,7 @@ public class MatrixController : Controller
 
     private bool IsTeacher() => HttpContext.Session.GetString("RoleName") == "Teacher";
 
-    // GET: /Teacher/Matrix
+   
     public async Task<IActionResult> Index(int subjectId = 1)
     {
         if (!IsTeacher()) return RedirectToAction("Login", "Account", new { area = "" });
@@ -36,7 +36,7 @@ public class MatrixController : Controller
                     TopicId = t.TopicId,
                     TopicName = t.TopicName,
                     DifficultyLevel = d,
-                    RequiredCount = 1, // Mặc định ban đầu là 1 câu
+                    RequiredCount = 1, 
                     AvailableCount = available
                 });
             }
@@ -44,13 +44,13 @@ public class MatrixController : Controller
         vm.TotalQuestions = vm.Rows.Sum(r => r.RequiredCount);
         vm.IsEnough = vm.Rows.All(r => r.RequiredCount <= r.AvailableCount);
 
-        // Truyền danh sách môn học ra View (nếu bạn muốn làm dropdown chọn môn)
+       
         ViewBag.Subjects = await _db.Subjects.Where(s => s.IsActive).ToListAsync();
 
         return View(vm);
     }
 
-    // POST: /Teacher/Matrix/Save
+    
     [HttpPost]
     [ValidateAntiForgeryToken]
     public async Task<IActionResult> Save(string matrixName, int subjectId, List<MatrixRowSave> rows)
@@ -63,7 +63,7 @@ public class MatrixController : Controller
             return RedirectToAction(nameof(Index), new { subjectId });
         }
 
-        // Tạo Ma trận mới
+       
         var matrix = new ExamMatrix
         {
             MatrixName = matrixName,
@@ -76,7 +76,6 @@ public class MatrixController : Controller
         _db.ExamMatrices.Add(matrix);
         await _db.SaveChangesAsync();
 
-        // Lưu chi tiết ma trận (chỉ lưu những dòng có số câu > 0)
         foreach (var row in rows.Where(r => r.QuestionCount > 0))
         {
             _db.ExamMatrixDetails.Add(new ExamMatrixDetail
